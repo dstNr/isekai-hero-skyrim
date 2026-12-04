@@ -1030,11 +1030,14 @@ record; masters still only `Skyrim.esm` and `Update.esm`, the plugin still ESL.
 
 | Local id | Type | EditorID | What |
 |---|---|---|---|
-| `0xD92` | EFSH (changed) | `IsekaiShaderDivineJudgmentBlade` | membrane: fill `isekai\effects\vfx_veins.dds` (own light veins with runes), palette `isekai\effects\vfx_goldpal.dds`, fill scroll V 0.4, fill scale 1/1. Particle shader on (*No Particle Shader* cleared, *Particle Animated* set): our looping flame flipbook `isekai\effects\vfx_flame.dds` (8 × 4 frames, gold palette and rising sparks drawn in), alpha-blended (SrcAlpha / Add / InvSrcAlpha) so the fire stays see-through, random start frame, 32 frames/s ± 4; 40 births/s, life 0.8 ± 0.2 s, pushed 2 ± 2 off the surface, rising (accel Z 25), scale 6 → 3, rotation ± 6°, no spin, colour keys white |
+| `0xD92` | EFSH (changed) | `IsekaiShaderDivineJudgmentBlade` | membrane: fill `isekai\effects\vfx_veins.dds` (own light veins with runes), palette `isekai\effects\vfx_goldpal.dds`, fill scroll V 0.4, fill scale 1/1. Particle shader on (*No Particle Shader* cleared, *Particle Animated* set): our looping flame flipbook `isekai\effects\vfx_flame.dds` (8 × 4 frames of a Mantaflow fire simulated and rendered in Blender, gold palette baked in), alpha-blended (SrcAlpha / Add / InvSrcAlpha) so the fire stays see-through, random start frame, 32 frames/s ± 4; 40 births/s, life 0.8 ± 0.2 s, pushed 2 ± 2 off the surface, rising (accel Z 25), scale 6 → 3, rotation ± 6°, no spin, colour keys white |
 
 The flames replaced the first EFSH build's single ember sprite (`vfx_ember.dds`, additive) the same
 day, at the owner's request for a see-through fire on the weapon. The flipbook layout and the
-blend and animation values follow vanilla `AtronachFlameDeathFXS`.
+blend and animation values follow vanilla `AtronachFlameDeathFXS`. A first, formula-drawn flipbook
+looked fake to the owner; the frames now come from `isekai-asset-pipeline`
+`tools/blender/fire_flipbook.py` (48 rendered frames, cross-faded into a 32-frame loop by
+`vfx_textures.flame()`).
 
 The first spike build (2026-12-04) added `ARTO 0xDCC IsekaiArtDJBlade` (`dj_blade.nif`, a
 particle box along the blade) as the MGEF's `EnchantArt`. In game the box had one fixed length:
