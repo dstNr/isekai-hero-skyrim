@@ -246,9 +246,10 @@ shipped one, so a key the menu never mentions falls through rather than resettin
 ### The System's voice
 
 The System speaks at its big moments: when it binds the player, at the chosen blessing, on
-level up, a milestone, a System rank rise, a new and a finished System quest, the Dormant
+a milestone, a System rank rise, a new and a finished System quest, the Dormant
 awakening, a reboot, a LETHAL threat entering the labels, a guild promotion and a lost
-co-save. 67 spoken lines in 20 sound descriptors (`IsekaiVOX_*`). The frequent moments pick
+co-save. A character level up stays silent; the System speaks when its own rank rises.
+67 spoken lines in 20 sound descriptors (`IsekaiVOX_*`). The frequent moments pick
 at random between a solemn, a cold and a plain delivery.
 
 The voice has its own volume slider, **System Voice**, in Settings → Audio (the game's Voice

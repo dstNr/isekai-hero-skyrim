@@ -783,9 +783,7 @@ namespace Isekai {
             RE::BSEventNotifyControl ProcessEvent(
                 const RE::LevelIncrease::Event*,
                 RE::BSTEventSource<RE::LevelIncrease::Event>*) override {
-                if (g_state.reincarnated) {  // no System yet (or its state lost): nothing speaks
-                    Voice::Say(Voice::Line::LevelUp);
-                }
+                // No voice line on a character level up: the System speaks on its own rank rise.
                 CheckDormantAwakening();
                 return RE::BSEventNotifyControl::kContinue;
             }

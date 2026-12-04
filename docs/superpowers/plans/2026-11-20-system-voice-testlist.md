@@ -14,11 +14,11 @@ at default.
 
 | # | Check | How it is measured | Pass |
 |---|---|---|---|
-| V1 | Every moment speaks once | Trigger each: binding (new game), each blessing (NORMAL, HERO, ASCENDED, DORMANT, CUSTOM over separate starts or reboots), level up (`player.advlevel`), milestone and quest done (`isekai` / `IsekaiHeroCraft.DebugGrantNext()`), new System quest (automatic roll), rank rise, Dormant awakening, reboot, guild promotion (`AG_RankChanged`), lost co-save (load a save with its `.skse` removed in a copy) | Exactly one `IsekaiVOX_<moment>` play per trigger, the file from that moment's set; nothing before binding (a level up with AutoStart 0 before reincarnation is silent) |
-| V2 | Level up that awakens DORMANT | DORMANT character at the awakening threshold, `player.advlevel` | One line: the awakening; no level-up line on top of it |
+| V1 | Every moment speaks once | Trigger each: binding (new game), each blessing (NORMAL, HERO, ASCENDED, DORMANT, CUSTOM over separate starts or reboots), milestone and quest done (`isekai` / `IsekaiHeroCraft.DebugGrantNext()`), new System quest (automatic roll), rank rise, Dormant awakening, reboot, guild promotion (`AG_RankChanged`), lost co-save (load a save with its `.skse` removed in a copy) | Exactly one `IsekaiVOX_<moment>` play per trigger, the file from that moment's set; nothing before binding; a character level up (`player.advlevel`) is always silent |
+| V2 | Level up that awakens DORMANT | DORMANT character at the awakening threshold, `player.advlevel` | One line: the awakening |
 | V3 | Reload with a higher rank | Save at rank C, raise to B, save; load the C save, then load the B save from the main menu | No rank line on either load; a real rank rise afterwards speaks |
 | V4 | Three LETHAL enemies | Spawn three enemies far above the player's level so the labels read LETHAL | One lethal line; none for the next 180 s; a new LETHAL enemy after 180 s speaks |
-| V5 | MCM switch | Turn System voice off, trigger a level up; turn it on, trigger again | Off: no play; on: one play |
+| V5 | MCM switch | Turn System voice off, trigger a milestone; turn it on, trigger again | Off: no play; on: one play |
 | V6 | Loudness follows the System Voice slider | Same line with the System Voice slider (Settings → Audio) at 100 % and at 30 %, then the Voice slider at 30 %, then the Effects slider at 30 % | `game_audio_level` drops with System Voice, not with Voice or Effects |
 | V7 | Self-test | Log after load | `System voice descriptors 20/20 resolved` |
 | V8 | Silent places | Open the System window, buy in the shop, buy a skill-tree node | No voice play |
