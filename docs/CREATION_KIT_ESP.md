@@ -1030,7 +1030,11 @@ record; masters still only `Skyrim.esm` and `Update.esm`, the plugin still ESL.
 
 | Local id | Type | EditorID | What |
 |---|---|---|---|
-| `0xD92` | EFSH (changed) | `IsekaiShaderDivineJudgmentBlade` | membrane: fill `isekai\effects\vfx_veins.dds` (own light veins with runes), palette `isekai\effects\vfx_goldpal.dds`, fill scroll V 0.4, fill scale 1/1. Particle shader on (*No Particle Shader* cleared): sprite `isekai\effects\vfx_ember.dds`, 50 births/s, life 1.0 ± 0.3 s, pushed 4 ± 2 off the surface, drifting up (accel Z 20), scale 3.0 → 1.2, colour keys white (the sprite carries its colours), one sprite (1 × 1) |
+| `0xD92` | EFSH (changed) | `IsekaiShaderDivineJudgmentBlade` | membrane: fill `isekai\effects\vfx_veins.dds` (own light veins with runes), palette `isekai\effects\vfx_goldpal.dds`, fill scroll V 0.4, fill scale 1/1. Particle shader on (*No Particle Shader* cleared, *Particle Animated* set): our looping flame flipbook `isekai\effects\vfx_flame.dds` (8 × 4 frames, gold palette and rising sparks drawn in), alpha-blended (SrcAlpha / Add / InvSrcAlpha) so the fire stays see-through, random start frame, 32 frames/s ± 4; 40 births/s, life 0.8 ± 0.2 s, pushed 2 ± 2 off the surface, rising (accel Z 25), scale 6 → 3, rotation ± 6°, no spin, colour keys white |
+
+The flames replaced the first EFSH build's single ember sprite (`vfx_ember.dds`, additive) the same
+day, at the owner's request for a see-through fire on the weapon. The flipbook layout and the
+blend and animation values follow vanilla `AtronachFlameDeathFXS`.
 
 The first spike build (2026-12-04) added `ARTO 0xDCC IsekaiArtDJBlade` (`dj_blade.nif`, a
 particle box along the blade) as the MGEF's `EnchantArt`. In game the box had one fixed length:
@@ -1046,8 +1050,10 @@ swapped for our paths, and in the 400-byte `DATA` only these fields written: fil
 birth ratio and persistent count (124, 128), lifetime ± (132, 136), speed along normal ± (140,
 224), initial velocity 1–3 (148–156, zeroed: vanilla pushed sideways), acceleration 1–3
 (160–168), scale keys (172, 176), colour keys 1–3 (188–196), alpha keys and times (200–220),
-texture count U/V (276, 280), colour scale (344), flags (384, only bit 3 cleared), fill scale
-U/V (388, 392). Offsets were matched value by value against houseCARL's field read of the
+texture count U/V (276, 280), colour scale (344), flags (384, bit 3 cleared, bit 15 set), fill
+scale U/V (388, 392), and for the flames particle blend source / operation / destination (96, 100,
+108), rotation ± and spin ± (232–240) and the flipbook frames: start, start ±, end, loop start,
+loop start ±, frames per second ± (356–380). Offsets were matched value by value against houseCARL's field read of the
 record. The particle values are first guesses, to be tuned by eye in game.
 
 ### How it was verified
@@ -1056,14 +1062,16 @@ Read back by an independent parser (`esp/verify.py` beside the script): every re
 its exact length; header, record set, groups, masters, ESL flag and next-object ID equal the
 input's; `0xDCC` is absent; every record but `0xD92` is byte-identical; the MGEF's `EnchantArt`
 (DATA offset 116) is 0 and its hit/enchant shaders are still `0xD91`/`0xD92`; in `0xD92` the
-subrecord order is unchanged, the three paths are ours, only the *No Particle Shader* flag
-changed, and every changed `DATA` byte lies in the fields above. Result: 97 records, 26 648
-bytes. `node tools\check.mjs` 74/74.
+subrecord order is unchanged, the three paths are ours, only the *No Particle Shader* and
+*Particle Animated* flags changed, the blend is 5 / 1 / 6, the flipbook is 8 × 4 looping frames
+0–31, and every changed `DATA` byte lies in the fields above. Result: 97 records, 26 648 bytes.
+The flame atlas has its own test in the asset pipeline (`test_flame_atlas`: see-through at the
+core, free margins, the loop has no jump). `node tools\check.mjs` 74/74.
 
 ### What is left
 
 Seeing it (test list
-[X0](superpowers/plans/2026-12-04-enchantment-vfx-testlist.md)): that the embers hug the blade
+[X0](superpowers/plans/2026-12-04-enchantment-vfx-testlist.md)): that the flames hug the blade
 on a dagger, a sword and a greatsword, in third and first person, end on sheathe and unequip,
 and show no missing texture. Then tune birth rate, size and drift by eye. The other seven looks
 follow once X0 passes, through their EFSHs the same way.
