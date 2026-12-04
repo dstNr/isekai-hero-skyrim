@@ -1025,59 +1025,48 @@ attenuation (copied from the UI sounds) leaves them loud enough next to dialogue
 The enchantments' own particle effects
 ([design](superpowers/specs/2026-12-04-enchantment-vfx-design.md),
 [plan](superpowers/plans/2026-12-04-enchantment-vfx.md)). The spike comes first: Divine
-Judgment's blade motes, to check the asset pipeline's particle writer in game before the other
-seven looks are built. One new record, one changed field; masters still only `Skyrim.esm` and
-`Update.esm`, the plugin still ESL.
+Judgment's burning blade, checked in game before the other seven looks are built. One changed
+record; masters still only `Skyrim.esm` and `Update.esm`, the plugin still ESL.
 
 | Local id | Type | EditorID | What |
 |---|---|---|---|
-| `0xDCC` | ARTO (new) | `IsekaiArtDJBlade` | type *Enchantment Effect*, `MODL isekai\effects\dj_blade.nif` (two particle systems: dense palette embers, texture `vfx_ember.dds`, and a few small rising sparks, `vfx_mote.dds`, both in `textures\isekai\effects\`) |
-| `0xD9D` | MGEF (changed) | `IsekaiME_DivineJudgment` | `EnchantArt` = `0xDCC`; nothing else changed |
-| `0xD92` | EFSH (changed) | `IsekaiShaderDivineJudgmentBlade` | fill texture `isekai\effects\vfx_veins.dds` (own light veins with runes), palette `isekai\effects\vfx_goldpal.dds`, fill scroll V 0.4, fill scale 1/1; nothing else changed |
+| `0xD92` | EFSH (changed) | `IsekaiShaderDivineJudgmentBlade` | membrane: fill `isekai\effects\vfx_veins.dds` (own light veins with runes), palette `isekai\effects\vfx_goldpal.dds`, fill scroll V 0.4, fill scale 1/1. Particle shader on (*No Particle Shader* cleared): sprite `isekai\effects\vfx_ember.dds`, 50 births/s, life 1.0 ± 0.3 s, pushed 4 ± 2 off the surface, drifting up (accel Z 20), scale 3.0 → 1.2, colour keys white (the sprite carries its colours), one sprite (1 × 1) |
 
-The blade shader (`EnchantShader` `0xD92`) stays the blade's glow. Since 2026-12-04 it carries our
-own veins texture, scrolling along the blade, under the particle art (the owner's "burning blade").
+The first spike build (2026-12-04) added `ARTO 0xDCC IsekaiArtDJBlade` (`dj_blade.nif`, a
+particle box along the blade) as the MGEF's `EnchantArt`. In game the box had one fixed length:
+too long on short weapons, too short on long ones. The EFSH particle shader emits from the
+weapon's own mesh and so fits every weapon, so the `ARTO`, its mesh, `vfx_mote.dds` and the
+`EnchantArt` link are gone again; `IsekaiME_DivineJudgment` is as before the spike.
 
 ### How it was built
 
 Written byte-wise by `.superpowers/sdd/2026-12-04-enchantment-vfx/esp/vfx.py`, for the same
-reason as Parts L–N (CK 1.7.99 crashes). The `ARTO` is vanilla `ChillrendEnchFX`
-(`10A045`, Skyrim.esm) subrecord for subrecord, with these changed:
-
-| Subrecord | Value | Why |
-|---|---|---|
-| `EDID` | `IsekaiArtDJBlade` | |
-| `MODL` | `isekai\effects\dj_blade.nif` | our mesh; the vanilla NIF was a structure reference only |
-| `OBND` | `-1,14,-1` / `1,58,1` | the mesh's spawn box (1.5 × 44 × 1 around `0,36,0`, the blade in weapon space), rounded outward; vanilla's is all zero |
-| `MODT` | `02000000 00000000 00000000` | vanilla's is the form-version-39 hash list; our record is version 44, which reads `MODT` in the v2 layout (every v40+ `ARTO`/`STAT`/`WEAP` in Skyrim, Update and Dawnguard starts `02000000`). The same empty v2 block as `IsekaiArtSystemBreach` |
-| `DNAM` | `2` (Enchantment Effect) | unchanged |
-
-The record sits at the end of the existing `ARTO` group (after `0xD99`); record version 44,
-flags 0, as the other records the scripts wrote. `EnchantArt` is the dword at offset 116 of the
-MGEF's 152-byte `DATA`, patched in place from `0` to `0x02000DCC`.
+reason as Parts L–N (CK 1.7.99 crashes). It rebuilds `0xD92` in place: `ICON`, `ICO2` and `NAM8`
+swapped for our paths, and in the 400-byte `DATA` only these fields written: fill scroll V (48),
+birth ratio and persistent count (124, 128), lifetime ± (132, 136), speed along normal ± (140,
+224), initial velocity 1–3 (148–156, zeroed: vanilla pushed sideways), acceleration 1–3
+(160–168), scale keys (172, 176), colour keys 1–3 (188–196), alpha keys and times (200–220),
+texture count U/V (276, 280), colour scale (344), flags (384, only bit 3 cleared), fill scale
+U/V (388, 392). Offsets were matched value by value against houseCARL's field read of the
+record. The particle values are first guesses, to be tuned by eye in game.
 
 ### How it was verified
 
 Read back by an independent parser (`esp/verify.py` beside the script): every record parses to
-its exact length, the new `ARTO` has vanilla's subrecord order and vanilla's bytes in every
-field but the four above, the MGEF's `DATA` differs from before only in the 4 bytes at offset
-116, every other record is byte-identical, header count 112 = 98 records + 14 groups (+1), ESL
-flag, masters and next-object ID (`0x2314`) unchanged. The byte diff shows only the header
-count, the `EnchantArt` dword, the `ARTO` group's size and the inserted 127-byte record;
-everything after it is identical. houseCARL's record reader on the written file names
-`0xDCC` as `IsekaiArtDJBlade`, *EnchantmentEffect*, model `isekai\effects\dj_blade.nif`, and
-`IsekaiME_DivineJudgment.EnchantArt` = `0xDCC`.
-
-`node tools\check.mjs` gained *esp: every own ARTO model exists in the repo*: every `ARTO`'s
-`MODL` must name a file under `meshes\` (with `dj_blade.nif` taken away it fails, naming the
-record and the path).
+its exact length; header, record set, groups, masters, ESL flag and next-object ID equal the
+input's; `0xDCC` is absent; every record but `0xD92` is byte-identical; the MGEF's `EnchantArt`
+(DATA offset 116) is 0 and its hit/enchant shaders are still `0xD91`/`0xD92`; in `0xD92` the
+subrecord order is unchanged, the three paths are ours, only the *No Particle Shader* flag
+changed, and every changed `DATA` byte lies in the fields above. Result: 97 records, 26 648
+bytes. `node tools\check.mjs` 74/74.
 
 ### What is left
 
 Seeing it (test list
-[X0](superpowers/plans/2026-12-04-enchantment-vfx-testlist.md)): that the motes show on a
-drawn sword in third and first person, end on sheathe and unequip, and have no missing
-texture. The other seven looks follow once X0 passes.
+[X0](superpowers/plans/2026-12-04-enchantment-vfx-testlist.md)): that the embers hug the blade
+on a dagger, a sword and a greatsword, in third and first person, end on sheathe and unequip,
+and show no missing texture. Then tune birth rate, size and drift by eye. The other seven looks
+follow once X0 passes, through their EFSHs the same way.
 
 ---
 
