@@ -18,6 +18,7 @@ verified in game on 2026-09-11.
 **L is done too**, and without the Creation Kit — see Part L for why and for what to test.
 **M is done the same way** — the eight System enchantments; see Part M for the FormIDs.
 **N as well** — the twenty voice descriptors of the System and their sound category; see Part N.
+**O has started** — Divine Judgment's blade art, the spike for the enchantments' own effects; see Part O.
 The **G fix** is a single `FULL - Name` change — see the warning box in Part G. **J** only
 if you want to go further.
 
@@ -1016,6 +1017,65 @@ Hearing it (in game): that the System Voice slider moves the lines (and the Voic
 Effects sliders do not), that a line keeps playing while a System window is open, that they
 sound centred and unfaded wherever the player stands, and whether 10.57 dB of static
 attenuation (copied from the UI sounds) leaves them loud enough next to dialogue.
+
+---
+
+## Part O — Enchantment effects — **spike done, and not in the Creation Kit**
+
+The enchantments' own particle effects
+([design](superpowers/specs/2026-12-04-enchantment-vfx-design.md),
+[plan](superpowers/plans/2026-12-04-enchantment-vfx.md)). The spike comes first: Divine
+Judgment's blade motes, to check the asset pipeline's particle writer in game before the other
+seven looks are built. One new record, one changed field; masters still only `Skyrim.esm` and
+`Update.esm`, the plugin still ESL.
+
+| Local id | Type | EditorID | What |
+|---|---|---|---|
+| `0xDCC` | ARTO (new) | `IsekaiArtDJBlade` | type *Enchantment Effect*, `MODL isekai\effects\dj_blade.nif` (gold motes rising along the blade, texture `textures\isekai\effects\vfx_mote.dds`) |
+| `0xD9D` | MGEF (changed) | `IsekaiME_DivineJudgment` | `EnchantArt` = `0xDCC`; nothing else changed |
+
+The gold blade shader (`EnchantShader` `0xD92`) stays: the art adds the motes on top of it.
+
+### How it was built
+
+Written byte-wise by `.superpowers/sdd/2026-12-04-enchantment-vfx/esp/vfx.py`, for the same
+reason as Parts L–N (CK 1.7.99 crashes). The `ARTO` is vanilla `ChillrendEnchFX`
+(`10A045`, Skyrim.esm) subrecord for subrecord, with these changed:
+
+| Subrecord | Value | Why |
+|---|---|---|
+| `EDID` | `IsekaiArtDJBlade` | |
+| `MODL` | `isekai\effects\dj_blade.nif` | our mesh; the vanilla NIF was a structure reference only |
+| `OBND` | `-1,14,-1` / `1,58,1` | the mesh's spawn box (1.5 × 44 × 1 around `0,36,0`, the blade in weapon space), rounded outward; vanilla's is all zero |
+| `MODT` | `02000000 00000000 00000000` | vanilla's is the form-version-39 hash list; our record is version 44, which reads `MODT` in the v2 layout (every v40+ `ARTO`/`STAT`/`WEAP` in Skyrim, Update and Dawnguard starts `02000000`). The same empty v2 block as `IsekaiArtSystemBreach` |
+| `DNAM` | `2` (Enchantment Effect) | unchanged |
+
+The record sits at the end of the existing `ARTO` group (after `0xD99`); record version 44,
+flags 0, as the other records the scripts wrote. `EnchantArt` is the dword at offset 116 of the
+MGEF's 152-byte `DATA`, patched in place from `0` to `0x02000DCC`.
+
+### How it was verified
+
+Read back by an independent parser (`esp/verify.py` beside the script): every record parses to
+its exact length, the new `ARTO` has vanilla's subrecord order and vanilla's bytes in every
+field but the four above, the MGEF's `DATA` differs from before only in the 4 bytes at offset
+116, every other record is byte-identical, header count 112 = 98 records + 14 groups (+1), ESL
+flag, masters and next-object ID (`0x2314`) unchanged. The byte diff shows only the header
+count, the `EnchantArt` dword, the `ARTO` group's size and the inserted 127-byte record;
+everything after it is identical. houseCARL's record reader on the written file names
+`0xDCC` as `IsekaiArtDJBlade`, *EnchantmentEffect*, model `isekai\effects\dj_blade.nif`, and
+`IsekaiME_DivineJudgment.EnchantArt` = `0xDCC`.
+
+`node tools\check.mjs` gained *esp: every own ARTO model exists in the repo*: every `ARTO`'s
+`MODL` must name a file under `meshes\` (with `dj_blade.nif` taken away it fails, naming the
+record and the path).
+
+### What is left
+
+Seeing it (test list
+[X0](superpowers/plans/2026-12-04-enchantment-vfx-testlist.md)): that the motes show on a
+drawn sword in third and first person, end on sheathe and unequip, and have no missing
+texture. The other seven looks follow once X0 passes.
 
 ---
 

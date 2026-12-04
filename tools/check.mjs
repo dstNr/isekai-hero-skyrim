@@ -2063,6 +2063,29 @@ check("ESP: the storage chest's model is empty and ships", () => {
   return `MODL ${modl}; empty.nif is 1 × BSFadeNode, ${nif.length} bytes`;
 });
 
+check("esp: every own ARTO model exists in the repo", () => {
+  // An art object whose mesh does not ship shows nothing in game and logs nothing either.
+  // package.ps1 ships meshes/ as Data\Meshes, so MODL must name a file under meshes/.
+  const arts = parseEsp().recs.filter((r) => r.sig === "ARTO");
+  need(arts.length > 0, "no ARTO in the ESP — parser stale?");
+  const missing = [];
+  for (const r of arts) {
+    need(r.body.length > 0, `ARTO ${r.edid} is compressed, so its MODL cannot be read`);
+    let modl = null;
+    for (let i = 0; i + 6 <= r.body.length;) {
+      const size = r.body.readUInt16LE(i + 4);
+      if (r.body.subarray(i, i + 4).toString("ascii") === "MODL") {
+        modl = r.body.subarray(i + 6, i + 6 + size).toString("latin1").replace(/\0.*$/s, "");
+      }
+      i += 6 + size;
+    }
+    need(modl, `ARTO ${r.edid} has no MODL`);
+    if (!existsSync(join(ROOT, "meshes", ...modl.split("\\")))) missing.push(`${r.edid}: meshes\\${modl}`);
+  }
+  need(missing.length === 0, `ARTO model(s) missing from the repo: ${missing.join("; ")}`);
+  return `${arts.length} ARTO(s), every model present`;
+});
+
 /* -- 7. milestones --------------------------------------------------------- */
 
 check("milestones: keys and quest editor IDs are unique", () => {
