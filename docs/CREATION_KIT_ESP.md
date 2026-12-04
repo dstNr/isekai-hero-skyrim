@@ -1031,10 +1031,12 @@ seven looks are built. One new record, one changed field; masters still only `Sk
 
 | Local id | Type | EditorID | What |
 |---|---|---|---|
-| `0xDCC` | ARTO (new) | `IsekaiArtDJBlade` | type *Enchantment Effect*, `MODL isekai\effects\dj_blade.nif` (gold motes rising along the blade, texture `textures\isekai\effects\vfx_mote.dds`) |
+| `0xDCC` | ARTO (new) | `IsekaiArtDJBlade` | type *Enchantment Effect*, `MODL isekai\effects\dj_blade.nif` (two particle systems: dense palette embers, texture `vfx_ember.dds`, and a few small rising sparks, `vfx_mote.dds`, both in `textures\isekai\effects\`) |
 | `0xD9D` | MGEF (changed) | `IsekaiME_DivineJudgment` | `EnchantArt` = `0xDCC`; nothing else changed |
+| `0xD92` | EFSH (changed) | `IsekaiShaderDivineJudgmentBlade` | fill texture `isekai\effects\vfx_veins.dds` (own light veins with runes), palette `isekai\effects\vfx_goldpal.dds`, fill scroll V 0.4, fill scale 1/1; nothing else changed |
 
-The gold blade shader (`EnchantShader` `0xD92`) stays: the art adds the motes on top of it.
+The blade shader (`EnchantShader` `0xD92`) stays the blade's glow. Since 2026-12-04 it carries our
+own veins texture, scrolling along the blade, under the particle art (the owner's "burning blade").
 
 ### How it was built
 
