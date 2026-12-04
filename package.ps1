@@ -148,6 +148,10 @@ Copy-Item (Join-Path $root "icons\*.png") $icons
 Copy-Item (Join-Path $root "meshes") $stage -Recurse
 Copy-Item (Join-Path $root "textures") $stage -Recurse
 
+# --- Light Placer (optional): a warm-white light on Divine Judgment's blade shader (EFSH 0xD92).
+# Without Light Placer the file is simply never read.
+Copy-Item (Join-Path $root "LightPlacer") $stage -Recurse
+
 # --- sounds (only the four the mod actually plays) ---
 $sound = Join-Path $stage "Sound\fx\isekai"
 New-Item -ItemType Directory -Force $sound | Out-Null

@@ -1030,14 +1030,25 @@ record; masters still only `Skyrim.esm` and `Update.esm`, the plugin still ESL.
 
 | Local id | Type | EditorID | What |
 |---|---|---|---|
-| `0xD92` | EFSH (changed) | `IsekaiShaderDivineJudgmentBlade` | membrane: fill `isekai\effects\vfx_veins.dds` (own light veins with runes), palette `isekai\effects\vfx_goldpal.dds`, fill scroll V 0.4, fill scale 1/1. Particle shader on (*No Particle Shader* cleared, *Particle Animated* set): our looping flame flipbook `isekai\effects\vfx_flame.dds` (8 × 4 frames of a Mantaflow fire simulated and rendered in Blender, gold palette baked in), alpha-blended (SrcAlpha / Add / InvSrcAlpha) so the fire stays see-through, random start frame, 32 frames/s ± 4; 40 births/s, life 0.8 ± 0.2 s, pushed 2 ± 2 off the surface, rising (accel Z 25), scale 6 → 3, rotation ± 6°, no spin, colour keys white |
+| `0xD92` | EFSH (changed) | `IsekaiShaderDivineJudgmentBlade` | membrane: fill `isekai\effects\vfx_flameskin.dds` (own flame skin, greyscale, tiles both ways), fill scroll V 0.35, fill scale 1/1. Particle shader on (*No Particle Shader* cleared, *Particle Animated* and *Particle Grayscale Color* set): `EmbersHD\mx_fireatlas02sm.dds` from **Embers XD** (4 × 2 thin flame forms; referenced, never shipped), additive (SrcAlpha / Add / One), random start form, forms 0–7 looping, 6 frames per particle life ± 1; 40 births/s, life 0.9 ± 0.27 s, 0.3 ± 0.3 off the surface, rising (accel Z 6), scale 5 → 6, alpha 0 → 0.8 (at a third of the life) → 0, rotation ± 6°, no spin, colour keys white, colour scale 1.5. Both palettes (`NAM8`, `NAM9`): `isekai\effects\vfx_holypal.dds` |
 
-The flames replaced the first EFSH build's single ember sprite (`vfx_ember.dds`, additive) the same
-day, at the owner's request for a see-through fire on the weapon. The flipbook layout and the
-blend and animation values follow vanilla `AtronachFlameDeathFXS`. A first, formula-drawn flipbook
-looked fake to the owner; the frames now come from `isekai-asset-pipeline`
-`tools/blender/fire_flipbook.py` (48 rendered frames, cross-faded into a 32-frame loop by
-`vfx_textures.flame()`).
+The look is the owner's preview H of 2026-12-04 ("dezent", Blender renders of a longsword), the
+last of a row: our own ember sprite, then our own simulated flame flipbook, then Embers XD's real
+fire, whitened to a holy gold. The palette is looked up by the texture's **green** channel (Open
+Shaders `Effect.hlsl`, `GrayscaleToColor`), which follows the orange Embers atlas's brightness;
+it is black below 0.1, so under additive blending the faint halo around every Embers sprite adds
+nothing. The membrane reads the palette's alpha (*Membrane Grayscale Alpha*, indexed by texture
+alpha): 0.45 ×, so the skin stays a veil. `vfx_textures.holypal()` and `skin()` in
+`isekai-asset-pipeline` make both textures.
+
+**Light:** `LightPlacer\IsekaiHero\divine_judgment.json` hangs a warm-white light (vanilla
+`MagicLightWhite01`, colour 255/232/190, radius 128, fade 1.5) on `0xD92` through Light Placer's
+`formIDs`, the way CS Light lights vanilla magic shaders. Optional: without Light Placer nothing
+reads the file.
+
+**Sparks** from the preview are not in yet. The game draws one enchant shader per enchantment
+(the costliest effect's), and an EFSH has one particle texture, so the sparks need their own
+carrier: an art object per weapon type through Enchantment Art Extender, as Vibrant Weapons does.
 
 The first spike build (2026-12-04) added `ARTO 0xDCC IsekaiArtDJBlade` (`dj_blade.nif`, a
 particle box along the blade) as the MGEF's `EnchantArt`. In game the box had one fixed length:
@@ -1048,16 +1059,16 @@ weapon's own mesh and so fits every weapon, so the `ARTO`, its mesh, `vfx_mote.d
 ### How it was built
 
 Written byte-wise by `.superpowers/sdd/2026-12-04-enchantment-vfx/esp/vfx.py`, for the same
-reason as Parts L–N (CK 1.7.99 crashes). It rebuilds `0xD92` in place: `ICON`, `ICO2` and `NAM8`
-swapped for our paths, and in the 400-byte `DATA` only these fields written: fill scroll V (48),
-birth ratio and persistent count (124, 128), lifetime ± (132, 136), speed along normal ± (140,
-224), initial velocity 1–3 (148–156, zeroed: vanilla pushed sideways), acceleration 1–3
-(160–168), scale keys (172, 176), colour keys 1–3 (188–196), alpha keys and times (200–220),
-texture count U/V (276, 280), colour scale (344), flags (384, bit 3 cleared, bit 15 set), fill
-scale U/V (388, 392), and for the flames particle blend source / operation / destination (96, 100,
-108), rotation ± and spin ± (232–240) and the flipbook frames: start, start ±, end, loop start,
-loop start ±, frames per second ± (356–380). Offsets were matched value by value against houseCARL's field read of the
-record. The particle values are first guesses, to be tuned by eye in game.
+reason as Parts L–N (CK 1.7.99 crashes). It rebuilds `0xD92` in place: `ICON`, `ICO2`, `NAM8` and
+`NAM9` swapped for the paths above, and in the 400-byte `DATA` only these fields written: fill
+scroll V (48), birth ratio and persistent count (124, 128), lifetime ± (132, 136), speed along
+normal ± (140, 224), initial velocity 1–3 (148–156, zeroed: vanilla pushed sideways),
+acceleration 1–3 (160–168), scale keys (172, 176), colour keys 1–3 (188–196), alpha keys and times
+(200–220), texture count U/V (276, 280), colour scale (344), flags (384: bit 3 cleared, bits 15
+and 16 set), fill scale U/V (388, 392), particle blend source / operation / destination (96, 100,
+108), rotation ± and spin ± (232–240) and the flipbook: start, start ±, end, loop start, loop
+start ±, frame count ± (356–380). Offsets were matched value by value against houseCARL's field
+read of the record. The particle values are first guesses, to be tuned by eye in game.
 
 ### How it was verified
 
@@ -1065,19 +1076,22 @@ Read back by an independent parser (`esp/verify.py` beside the script): every re
 its exact length; header, record set, groups, masters, ESL flag and next-object ID equal the
 input's; `0xDCC` is absent; every record but `0xD92` is byte-identical; the MGEF's `EnchantArt`
 (DATA offset 116) is 0 and its hit/enchant shaders are still `0xD91`/`0xD92`; in `0xD92` the
-subrecord order is unchanged, the three paths are ours, only the *No Particle Shader* and
-*Particle Animated* flags changed, the blend is 5 / 1 / 6, the flipbook is 8 × 4 looping frames
-0–31, and every changed `DATA` byte lies in the fields above. Result: 97 records, 26 648 bytes.
-The flame atlas has its own test in the asset pipeline (`test_flame_atlas`: see-through at the
-core, free margins, the loop has no jump). `node tools\check.mjs` 74/74.
+subrecord order is unchanged, the four paths are the ones above, only the *No Particle Shader*,
+*Particle Animated* and *Particle Grayscale Color* flags changed, the blend is 5 / 1 / 2, the atlas
+is 4 × 2 with forms 0–7 looping at most 8 frames per life, the licks stay close and small, and
+every changed `DATA` byte lies in the fields above. Result: 97 records, 26 683 bytes. The palette,
+skin and sparks textures have their own test in the asset pipeline (`test_holypal_skin_sparks`).
+`node tools\check.mjs` 74/74.
 
 ### What is left
 
 Seeing it (test list
 [X0](superpowers/plans/2026-12-04-enchantment-vfx-testlist.md)): that the flames hug the blade
 on a dagger, a sword and a greatsword, in third and first person, end on sheathe and unequip,
-and show no missing texture. Then tune birth rate, size and drift by eye. The other seven looks
-follow once X0 passes, through their EFSHs the same way.
+and show no missing texture; where the light sits. Then tune birth rate, size, brightness and
+drift by eye, and add the sparks. Before a public release: Embers XD becomes a requirement, or the
+shader needs a fallback texture of our own. The other seven looks follow once X0 passes, through
+their EFSHs the same way.
 
 ---
 
