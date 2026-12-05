@@ -448,6 +448,7 @@ keep returning V1.
 - **UI sounds** by Nathan Gibson (Cyrex Studios) — [UI Sound Pack](https://cyrex-studios.itch.io/ui-sound-pack), used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **The System's voice** generated with [ElevenLabs](https://elevenlabs.io) text-to-speech (model `eleven_v4`, paid plan)
 - **Weapon meshes and textures** generated with [Meshy](https://www.meshy.ai), used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- **Divine Judgment flames**: *Flame03-hollow* and *SmallFlame01* flipbooks by Unity Labs ([Free VFX image sequences & flipbooks](https://unity.com/blog/engine-platform/free-vfx-image-sequences-flipbooks)), [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Crack texture *Cracks 10* from the [Noise Texture Pack](https://opengameart.org/content/noise-texture-pack) by Screaming Brain Studios, [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Both recoloured and re-laid out for the mod.
 - **Skill-tree node icons** by The Higalina Vault — [40 Spell Icons (Fantasy Style)](https://higalina.itch.io/40-spell-icons-fantasy-style-png-512x512). Every other icon in `icons/` is AI-generated artwork made for this mod.
 - **Crafting integration** — the Dimensional Storage reads/consumes the chest at a
   workbench without moving items, adapting the zero-transfer hooking technique from

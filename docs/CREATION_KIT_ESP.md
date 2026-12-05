@@ -1030,11 +1030,14 @@ record; masters still only `Skyrim.esm` and `Update.esm`, the plugin still ESL.
 
 | Local id | Type | EditorID | What |
 |---|---|---|---|
-| `0xD92` | EFSH (changed) | `IsekaiShaderDivineJudgmentBlade` | membrane: fill `isekai\effects\vfx_flameskin.dds` (own flame skin, greyscale, tiles both ways), fill scroll V 0.35, fill scale 1/1. Particle shader on (*No Particle Shader* cleared, *Particle Animated* and *Particle Grayscale Color* set): `EmbersHD\mx_fireatlas02sm.dds` from **Embers XD** (4 × 2 thin flame forms; referenced, never shipped), additive (SrcAlpha / Add / One), random start form, forms 0–7 looping, 6 frames per particle life ± 1; 40 births/s, life 0.9 ± 0.27 s, 0.3 ± 0.3 off the surface, rising (accel Z 6), scale 5 → 6, alpha 0 → 0.8 (at a third of the life) → 0, rotation ± 6°, no spin, colour keys white, colour scale 1.5. Both palettes (`NAM8`, `NAM9`): `isekai\effects\vfx_holypal.dds` |
+| `0xD92` | EFSH (changed) | `IsekaiShaderDivineJudgmentBlade` | membrane: fill `isekai\effects\vfx_cracks.dds` (golden crack lines from a CC0 noise, greyscale, tiles both ways), fill scroll V 0.35, fill scale 1/1. Particle shader on (*No Particle Shader* cleared, *Particle Animated* and *Particle Grayscale Color* set): `isekai\effects\vfx_holyflames.dds` (own 4 × 4 atlas: 8 frames each of two CC0 Unity Labs flame flipbooks), additive (SrcAlpha / Add / One), random start frame, frames 0–15 looping, 6 frames per particle life ± 1; 40 births/s, life 0.9 ± 0.27 s, 0.3 ± 0.3 off the surface, rising (accel Z 6), scale 5 → 6, alpha 0 → 0.8 (at a third of the life) → 0, rotation ± 6°, no spin, colour keys white, colour scale 1.5. Both palettes (`NAM8`, `NAM9`): `isekai\effects\vfx_holypal.dds` |
 
 The look is the owner's preview H of 2026-12-04 ("dezent", Blender renders of a longsword), the
 last of a row: our own ember sprite, then our own simulated flame flipbook, then Embers XD's real
-fire, whitened to a holy gold. The palette is looked up by the texture's **green** channel (Open
+fire, whitened to a holy gold. Preview I of 2026-12-05 then replaced both Embers XD and the flame skin with
+CC0 textures we ship (sources in the README credits): Unity Labs' *Flame03-hollow* and *SmallFlame01*
+share one atlas, so a particle can cross from one flame to the other mid-life, and a crack noise glows
+through the membrane. Embers XD is no longer referenced. The palette is looked up by the texture's **green** channel (Open
 Shaders `Effect.hlsl`, `GrayscaleToColor`), which follows the orange Embers atlas's brightness;
 it is black below 0.1, so under additive blending the faint halo around every Embers sprite adds
 nothing. The membrane reads the palette's alpha (*Membrane Grayscale Alpha*, indexed by texture
@@ -1089,8 +1092,7 @@ Seeing it (test list
 [X0](superpowers/plans/2026-12-04-enchantment-vfx-testlist.md)): that the flames hug the blade
 on a dagger, a sword and a greatsword, in third and first person, end on sheathe and unequip,
 and show no missing texture; where the light sits. Then tune birth rate, size, brightness and
-drift by eye, and add the sparks. Before a public release: Embers XD becomes a requirement, or the
-shader needs a fallback texture of our own. The other seven looks follow once X0 passes, through
+drift by eye, and add the sparks. The other seven looks follow once X0 passes, through
 their EFSHs the same way.
 
 ---
