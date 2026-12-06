@@ -21,7 +21,8 @@ namespace Isekai::EnchantVfx {
 
     void StormArc(RE::Actor* a_from, RE::Actor* a_to) {
         static auto* const fx = Effect(kStormArcFX);
-        if (!fx || !a_from || !a_to) {
+        // Nothing on a corpse (as Breach): a killing blow, or a jump that killed its target, shows no bolt.
+        if (!fx || !a_from || !a_to || a_from->IsDead() || a_to->IsDead()) {
             return;
         }
         // As VisualEffect.Play does with an RFCT: its art, turned toward the facing reference. A finite

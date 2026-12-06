@@ -6,6 +6,6 @@ namespace Isekai::EnchantVfx {
     // Main thread only.
 
     // Stormchain's jump: RFCT IsekaiFXStormArc's art on a_from (the struck target), turned toward a_to
-    // (a jump target), for Logic::kStormArcSeconds.
+    // (a jump target), for Logic::kStormArcSeconds. Nothing when either end is null or dead.
     void StormArc(RE::Actor* a_from, RE::Actor* a_to);
 }
