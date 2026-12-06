@@ -1095,6 +1095,40 @@ and show no missing texture; where the light sits. Then tune birth rate, size, b
 drift by eye, and add the sparks. The other seven looks follow once X0 passes, through
 their EFSHs the same way.
 
+### 2026-12-06: the flames move to Enchantment Art Extender
+
+In game the flames never showed on an enchanted dagger, only the membrane. Every vanilla weapon
+EFSH sets *No Particle Shader*; vanilla puts weapon particles into an `EnchantArt` mesh instead
+(`ChillrendEnchFX`). With one mesh per weapon type, the old fixed-length problem of `0xDCC` is gone,
+so the flames now come from Enchantment Art Extender (optional; owner: "Ja, bau das mit
+Enchantment Art Extender"). Built byte-wise by `.superpowers/sdd/2026-12-04-enchantment-vfx/esp/eae.py`
+on top of the shipped plugin:
+
+| Local id | Type | EditorID | What |
+|---|---|---|---|
+| `0xDD4` | KYWD (new, own top group in front of MGEF) | `IsekaiMagicDivineJudgment` | on `0xD9D IsekaiME_DivineJudgment` (`KSIZ`/`KWDA` before `DATA`). EAE matches on it, which also reaches player-made copies of the enchantment |
+| `0xDCD`–`0xDD3` | ARTO (new, EnchantmentEffect) | `IsekaiArtDJ_Dagger`, `_Sword`, `_Greatsword`, `_Waraxe`, `_Mace`, `_Battleaxe`, `_Warhammer` | modelled on vanilla `ChillrendEnchFX` (`10A045`); model `isekai\effects\dj_<type>.nif` |
+| `0xD92` | EFSH (changed) | `IsekaiShaderDivineJudgmentBlade` | *No Particle Shader* set again; the crack membrane is unchanged |
+
+`SKSE\Plugins\EnchantmentArtExtender\IsekaiHero.json` (repo: `EnchantmentArtExtender\IsekaiHero.json`)
+maps keyword `IsekaiMagicDivineJudgment` plus `WeapTypeDagger` / `Sword` / `Greatsword` / `WarAxe` /
+`Mace` / `Battleaxe` / `Warhammer` to the seven arts. Bows and staves get none.
+
+The meshes come from `isekai-asset-pipeline` (`build-enchant-vfx.py --only dj_<type>`): one particle
+system, vanilla flipbook fire's layout (`FireWallFX01`: sub-textures in `NiPSysData`,
+`BSPSysSubTexModifier` between rotation and scale), our 4 × 4 flame atlas with random start frame,
+6 ± 1 frames per life, coloured through `vfx_holypal.dds` (*Greyscale To Palette Color*), additive,
+in weapon space, licking toward the tip. Emitter box and centre per type measured from vanilla iron
+and daedric meshes (dagger blade 20 units, sword 48, greatsword 72; axe, mace and hammer heads as a
+block); births 0.75/s per unit of the box's longest side, at most 40 live particles. The atlas now
+has square slots (1024 × 1024): particle quads are square, so each 128 × 256 frame sits centred in a
+256 × 256 slot.
+
+Checked offline: the pipeline tests (`test_dj_flames_per_weapon_type`: layout, sub-texture list,
+modifier order, palette flags, budget, lengths) and a read-back of the plugin (records + groups =
+`HEDR` count 120, only `0xD92` and `0xD9D` changed, every other record byte-identical, the new
+records as above).
+
 ---
 
 ## Common pitfalls

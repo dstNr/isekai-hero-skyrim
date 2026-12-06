@@ -1,0 +1,37 @@
+[
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDCD",
+    "EnchantmentKeywords": [ "IsekaiMagicDivineJudgment" ],
+    "WeaponKeywords": [ "WeapTypeDagger" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDCE",
+    "EnchantmentKeywords": [ "IsekaiMagicDivineJudgment" ],
+    "WeaponKeywords": [ "WeapTypeSword" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDCF",
+    "EnchantmentKeywords": [ "IsekaiMagicDivineJudgment" ],
+    "WeaponKeywords": [ "WeapTypeGreatsword" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDD0",
+    "EnchantmentKeywords": [ "IsekaiMagicDivineJudgment" ],
+    "WeaponKeywords": [ "WeapTypeWarAxe" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDD1",
+    "EnchantmentKeywords": [ "IsekaiMagicDivineJudgment" ],
+    "WeaponKeywords": [ "WeapTypeMace" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDD2",
+    "EnchantmentKeywords": [ "IsekaiMagicDivineJudgment" ],
+    "WeaponKeywords": [ "WeapTypeBattleaxe" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDD3",
+    "EnchantmentKeywords": [ "IsekaiMagicDivineJudgment" ],
+    "WeaponKeywords": [ "WeapTypeWarhammer" ]
+  }
+]

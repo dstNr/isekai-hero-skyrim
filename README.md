@@ -291,6 +291,7 @@ without SkyrimNet, and can be switched off in `IsekaiHero.ini`.
 | **Required** | [Magelight UI](https://www.nexusmods.com/skyrimspecialedition/mods/193303) **1.7.0 or newer** — draws every screen of the mod |
 | **Optional** | [SkyUI](https://www.nexusmods.com/skyrimspecialedition/mods/12604) + [MCM Helper](https://www.nexusmods.com/skyrimspecialedition/mods/53000) — for the MCM component |
 | **Optional** | [SkyrimNet](https://github.com/MinLL/SkyrimNet-GamePlugin) — for AI NPC awareness |
+| **Optional** | [Enchantment Art Extender](https://www.nexusmods.com/skyrimspecialedition/mods/105492) — Divine Judgment's flames on the weapon (without it the blade keeps its glowing cracks only) |
 
 <details>
 <summary><b>Skyrim VR (experimental)</b></summary>

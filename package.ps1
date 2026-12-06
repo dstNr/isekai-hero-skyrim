@@ -152,6 +152,12 @@ Copy-Item (Join-Path $root "textures") $stage -Recurse
 # Without Light Placer the file is simply never read.
 Copy-Item (Join-Path $root "LightPlacer") $stage -Recurse
 
+# --- Enchantment Art Extender (optional): Divine Judgment's flames, one mesh per weapon type.
+# Without EAE the file is never read and the blade keeps only its crack membrane.
+$eae = Join-Path $plugins "EnchantmentArtExtender"
+New-Item -ItemType Directory -Force $eae | Out-Null
+Copy-Item (Join-Path $root "EnchantmentArtExtender\IsekaiHero.json") $eae
+
 # --- sounds (only the four the mod actually plays) ---
 $sound = Join-Path $stage "Sound\fx\isekai"
 New-Item -ItemType Directory -Force $sound | Out-Null
