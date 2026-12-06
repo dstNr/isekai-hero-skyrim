@@ -1169,7 +1169,7 @@ Second step, same `vfx6.py` / `verify6.py`.
 
 | Local id | Type | EditorID | What |
 |---|---|---|---|
-| `0xDE7`–`0xDEA` | ARTO (new, MagicHitEffect) | `IsekaiArtBulwarkIdle`, `IsekaiArtThornIdle`, `IsekaiArtPhoenixIdle`, `IsekaiArtVoidIdle` | modelled on `AbsorbSpellHitEffect01`; models `isekai\effectsulwark_idle.nif`, `thorn_idle.nif`, `phoenix_idle.nif`, `void_idle.nif`; `HitEffectArt` (96) of `0xDA6 IsekaiME_Bulwark`, `0xDA7 IsekaiME_Thorncrown`, `0xDA8 IsekaiME_PhoenixHeart`, `0xDAA IsekaiME_VoidstepSpeed`, whose **FXPersist** stays set: the art stays while the armor is worn and goes with the effect |
+| `0xDE7`–`0xDEA` | ARTO (new, MagicHitEffect) | `IsekaiArtBulwarkIdle`, `IsekaiArtThornIdle`, `IsekaiArtPhoenixIdle`, `IsekaiArtVoidIdle` | modelled on `AbsorbSpellHitEffect01`; models `isekai\effects\bulwark_idle.nif`, `thorn_idle.nif`, `phoenix_idle.nif`, `void_idle.nif`; `HitEffectArt` (96) of `0xDA6 IsekaiME_Bulwark`, `0xDA7 IsekaiME_Thorncrown`, `0xDA8 IsekaiME_PhoenixHeart`, `0xDAA IsekaiME_VoidstepSpeed`, whose **FXPersist** stays set: the art stays while the armor is worn and goes with the effect |
 | `0xD95`–`0xD97` | EFSH (changed) | `IsekaiShaderBulwark`, `…Thorncrown`, `…PhoenixHeart` | fill `vfx_bulwarkcells.dds` (*Voronoi 10*), `vfx_thorncracks.dds` (*Cracks 7*, lines bright), `vfx_phoenixveins.dds` (*Super Perlin 11*); fill persistent and full alpha → 0.1 (32, 84); particle shader off (flags 384 \| `0x08`), so the idle particles are only the art's |
 | `0xD98` | EFSH (changed) | `IsekaiShaderVoidstep` | fill as it was; holes `vfx_voidholes.dds` (*Super Perlin 2*, `NAM7`), holes end time 10 → 2 s (252) and end value 0 → 120 (260), so the holes stay; fill alpha 0.1; particle shader off |
 
@@ -1188,6 +1188,32 @@ names a node; Thorncrown and Phoenix Heart name `MagicEffectsNode` as vanilla cl
 Checked offline: `test_armor_idles`, `test_armor_idle_textures`, `test_cloak_reference_attach`, and
 `verify6.py`: `HEDR` 142, only the thirteen records named in both steps changed (`0xDA4` byte-identical to
 the shipped plugin), FXPersist set on the four armor effects.
+
+### 2026-12-06: Soul Rend stream, Stormchain jump arc
+
+Third step, same `vfx6.py` / `verify6.py`.
+
+| Local id | Type | EditorID | What |
+|---|---|---|---|
+| `0xDEB`, `0xDEC` | ARTO (new, MagicHitEffect) | `IsekaiArtSoulStream`, `IsekaiArtStormArc` | modelled on `AbsorbSpellHitEffect01`; models `isekai\effects\soul_stream.nif`, `isekai\effects\storm_arc.nif` |
+| `0xDED`, `0xDEE` | RFCT (new, new top group before `QUST`) | `IsekaiFXSoulStream`, `IsekaiFXStormArc` | `DATA` = art `0xDEB` / `0xDEC`, no shader, flags Face Target (1), laid out as vanilla `AbsorbTargetVFX01` (`0ABEFB`) |
+| `0xDA3` | MGEF (changed) | `IsekaiME_SoulRendHealth` | `magicAbsorbFXScript`: `TargetVFX` `AbsorbTargetVFX01` → `0xDED`, `CasterVFX` `AbsorbCastVFX01` → none |
+| `0xDA4` | MGEF (changed) | `IsekaiME_SoulRendMagicka` | `magicAbsorbFXScript`: `TargetVFX` and `CasterVFX` (the blue magicka beams) → none; `HitEffectArt` stays 0 |
+
+- **Soul Rend stream.** The absorb script plays `TargetVFX` on the target facing the attacker
+  (`VisualEffect.Play(target, 2.0, caster)`) and stops it when the 1 s effect ends. About 25 dark-red soul wisps
+  (the soul smoke atlas through `vfx_soulpal.dds`, alpha blended) drift off the body and are drawn along the art's
+  +Z (toward the attacker) to the vanilla stream's reach of 372 units, gone by 0.95 s; plus the System accent.
+  Ruling 2026-12-06: one hit plays one stream, so `0xDA3` carries it and `0xDA4` plays none (as with the hit art).
+- **Stormchain arc.** The plugin (`EnchantVfx::StormArc`) applies `0xDEE`'s art on the struck target, facing each
+  jump target, for 0.4 s: Calinou lightning frames (`vfx_stormarcs.dds` through `vfx_stormpal.dds`, additive)
+  flickering along +Z over 800 units, kept on the line (local space), and a small System accent. Ruling
+  2026-12-06: art facing another actor cannot stretch to its distance (pipeline `docs/EFFECTS.md`), so the arc
+  has one fixed reach equal to `Logic::kStormchainRange`; short jumps overshoot visually.
+
+Checked offline: `test_connection_reference`, `test_soul_stream`, `test_storm_arc` (one hit with three arcs stays
+inside 200 particles) and `verify6.py`: `HEDR` 147, the new group before `QUST`, only the fourteen records named
+in the three steps changed, `0xDA4` changed only in its script's two visual effects.
 
 ---
 

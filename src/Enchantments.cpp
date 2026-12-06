@@ -1,6 +1,7 @@
 #include "Enchantments.h"
 
 #include "EnchantLogic.h"
+#include "EnchantVfx.h"
 #include "FrameTick.h"
 #include "Plugin.h"
 #include "TickThrottle.h"
@@ -289,6 +290,7 @@ namespace Isekai::Enchantments {
             // The jump spell holds no carrier, so a jump never starts another chain.
             for (const auto i : Logic::PickChainTargets(candidates, Logic::kStormchainMaxJumps, Logic::kStormchainRange)) {
                 caster->CastSpellImmediate(g_stormchainJump, false, actors[i], 1.0f, false, *magnitude, attacker);
+                EnchantVfx::StormArc(target, actors[i]);   // the bolt from the struck target to this one
             }
         }
 

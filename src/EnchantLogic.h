@@ -65,6 +65,10 @@ namespace Isekai::Enchant::Logic {
 
     inline constexpr float       kStormchainRange = 800.0f;
     inline constexpr std::size_t kStormchainMaxJumps = 3;
+    // The jump arc (meshes/isekai/effects/storm_arc.nif) has one fixed reach along its facing axis: art facing
+    // another actor cannot stretch to its distance (ruling 2026-12-06), so short jumps overshoot visually.
+    inline constexpr float kStormArcReach = kStormchainRange;
+    inline constexpr float kStormArcSeconds = 0.4f;
 
     inline constexpr std::uint32_t kMaxSavedCooldowns = 4096;
 

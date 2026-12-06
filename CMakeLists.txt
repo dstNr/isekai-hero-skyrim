@@ -73,6 +73,8 @@ add_commonlibsse_plugin(
         src/CraftHooks.cpp
         src/CraftHooks.h
         src/EnchantLogic.h
+        src/EnchantVfx.cpp
+        src/EnchantVfx.h
         src/Enchantments.cpp
         src/Enchantments.h
         src/ModAPI.cpp

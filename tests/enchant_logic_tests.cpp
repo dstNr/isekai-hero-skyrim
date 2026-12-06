@@ -41,6 +41,22 @@ namespace {
         EXPECT(PickChainTargets(c, 0, 800.f).empty());
         EXPECT(PickChainTargets({}, 3, 800.f).empty());
     }
+    // One arc per jump target (the picked ones). The arc mesh has one fixed reach (ruling 2026-12-06: the art
+    // cannot follow the jump distance), so it must reach every target the chain can pick, and it is trigger art:
+    // gone within 2 s.
+    void StormArc() {
+        std::vector<Candidate> c = {
+            {kStormchainRange, true, true, false, false},          // at the very edge of the range
+            {kStormchainRange + 1.f, true, true, false, false},    // just out: no jump, no arc
+            {10.f, true, true, false, false},
+        };
+        const auto picked = PickChainTargets(c, kStormchainMaxJumps, kStormchainRange);
+        EXPECT((picked == std::vector<std::size_t>{2, 0}));
+        for (const auto i : picked) {
+            EXPECT(c[i].distance <= kStormArcReach);
+        }
+        EXPECT(kStormArcSeconds > 0.f && kStormArcSeconds <= 2.f);
+    }
     void Reflect() {
         EXPECT(ReflectFraction(30.f) == 0.30f);
         EXPECT(ReflectFraction(250.f) == 0.90f);   // helper clamp only (plugin fallback, not wired); the shipped cap is the ESP base 13
@@ -78,6 +94,7 @@ int main() {
     struct Test { const char* name; void (*fn)(); };
     const Test tests[] = {
         { "Chain", Chain },
+        { "StormArc", StormArc },
         { "Reflect", Reflect },
         { "Phoenix", Phoenix },
         { "Strongest", Strongest },
