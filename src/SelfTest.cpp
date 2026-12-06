@@ -458,6 +458,40 @@ namespace Isekai::SelfTest {
                 std::to_string(resolved) + " of 8 resolved" + (bad.empty() ? "" : "; " + bad));
         }
 
+        // Every art record of the enchantment effects (plan 2026-12-06-enchantment-vfx-six, Tasks 1-4) plus
+        // Divine Judgment's seven Enchantment Art Extender arts: 33 ARTO and 2 RFCT = 35. A miss is an effect
+        // the game never shows; the keywords 0xDD4/0xDE3/0xDE4 are not art.
+        void CheckEnchantVfx(std::vector<Result>& out) {
+            static constexpr RE::FormID kArts[] = {
+                0xDCD, 0xDCE, 0xDCF, 0xDD0, 0xDD1, 0xDD2, 0xDD3,   // Divine Judgment, EAE, per weapon type
+                0xDD5, 0xDD6, 0xDD7, 0xDD8, 0xDD9, 0xDDA, 0xDDB,   // Stormchain, EAE, per weapon type
+                0xDDC, 0xDDD, 0xDDE, 0xDDF, 0xDE0, 0xDE1, 0xDE2,   // Soul Rend, EAE, per weapon type
+                0xDE5, 0xDE6,                                      // Stormchain and Soul Rend hit art
+                0xDE7, 0xDE8, 0xDE9, 0xDEA,                        // Bulwark, Thorncrown, Phoenix, Voidstep idles
+                0xDEB, 0xDEC,                                      // Soul Rend stream and Stormchain arc art
+                0xDEF, 0xDF0, 0xDF1, 0xDF2,                        // reactions, rescue, landing (DLL)
+            };
+            static constexpr RE::FormID kEffects[] = { 0xDED, 0xDEE };   // RFCT stream and arc
+            std::size_t resolved = 0;
+            std::string missing;
+            const auto count = [&](RE::FormID a_id, bool a_ok) {
+                resolved += a_ok ? 1 : 0;
+                if (!a_ok) {
+                    missing += std::format("{}{:#05x}", missing.empty() ? "" : " ", a_id);
+                }
+            };
+            for (const auto id : kArts) {
+                count(id, Plugin::LookupOurForm<RE::BGSArtObject>(id) != nullptr);
+            }
+            for (const auto id : kEffects) {
+                const auto* fx = Plugin::LookupOurForm<RE::BGSReferenceEffect>(id);
+                count(id, fx && fx->data.artObject);
+            }
+            const auto total = std::size(kArts) + std::size(kEffects);
+            Add(out, resolved == total, false, "isekai.enchantvfx",
+                std::format("{} of {} resolved{}", resolved, total, missing.empty() ? "" : "; missing " + missing));
+        }
+
         // The interface chrome — status buttons, blessing choice, rank insignia. Unlike
         // the tree and shop icons these are named inline rather than in a table, and the
         // rank ones are derived from a letter, so nothing at runtime would otherwise
@@ -670,6 +704,7 @@ namespace Isekai::SelfTest {
         CheckUiIcons(out);
         CheckCrafting(out);
         CheckEnchantments(out);
+        CheckEnchantVfx(out);
         CheckModApi(out);
         CheckReadiness(out);
         CheckHotkeys(out);

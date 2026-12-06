@@ -1,0 +1,32 @@
+[
+  {
+    "models": ["isekai\\effects\\phoenix_rescue.nif"],
+    "lights": [
+      {
+        "points": [[0.0, 0.0, 95.0]],
+        "data": {
+          "flags": "PortalStrict|Linear",
+          "light": "MagicLightWhite01",
+          "color": [255, 220, 160],
+          "radius": 320,
+          "fade": 2.0
+        }
+      }
+    ]
+  },
+  {
+    "models": ["isekai\\effects\\thorn_react.nif"],
+    "lights": [
+      {
+        "points": [[0.0, 0.0, 0.0]],
+        "data": {
+          "flags": "PortalStrict|Linear",
+          "light": "MagicLightWhite01",
+          "color": [255, 60, 50],
+          "radius": 160,
+          "fade": 1.0
+        }
+      }
+    ]
+  }
+]

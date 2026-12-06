@@ -50,4 +50,28 @@ namespace Isekai::Enchantments {
     // The three plugin effects (Stormchain, System Breach, Phoenix Heart's rescue), for any
     // actor who wields or wears the item. kDataLoaded, after Resolve().
     void Install();
+
+    // Shared with EnchantVfx. Main thread only.
+    // The actor behind a FormID while it is still there and enabled (a task may run after it went).
+    [[nodiscard]] RE::Actor* LiveActor(RE::FormID a_id);
+    // Does a_actor carry an active, undispelled effect of a_effect (from any caster)? False for null.
+    [[nodiscard]] bool HasEffect(RE::Actor* a_actor, const RE::EffectSetting* a_effect);
+
+    // Event sinks may run off the main thread, so they only queue. Nothing thrown may reach the
+    // game's event source or its task queue.
+    template <class F>
+    void OnMainThread(const char* a_what, F a_work) noexcept {
+        try {
+            if (auto* tasks = SKSE::GetTaskInterface()) {
+                tasks->AddTask([a_what, a_work]() {
+                    try {
+                        a_work();
+                    } catch (...) {
+                        logger::error("Enchantments: {} failed", a_what);
+                    }
+                });
+            }
+        } catch (...) {
+        }
+    }
 }

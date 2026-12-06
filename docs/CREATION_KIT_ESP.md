@@ -1215,6 +1215,42 @@ Checked offline: `test_connection_reference`, `test_soul_stream`, `test_storm_ar
 inside 200 particles) and `verify6.py`: `HEDR` 147, the new group before `QUST`, only the fourteen records named
 in the three steps changed, `0xDA4` changed only in its script's two visual effects.
 
+### 2026-12-06: runtime moments (hit, rescue, landing)
+
+Fourth step, same `vfx6.py` / `verify6.py`. No record carries these: the plugin plays them (`EnchantVfx`).
+
+| Local id | Type | EditorID | What |
+|---|---|---|---|
+| `0xDEF` | ARTO (new, MagicHitEffect) | `IsekaiArtBulwarkReact` | `isekai\effects\bulwark_react.nif`, 1.2 s, at the feet: a burst of Voronoi cells about the body and a blue ground ring |
+| `0xDF0` | ARTO (new, MagicHitEffect) | `IsekaiArtThornReact` | `isekai\effects\thorn_react.nif`, 1.0 s, on `MagicEffectsNode`, turned toward the attacker: red sparks and *Cracks 7* thorns thrown along +Z |
+| `0xDF1` | ARTO (new, MagicHitEffect) | `IsekaiArtPhoenixRescue` | `isekai\effects\phoenix_rescue.nif`, 2.0 s, at the feet: one FireBall02 burst at the chest, a fire ring, falling embers, a white core |
+| `0xDF2` | ARTO (new, MagicHitEffect) | `IsekaiArtVoidLand` | `isekai\effects\void_land.nif`, 1.0 s, at the feet: a violet smoke ring and a rising DiscSmoke01 whirl |
+
+Each carries the cyan System accent, plays once (no loop), and stays under 200 particles; Bulwark and
+Thorncrown on one hit together under 120.
+
+- **When.** The `TESHitEvent` sink queues one task per hit; on the main thread it runs Phoenix Heart's rescue,
+  then `EnchantVfx::OnWearerHit`: Bulwark's reaction if the struck actor carries `0xDA6`, Thorncrown's (facing
+  the attacker) if it carries `0xDA7` and the attacker is another live actor. Each kind at most once per actor
+  per 0.4 s (`Logic::ReactionThrottle`). Nothing on a dead, disabled, deleted or unloaded actor.
+- **Phoenix rescue.** `OnRescue` replaces the 2 s `ApplyEffectShader` flash the rescue played before.
+- **Voidstep landing.** Player only (ruling 2026-12-06). A frame-tick listener keeps an animation-graph sink on
+  the player (re-attached after a load or a new graph). The tag is `JumpLandEnd`: in vanilla
+  `animationdatasinglefile.txt` the landing clip `MT_JumpLand` raises it at 0.07 s; `JumpLand` and
+  `JumpLandDirectional` appear only as the fall loops' fail-safe triggers. Not confirmed in game.
+- **Light.** No vanilla magic NIF carries a `NiPointLight` (945 meshes under `magic\` and `effects\` scanned);
+  vanilla magic lights are `LIGH` records. So `LightPlacer\IsekaiHero\enchant_moments.json` hangs a light on the
+  two meshes through Light Placer's `models`: Phoenix rescue gold-white 255/220/160, radius 320, at the chest;
+  Thorncrown red 255/60/50, radius 160. The light goes with the art. No `LIGH` record (`0xDF3` stays free).
+  Optional: without Light Placer nothing reads the file.
+
+Self-test row `isekai.enchantvfx`: every ARTO and RFCT of Part O's enchantment effects (35: `0xDCD`–`0xDD3`,
+`0xDD5`–`0xDE2`, `0xDE5`–`0xDF2`) resolves.
+
+Checked offline: `test_bulwark_react`, `test_thorn_react`, `test_phoenix_rescue`, `test_void_land`,
+`test_reaction_textures`, the `ReactionReady` / `ReactionSet` unit tests, and `verify6.py`: `HEDR` 151, 135
+records, only the fourteen changed records of the earlier steps changed, 30 new.
+
 ---
 
 ## Common pitfalls

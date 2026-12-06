@@ -1,5 +1,5 @@
 // Unit tests for src/EnchantLogic.h: the engine-free rules of the System enchantments
-// (chain target pick, reflect cap, phoenix rescue gate, strongest magnitude, co-save bound),
+// (chain target pick, reflect cap, phoenix rescue gate, strongest magnitude, co-save bound, reaction throttle),
 // without Skyrim. Run with tools/run-unit-tests.ps1.
 
 #include "../src/EnchantLogic.h"
@@ -88,6 +88,49 @@ namespace {
         EXPECT(CooldownCountAcceptable(4096));
         EXPECT(!CooldownCountAcceptable(4097));
     }
+    // Flurries (Review Focus 2): one reaction per actor and kind per 0.4 s.
+    void ReactionReadyTest() {
+        EXPECT(!ReactionReady(10.0, 10.39));
+        EXPECT(ReactionReady(0.0, 0.4));
+        EXPECT(ReactionReady(10.0, 10.5));
+        EXPECT(ReactionReady(-std::numeric_limits<double>::infinity(), 0.0));   // the first reaction ever
+        EXPECT(kReactionGapSeconds == 0.4);
+    }
+    // A wearer of Bulwark and Thorncrown gets both reactions from one hit, each throttled on its own; another
+    // wearer is not held up by the first.
+    void ReactionSet() {
+        ReactionThrottle t;
+        EXPECT(t.Take(7, Reaction::kBulwark, 100.0));
+        EXPECT(t.Take(7, Reaction::kThorn, 100.0));      // same hit, other kind
+        EXPECT(!t.Take(7, Reaction::kBulwark, 100.2));   // a second attacker inside 0.4 s
+        EXPECT(!t.Take(7, Reaction::kThorn, 100.3));
+        EXPECT(t.Take(8, Reaction::kBulwark, 100.2));    // another wearer
+        EXPECT(t.Take(7, Reaction::kBulwark, 100.4));
+        EXPECT(!t.Take(7, Reaction::kThorn, 100.39));    // its own clock: still the hit at 100.0
+        EXPECT(t.Take(7, Reaction::kThorn, 100.45));
+        EXPECT(t.Take(7, Reaction::kLanding, 100.45));
+        // attackers every 0.13 s for 2.6 s: one reaction per 0.4 s (at 0, 0.52, 1.04, 1.56, 2.08)
+        ReactionThrottle f;
+        int fired = 0;
+        for (int i = 0; i < 20; ++i) {
+            fired += f.Take(1, Reaction::kThorn, 200.0 + i * 0.13) ? 1 : 0;
+        }
+        EXPECT(fired == 5);
+        // the store stays bounded: old entries go once it is full
+        ReactionThrottle big;
+        for (std::uint32_t a = 0; a < 3 * kMaxReactionEntries; ++a) {
+            big.Take(a, Reaction::kBulwark, static_cast<double>(a));
+        }
+        EXPECT(big.Size() <= kMaxReactionEntries);
+    }
+    // Every trigger art lasts a finite time, gone within 2 s (trigger budget).
+    void MomentDurations() {
+        for (const float s : { kBulwarkReactSeconds, kThornReactSeconds, kPhoenixRescueSeconds, kVoidLandSeconds }) {
+            EXPECT(s > 0.f && s <= 2.f);
+        }
+        EXPECT(kBulwarkReactSeconds == 1.2f && kThornReactSeconds == 1.0f);
+        EXPECT(kPhoenixRescueSeconds == 2.0f && kVoidLandSeconds == 1.0f);
+    }
 }
 
 int main() {
@@ -101,6 +144,9 @@ int main() {
         { "CooldownBound", CooldownBound },
         { "CooldownLive", CooldownLiveTest },
         { "ReadyAtClamp", ReadyAtClamp },
+        { "ReactionReady", ReactionReadyTest },
+        { "ReactionSet", ReactionSet },
+        { "MomentDurations", MomentDurations },
     };
 
     int failedTests = 0;

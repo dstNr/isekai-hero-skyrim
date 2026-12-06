@@ -3,6 +3,7 @@
 #include "Config.h"
 #include "Loc.h"
 #include "CraftHooks.h"
+#include "EnchantVfx.h"
 #include "Enchantments.h"
 #include "FrameTick.h"
 #include "ModAPI.h"
@@ -1258,7 +1259,8 @@ namespace Isekai {
                 SkyrimNet::Install();   // optional AI-NPC context; no-op without SkyrimNet
                 Progression::Install();
                 Quests::Install();      // watches kills for the standing objective
-                Enchantments::Install();  // stormchain, system breach, phoenix rescue
+                Enchantments::Install();  // stormchain, system breach, phoenix rescue, armor reactions
+                EnchantVfx::Install();    // voidstep landing: a sink on the player's graph, kept on the frame tick
                 Professions::Install();  // harvesting and crafting feed the System
                 GuildBridge::Install();  // Adventurers Guild work, when that mod is there
                 InstallConsoleCommand();  // IsekaiPoints [n]

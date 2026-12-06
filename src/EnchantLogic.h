@@ -8,6 +8,7 @@
 #include <cstdint>
 #include <optional>
 #include <span>
+#include <unordered_map>
 #include <vector>
 
 namespace Isekai::Enchant::Logic {
@@ -69,6 +70,46 @@ namespace Isekai::Enchant::Logic {
     // another actor cannot stretch to its distance (ruling 2026-12-06), so short jumps overshoot visually.
     inline constexpr float kStormArcReach = kStormchainRange;
     inline constexpr float kStormArcSeconds = 0.4f;
+
+    // Runtime moments (plan 2026-12-06-enchantment-vfx-six, Task 4): the plugin's ApplyArtObject durations,
+    // equal to each mesh's sequence length (meshes/isekai/effects/<name>.nif).
+    inline constexpr float kBulwarkReactSeconds = 1.2f;   // bulwark_react.nif
+    inline constexpr float kThornReactSeconds = 1.0f;     // thorn_react.nif
+    inline constexpr float kPhoenixRescueSeconds = 2.0f;  // phoenix_rescue.nif, in place of the 2 s shader flash
+    inline constexpr float kVoidLandSeconds = 1.0f;       // void_land.nif
+
+    // Flurries: at most one reaction per actor and kind per 0.4 s.
+    inline constexpr double kReactionGapSeconds = 0.4;
+    inline bool ReactionReady(double a_lastAt, double a_now) { return a_now - a_lastAt >= kReactionGapSeconds; }
+
+    enum class Reaction : std::uint8_t { kBulwark, kThorn, kLanding };
+
+    inline constexpr std::size_t kMaxReactionEntries = 256;
+
+    // Last reaction per (actor, kind). Main thread only, no lock.
+    class ReactionThrottle {
+    public:
+        // True, and the time taken, when this actor's reaction of this kind is ready.
+        bool Take(std::uint32_t a_actor, Reaction a_kind, double a_now) {
+            const auto key = (static_cast<std::uint64_t>(a_actor) << 8) | static_cast<std::uint8_t>(a_kind);
+            const auto it = _lastAt.find(key);
+            if (it != _lastAt.end() && !ReactionReady(it->second, a_now)) {
+                return false;
+            }
+            if (it == _lastAt.end() && _lastAt.size() >= kMaxReactionEntries) {
+                std::erase_if(_lastAt, [a_now](const auto& e) { return ReactionReady(e.second, a_now); });
+                if (_lastAt.size() >= kMaxReactionEntries) {   // all of them inside one gap: start over
+                    _lastAt.clear();
+                }
+            }
+            _lastAt[key] = a_now;
+            return true;
+        }
+        std::size_t Size() const { return _lastAt.size(); }
+
+    private:
+        std::unordered_map<std::uint64_t, double> _lastAt;
+    };
 
     inline constexpr std::uint32_t kMaxSavedCooldowns = 4096;
 

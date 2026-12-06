@@ -42,14 +42,12 @@ namespace Isekai::Enchantments {
         constexpr RE::FormID kPhoenixCarrier = 0xDA9;
         constexpr RE::FormID kStormchainJump = 0xDB4;
         constexpr RE::FormID kBreachArt = 0xD99;
-        constexpr RE::FormID kPhoenixShader = 0xD97;   // IsekaiShaderPhoenixHeart, the ember look
 
         RE::EffectSetting*   g_stormchainCarrier = nullptr;
         RE::EffectSetting*   g_breachCarrier = nullptr;
         RE::EffectSetting*   g_phoenixCarrier = nullptr;
         RE::SpellItem*       g_stormchainJump = nullptr;
         RE::BGSArtObject*    g_breachArt = nullptr;
-        RE::TESEffectShader* g_phoenixShader = nullptr;
 
         template <class T>
         T* Lookup(RE::FormID a_localID, const char* a_what) {
@@ -71,7 +69,6 @@ namespace Isekai::Enchantments {
         g_phoenixCarrier = Lookup<RE::EffectSetting>(kPhoenixCarrier, "MGEF");
         g_stormchainJump = Lookup<RE::SpellItem>(kStormchainJump, "SPEL");
         g_breachArt = Lookup<RE::BGSArtObject>(kBreachArt, "ARTO");
-        g_phoenixShader = Lookup<RE::TESEffectShader>(kPhoenixShader, "EFSH");
         logger::info("Enchantments: {} of {} System enchantments resolved", Resolved(),
                      g_entries.size());
     }
@@ -220,16 +217,14 @@ namespace Isekai::Enchantments {
         g_readyAt = std::move(readyAt);
     }
 
+    // Inside a task the actor may be gone; a FormID lookup re-validates it.
+    RE::Actor* LiveActor(RE::FormID a_id) {
+        auto* actor = a_id ? RE::TESForm::LookupByID<RE::Actor>(a_id) : nullptr;
+        return actor && !actor->IsDeleted() && !actor->IsDisabled() ? actor : nullptr;
+    }
+
     namespace {
         namespace Logic = Enchant::Logic;
-
-        constexpr float kPhoenixFlashSeconds = 2.0f;
-
-        // Inside a task the actor may be gone; a FormID lookup re-validates it.
-        RE::Actor* LiveActor(RE::FormID a_id) {
-            auto* actor = a_id ? RE::TESForm::LookupByID<RE::Actor>(a_id) : nullptr;
-            return actor && !actor->IsDeleted() && !actor->IsDisabled() ? actor : nullptr;
-        }
 
         // The carrier's magnitude on a_target, already scaled by the enchanting table. With a
         // caster, only that caster's effects count; several items still count once (strongest).
@@ -329,9 +324,7 @@ namespace Isekai::Enchantments {
             }
             av->RestoreActorValue(RE::ActorValue::kHealth, maxHealth * *percent / 100.0f);
             PhoenixStartCooldown(id);
-            if (g_phoenixShader) {
-                a_actor->ApplyEffectShader(g_phoenixShader, kPhoenixFlashSeconds);
-            }
+            EnchantVfx::OnRescue(a_actor);   // the rescue art, in place of the old 2 s shader flash
             logger::info("Enchantments: Phoenix Heart rescued {:08X} (+{}% health)", id, *percent);
         }
 
@@ -352,24 +345,6 @@ namespace Isekai::Enchantments {
                 }
             }
             check(RE::PlayerCharacter::GetSingleton());
-        }
-
-        // Sinks may run off the main thread, so they only queue. Nothing thrown may reach the
-        // game's event source or its task queue.
-        template <class F>
-        void OnMainThread(const char* a_what, F a_work) noexcept {
-            try {
-                if (auto* tasks = SKSE::GetTaskInterface()) {
-                    tasks->AddTask([a_what, a_work]() {
-                        try {
-                            a_work();
-                        } catch (...) {
-                            logger::error("Enchantments: {} failed", a_what);
-                        }
-                    });
-                }
-            } catch (...) {
-            }
         }
 
         RE::FormID IdOf(const RE::TESForm* a_form) { return a_form ? a_form->GetFormID() : 0; }
@@ -404,17 +379,24 @@ namespace Isekai::Enchantments {
             RE::BSEventNotifyControl ProcessEvent(const RE::TESHitEvent* a_event,
                                                   RE::BSTEventSource<RE::TESHitEvent>*) override {
                 const auto* hit = a_event && a_event->target ? a_event->target->As<RE::Actor>() : nullptr;
-                if (hit && g_phoenixCarrier) {
+                if (hit) {
                     const auto id = hit->GetFormID();
-                    OnMainThread("Phoenix Heart", [id]() {
-                        if (auto* actor = LiveActor(id)) {
+                    const auto* cause = a_event->cause ? a_event->cause->As<RE::Actor>() : nullptr;
+                    const auto attacker = cause ? cause->GetFormID() : 0;
+                    OnMainThread("Phoenix Heart and the armor reactions", [id, attacker]() {
+                        if (auto* actor = LiveActor(id); actor && g_phoenixCarrier) {
                             PhoenixRescue(actor);
                         }
+                        EnchantVfx::OnWearerHit(id, attacker);   // Bulwark and Thorncrown; rechecks both actors
                     });
                 }
                 return RE::BSEventNotifyControl::kContinue;
             }
         };
+    }
+
+    bool HasEffect(RE::Actor* a_actor, const RE::EffectSetting* a_effect) {
+        return a_actor && a_effect && CarrierMagnitude(a_actor, a_effect, nullptr).has_value();
     }
 
     void Install() {
@@ -425,6 +407,6 @@ namespace Isekai::Enchantments {
         }
         holder->AddEventSink<RE::TESMagicEffectApplyEvent>(EffectWatcher::GetSingleton());
         holder->AddEventSink<RE::TESHitEvent>(EffectWatcher::GetSingleton());
-        logger::info("Enchantments: watching hits for Stormchain, System Breach and Phoenix Heart");
+        logger::info("Enchantments: watching hits for Stormchain, System Breach, Phoenix Heart, Bulwark and Thorncrown");
     }
 }
