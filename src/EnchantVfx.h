@@ -11,10 +11,11 @@ namespace Isekai::EnchantVfx {
     // FrameTick::Install.
     void Install();
 
-    // A hit on a_wearer (from the TESHitEvent sink): Bulwark's reaction if it carries Bulwark, Thorncrown's
-    // turned toward a_attacker (an actor other than the wearer) if it carries Thorncrown. Each kind at most
-    // once per actor per 0.4 s. Both actors are rechecked here.
-    void OnWearerHit(RE::FormID a_wearer, RE::FormID a_attacker);
+    // A hit on a_wearer by a_source (from the TESHitEvent sink): only a hostile hit (Logic::ReactsToHit) from a
+    // live actor a_attacker other than the wearer. Then Bulwark's reaction if it carries Bulwark, Thorncrown's
+    // turned toward a_attacker if it carries Thorncrown. Each kind at most once per actor per 0.4 s. Both
+    // actors are rechecked here.
+    void OnWearerHit(RE::FormID a_wearer, RE::FormID a_attacker, RE::FormID a_source);
 
     // Phoenix Heart's rescue, after the health came back: the rescue art in place of the old shader flash.
     void OnRescue(RE::Actor* a_actor);

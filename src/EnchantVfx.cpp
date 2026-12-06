@@ -63,6 +63,17 @@ namespace Isekai::EnchantVfx {
             }
         }
 
+        // A spell, scroll, enchantment or potion is magic, hostile when it carries a hostile effect; anything
+        // else (a weapon, a bash, no source) counts as a weapon hit.
+        Logic::HitSource SourceOf(RE::FormID a_source) {
+            const auto* form = a_source ? RE::TESForm::LookupByID(a_source) : nullptr;
+            const auto* magic = form ? form->As<RE::MagicItem>() : nullptr;
+            if (!magic) {
+                return Logic::HitSource::kWeapon;
+            }
+            return magic->IsHostile() ? Logic::HitSource::kHostileMagic : Logic::HitSource::kBeneficialMagic;
+        }
+
         Logic::ReactionThrottle g_throttle;   // main thread only
 
         double Now() {
@@ -103,13 +114,17 @@ namespace Isekai::EnchantVfx {
 
     void Install() { FrameTick::Add(&WatchPlayer); }
 
-    void OnWearerHit(RE::FormID a_wearer, RE::FormID a_attacker) {
+    void OnWearerHit(RE::FormID a_wearer, RE::FormID a_attacker, RE::FormID a_source) {
         static auto* const bulwark = Ours<RE::EffectSetting>(kBulwarkEffect, "MGEF");
         static auto* const thorn = Ours<RE::EffectSetting>(kThornEffect, "MGEF");
         static auto* const bulwarkArt = Ours<RE::BGSArtObject>(kBulwarkReactArt, "ARTO");
         static auto* const thornArt = Ours<RE::BGSArtObject>(kThornReactArt, "ARTO");
+        if (!Logic::ReactsToHit(a_wearer, a_attacker, SourceOf(a_source))) {   // a heal, a trap, a self-hit
+            return;
+        }
         auto* wearer = Enchantments::LiveActor(a_wearer);
-        if (!CanShow(wearer)) {   // nothing on a corpse: a killing blow shows no reaction
+        auto* attacker = Enchantments::LiveActor(a_attacker);
+        if (!CanShow(wearer) || !CanShow(attacker)) {   // nothing on a corpse: a killing blow shows no reaction
             return;
         }
         const auto id = wearer->GetFormID();
@@ -118,9 +133,7 @@ namespace Isekai::EnchantVfx {
         if (Enchantments::HasEffect(wearer, bulwark) && g_throttle.Take(id, Logic::Reaction::kBulwark, now)) {
             Play(wearer, bulwarkArt, Logic::kBulwarkReactSeconds);
         }
-        auto* attacker = Enchantments::LiveActor(a_attacker);
-        if (attacker != wearer && CanShow(attacker) && Enchantments::HasEffect(wearer, thorn) &&
-            g_throttle.Take(id, Logic::Reaction::kThorn, now)) {
+        if (Enchantments::HasEffect(wearer, thorn) && g_throttle.Take(id, Logic::Reaction::kThorn, now)) {
             Play(wearer, thornArt, Logic::kThornReactSeconds, attacker);   // the thorns fly toward the attacker
         }
     }

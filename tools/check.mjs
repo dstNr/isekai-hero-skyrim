@@ -982,6 +982,13 @@ check("fomod: the installer offers files that exist, and presets that are curren
   // package.ps1, by name or by the screens\*.js and icons\*.png wildcards.
   const pkg = read("package.ps1");
   need(!/prisma/i.test(pkg), "package.ps1 still stages PrismaUI files");
+  // A folder package.ps1 stages whole into the archive root is only installed if the
+  // installer names it too (LightPlacer was staged but never installed); fomod* is the installer.
+  for (const [, dir] of pkg.matchAll(/Copy-Item \(Join-Path \$root "([^"\\]+)"\) \$stage -Recurse/g)) {
+    if (dir.startsWith("fomod")) continue;
+    need(xml.includes(`<folder source="${dir}"`),
+         `package.ps1 stages the folder "${dir}", which ModuleConfig never installs`);
+  }
   for (const page of [SYSTEM_PAGE, HUD_PAGE]) {
     const html = read(page);
     for (const [, ref] of html.matchAll(/<(?:script|link)\b[^>]*\b(?:src|href)="([^"]+)"/g)) {

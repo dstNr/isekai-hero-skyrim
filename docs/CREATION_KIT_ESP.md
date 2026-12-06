@@ -1230,9 +1230,11 @@ Each carries the cyan System accent, plays once (no loop), and stays under 200 p
 Thorncrown on one hit together under 120.
 
 - **When.** The `TESHitEvent` sink queues one task per hit; on the main thread it runs Phoenix Heart's rescue,
-  then `EnchantVfx::OnWearerHit`: Bulwark's reaction if the struck actor carries `0xDA6`, Thorncrown's (facing
-  the attacker) if it carries `0xDA7` and the attacker is another live actor. Each kind at most once per actor
-  per 0.4 s (`Logic::ReactionThrottle`). Nothing on a dead, disabled, deleted or unloaded actor.
+  then `EnchantVfx::OnWearerHit`. Only a hostile hit reacts (`Logic::ReactsToHit`): the cause is another live
+  actor, and the source is a weapon or magic with a hostile effect (a follower's heal raises a hit event too, and
+  shows nothing). Then Bulwark's reaction if the struck actor carries `0xDA6`, Thorncrown's (facing the attacker)
+  if it carries `0xDA7`. Each kind at most once per actor per 0.4 s (`Logic::ReactionThrottle`). Nothing on a
+  dead, disabled, deleted or unloaded actor.
 - **Phoenix rescue.** `OnRescue` replaces the 2 s `ApplyEffectShader` flash the rescue played before.
 - **Voidstep landing.** Player only (ruling 2026-12-06). A frame-tick listener keeps an animation-graph sink on
   the player (re-attached after a load or a new graph). The tag is `JumpLandEnd`: in vanilla
@@ -1241,8 +1243,11 @@ Thorncrown on one hit together under 120.
 - **Light.** No vanilla magic NIF carries a `NiPointLight` (945 meshes under `magic\` and `effects\` scanned);
   vanilla magic lights are `LIGH` records. So `LightPlacer\IsekaiHero\enchant_moments.json` hangs a light on the
   two meshes through Light Placer's `models`: Phoenix rescue gold-white 255/220/160, radius 320, at the chest;
-  Thorncrown red 255/60/50, radius 160. The light goes with the art. No `LIGH` record (`0xDF3` stays free).
-  Optional: without Light Placer nothing reads the file.
+  Thorncrown red 255/60/50, radius 160. Each is a short flash through a `fadeController` (`fade` is brightness):
+  Phoenix up to 2.0 by 0.05 s, held to 0.2 s, dark at 0.45 s; Thorncrown up to 1.5 by 0.03 s, dark at 0.3 s. A
+  last key at 100000 s holds it dark, so it does not repeat while the art lives (as CS Light does for one-shot
+  magic lights). No `LIGH` record (`0xDF3` stays free). Optional: without Light Placer nothing reads the file;
+  the FOMOD installs the `LightPlacer` folder.
 
 Self-test row `isekai.enchantvfx`: every ARTO and RFCT of Part O's enchantment effects (35: `0xDCD`–`0xDD3`,
 `0xDD5`–`0xDE2`, `0xDE5`–`0xDF2`) resolves.

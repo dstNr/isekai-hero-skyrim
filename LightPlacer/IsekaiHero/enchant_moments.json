@@ -9,7 +9,16 @@
           "light": "MagicLightWhite01",
           "color": [255, 220, 160],
           "radius": 320,
-          "fade": 2.0
+          "fadeController": {
+            "interpolation": "Cubic",
+            "keys": [
+              {"backward": 0.0, "forward": 0.0, "time": 0.0, "value": 0.0},
+              {"backward": 0.0, "forward": 0.0, "time": 0.05, "value": 2.0},
+              {"backward": 0.0, "forward": 0.0, "time": 0.2, "value": 2.0},
+              {"backward": 0.0, "forward": 0.0, "time": 0.45, "value": 0.0},
+              {"backward": 0.0, "forward": 0.0, "time": 100000, "value": 0.0}
+            ]
+          }
         }
       }
     ]
@@ -24,7 +33,16 @@
           "light": "MagicLightWhite01",
           "color": [255, 60, 50],
           "radius": 160,
-          "fade": 1.0
+          "fadeController": {
+            "interpolation": "Cubic",
+            "keys": [
+              {"backward": 0.0, "forward": 0.0, "time": 0.0, "value": 0.0},
+              {"backward": 0.0, "forward": 0.0, "time": 0.03, "value": 1.5},
+              {"backward": 0.0, "forward": 0.0, "time": 0.1, "value": 1.5},
+              {"backward": 0.0, "forward": 0.0, "time": 0.3, "value": 0.0},
+              {"backward": 0.0, "forward": 0.0, "time": 100000, "value": 0.0}
+            ]
+          }
         }
       }
     ]

@@ -123,6 +123,16 @@ namespace {
         }
         EXPECT(big.Size() <= kMaxReactionEntries);
     }
+    // Only a hostile hit from another actor makes Bulwark or Thorncrown react: a follower's healing spell, a
+    // hit without a cause (a trap) or the wearer's own hit shows nothing.
+    void HostileHit() {
+        EXPECT(ReactsToHit(7, 9, HitSource::kWeapon));
+        EXPECT(ReactsToHit(7, 9, HitSource::kHostileMagic));
+        EXPECT(!ReactsToHit(7, 9, HitSource::kBeneficialMagic));
+        EXPECT(!ReactsToHit(7, 0, HitSource::kWeapon));          // no cause
+        EXPECT(!ReactsToHit(7, 7, HitSource::kWeapon));          // self
+        EXPECT(!ReactsToHit(7, 7, HitSource::kHostileMagic));
+    }
     // Every trigger art lasts a finite time, gone within 2 s (trigger budget).
     void MomentDurations() {
         for (const float s : { kBulwarkReactSeconds, kThornReactSeconds, kPhoenixRescueSeconds, kVoidLandSeconds }) {
@@ -147,6 +157,7 @@ int main() {
         { "ReactionReady", ReactionReadyTest },
         { "ReactionSet", ReactionSet },
         { "MomentDurations", MomentDurations },
+        { "HostileHit", HostileHit },
     };
 
     int failedTests = 0;

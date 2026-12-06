@@ -383,11 +383,13 @@ namespace Isekai::Enchantments {
                     const auto id = hit->GetFormID();
                     const auto* cause = a_event->cause ? a_event->cause->As<RE::Actor>() : nullptr;
                     const auto attacker = cause ? cause->GetFormID() : 0;
-                    OnMainThread("Phoenix Heart and the armor reactions", [id, attacker]() {
+                    const auto source = a_event->source;
+                    OnMainThread("Phoenix Heart and the armor reactions", [id, attacker, source]() {
                         if (auto* actor = LiveActor(id); actor && g_phoenixCarrier) {
                             PhoenixRescue(actor);
                         }
-                        EnchantVfx::OnWearerHit(id, attacker);   // Bulwark and Thorncrown; rechecks both actors
+                        // Bulwark and Thorncrown: hostile hits only; rechecks both actors
+                        EnchantVfx::OnWearerHit(id, attacker, source);
                     });
                 }
                 return RE::BSEventNotifyControl::kContinue;

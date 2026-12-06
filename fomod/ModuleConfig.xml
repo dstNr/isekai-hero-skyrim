@@ -22,6 +22,7 @@
     <folder source="Sound"                             destination="Sound"/>
     <folder source="meshes"                            destination="meshes"/>
     <folder source="textures"                          destination="textures"/>
+    <folder source="LightPlacer"                       destination="LightPlacer"/>
   </requiredInstallFiles>
 
   <installSteps order="Explicit">

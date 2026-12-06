@@ -84,6 +84,15 @@ namespace Isekai::Enchant::Logic {
 
     enum class Reaction : std::uint8_t { kBulwark, kThorn, kLanding };
 
+    // What struck: a weapon (or anything that is not a spell, enchantment or potion), or magic with or
+    // without a hostile effect. TESHitEvent also comes from beneficial spells, e.g. a follower's heal.
+    enum class HitSource : std::uint8_t { kWeapon, kHostileMagic, kBeneficialMagic };
+
+    // Bulwark and Thorncrown react only to a hostile hit whose cause is another actor (FormIDs, 0 = none).
+    inline bool ReactsToHit(std::uint32_t a_wearer, std::uint32_t a_attacker, HitSource a_source) {
+        return a_attacker != 0 && a_attacker != a_wearer && a_source != HitSource::kBeneficialMagic;
+    }
+
     inline constexpr std::size_t kMaxReactionEntries = 256;
 
     // Last reaction per (actor, kind). Main thread only, no lock.

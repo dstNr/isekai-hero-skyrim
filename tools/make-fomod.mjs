@@ -91,9 +91,11 @@ const xml = `<?xml version="1.0" encoding="utf-8"?>
     <file   source="Scripts\\IsekaiHeroCraft.pex"        destination="Scripts\\IsekaiHeroCraft.pex"/>
     <file   source="Source\\Scripts\\IsekaiHeroCraft.psc" destination="Source\\Scripts\\IsekaiHeroCraft.psc"/>
     <file   source="SKSE\\Plugins\\IsekaiHero\\lang\\template.txt" destination="SKSE\\Plugins\\IsekaiHero\\lang\\template.txt"/>
+    <file   source="SKSE\\Plugins\\EnchantmentArtExtender\\IsekaiHero.json" destination="SKSE\\Plugins\\EnchantmentArtExtender\\IsekaiHero.json"/>
     <folder source="Sound"                             destination="Sound"/>
     <folder source="meshes"                            destination="meshes"/>
     <folder source="textures"                          destination="textures"/>
+    <folder source="LightPlacer"                       destination="LightPlacer"/>
   </requiredInstallFiles>
 
   <installSteps order="Explicit">
