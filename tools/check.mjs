@@ -2094,6 +2094,28 @@ check("esp: every own ARTO model exists in the repo", () => {
   return `${arts.length} ARTO(s), every model present`;
 });
 
+check("nif: every own texture a shipped NIF names exists in the repo", () => {
+  // A missing texture renders white or black and logs nothing. NIF strings are plain ASCII;
+  // the NIFs here store full textures\... paths. Vanilla paths (not under isekai\) are exempt.
+  const walk = (d) => readdirSync(join(ROOT, d), { withFileTypes: true })
+    .flatMap((e) => e.isDirectory() ? walk(`${d}/${e.name}`) : [`${d}/${e.name}`]);
+  const nifs = walk("meshes/isekai").filter((f) => f.toLowerCase().endsWith(".nif"));
+  need(nifs.length > 0, "no NIFs under meshes/isekai — path wrong?");
+  const missing = new Set();
+  let named = 0;
+  for (const f of nifs) {
+    const text = readFileSync(join(ROOT, f)).toString("latin1");
+    for (const m of text.matchAll(/(?:textures\\)?isekai\\[\x20-\x7e]*?\.dds/gi)) {
+      named++;
+      const rel = (m[0].toLowerCase().startsWith("textures\\") ? "" : "textures\\") + m[0];
+      if (!existsSync(join(ROOT, ...rel.split("\\")))) missing.add(`${f}: ${rel}`);
+    }
+  }
+  need(named > 0, "no isekai texture path found in any NIF — regex stale?");
+  need(missing.size === 0, `texture(s) missing from the repo: ${[...missing].join("; ")}`);
+  return `${nifs.length} NIF(s), ${named} own texture reference(s), all present`;
+});
+
 check("eae: weapon art matches enchantment keywords, never enchantment FormIDs", () => {
   // A player-made copy of an enchantment gets a new ENCH FormID; only the keyword on its
   // MGEF reaches it (Review Focus 3 of the enchantment-vfx-six plan).
