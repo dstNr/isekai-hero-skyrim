@@ -1129,6 +1129,40 @@ modifier order, palette flags, budget, lengths) and a read-back of the plugin (r
 `HEDR` count 120, only `0xD92` and `0xD9D` changed, every other record byte-identical, the new
 records as above).
 
+### 2026-12-06: Stormchain and Soul Rend
+
+First step of the [other six](superpowers/plans/2026-12-06-enchantment-vfx-six.md). Built byte-wise by
+`.superpowers/sdd/2026-12-04-enchantment-vfx/esp/vfx6.py` on top of the shipped plugin (one function per
+record group; the later tasks extend it), read back by `verify6.py` beside it.
+
+| Local id | Type | EditorID | What |
+|---|---|---|---|
+| `0xDE3`, `0xDE4` | KYWD (new) | `IsekaiMagicStormchain`, `IsekaiMagicSoulRend` | on `0xDA0 IsekaiME_Stormchain` (after its `MagicDamageShock`) and `0xDA3 IsekaiME_SoulRendHealth` (new `KSIZ`/`KWDA` before `DATA`); EAE matches on them |
+| `0xDD5`–`0xDDB` | ARTO (new, EnchantmentEffect) | `IsekaiArtStorm_Dagger` … `_Warhammer` | as `0xDCD`–`0xDD3`; model `isekai\effects\storm_<type>.nif` |
+| `0xDDC`–`0xDE2` | ARTO (new, EnchantmentEffect) | `IsekaiArtSoul_Dagger` … `_Warhammer` | model `isekai\effects\soul_<type>.nif` |
+| `0xDE5` | ARTO (new, MagicHitEffect) | `IsekaiArtStormHit` | modelled on vanilla `AbsorbSpellHitEffect01` (`0EA518`); `storm_hit.nif`; `HitEffectArt` (MGEF `DATA` offset 96) of `0xDA0` and `0xDA2 IsekaiME_StormchainJump` |
+| `0xDE6` | ARTO (new, MagicHitEffect) | `IsekaiArtSoulHit` | `soul_hit.nif`; `HitEffectArt` of `0xDA3` and `0xDA4 IsekaiME_SoulRendMagicka` |
+| `0xD93` | EFSH (changed) | `IsekaiShaderStormchain` | fill `isekai\effects\vfx_stormveins.dds` (CC0 *Vein 3*, still through `GradVioBright`, still scrolling); fill and edge fade-in / full / fade-out times and fill full / persistent alpha halved (`DATA` 20–32, 60–68, 84) |
+| `0xD94` | EFSH (changed) | `IsekaiShaderSoulRend` | fill `vfx_soulmilk.dds` (*Milky 5*), holes `vfx_soulholes.dds` (*Super Perlin 1*, `NAM7`), holes end time 10 → 5 s (252); the same halving; membrane dest blend One → Inverse Source Alpha (92) and fill colour key 2 → 100/14/25 (312), so the membrane darkens (additive cannot) |
+
+EAE JSON: fourteen more entries, keyword + `WeapType*` as Divine Judgment's. The meshes come from
+`isekai-asset-pipeline` (`build-enchant-vfx.py --only storm_<type> | soul_<type> | storm_hit | soul_hit`):
+
+- **Stormchain idle:** small arcs from Calinou's lightning animation (each frame's halves, tapered at both
+  ends), additive through `vfx_stormpal.dds`, 0.15–0.35 s life, 4 ± 1 frames per life, random angle.
+- **Soul Rend idle:** WispySmoke03 + rpg smoke 1 (8 frames each), alpha blended through `vfx_soulpal.dds`
+  (dark red up to 200/30/50), drifting toward the tip, growing as it thins.
+- **Hits** use the vanilla hit frame (`IdleOnLoad.hkx`, `AttachT` `MagicEffectsNode`, clamped `mIdle`); each
+  emitter bursts once through the sequence's `BirthRate` / `EmitterActive` blocks (as vanilla
+  `FXWWSpiritExtractHit`), particles in world space. Stormchain: a short rpg *air* crackle, about 60 violet
+  sparks falling, the System accent. Soul Rend: about 16 smoke puffs, the accent. The **System accent** is a
+  burst of about 14 small cyan (110/230/255) motes. Every particle is gone within 1 s, the effects' duration.
+
+Checked offline: pipeline tests (`test_storm_soul_idle_per_weapon_type`, `test_storm_soul_hits`,
+`test_storm_soul_textures`, `test_hit_reference_frame`) and `verify6.py`: records + groups = `HEDR` 138,
+only the six records above changed, every other record byte-identical, every `DATA` byte that changed lies in
+the fields named, every model and texture path exists, the JSON maps each new art once.
+
 ---
 
 ## Common pitfalls

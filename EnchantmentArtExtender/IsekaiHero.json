@@ -33,5 +33,75 @@
     "WeaponArt": "IsekaiHero.esp|0xDD3",
     "EnchantmentKeywords": [ "IsekaiMagicDivineJudgment" ],
     "WeaponKeywords": [ "WeapTypeWarhammer" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDD5",
+    "EnchantmentKeywords": [ "IsekaiMagicStormchain" ],
+    "WeaponKeywords": [ "WeapTypeDagger" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDD6",
+    "EnchantmentKeywords": [ "IsekaiMagicStormchain" ],
+    "WeaponKeywords": [ "WeapTypeSword" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDD7",
+    "EnchantmentKeywords": [ "IsekaiMagicStormchain" ],
+    "WeaponKeywords": [ "WeapTypeGreatsword" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDD8",
+    "EnchantmentKeywords": [ "IsekaiMagicStormchain" ],
+    "WeaponKeywords": [ "WeapTypeWarAxe" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDD9",
+    "EnchantmentKeywords": [ "IsekaiMagicStormchain" ],
+    "WeaponKeywords": [ "WeapTypeMace" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDDA",
+    "EnchantmentKeywords": [ "IsekaiMagicStormchain" ],
+    "WeaponKeywords": [ "WeapTypeBattleaxe" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDDB",
+    "EnchantmentKeywords": [ "IsekaiMagicStormchain" ],
+    "WeaponKeywords": [ "WeapTypeWarhammer" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDDC",
+    "EnchantmentKeywords": [ "IsekaiMagicSoulRend" ],
+    "WeaponKeywords": [ "WeapTypeDagger" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDDD",
+    "EnchantmentKeywords": [ "IsekaiMagicSoulRend" ],
+    "WeaponKeywords": [ "WeapTypeSword" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDDE",
+    "EnchantmentKeywords": [ "IsekaiMagicSoulRend" ],
+    "WeaponKeywords": [ "WeapTypeGreatsword" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDDF",
+    "EnchantmentKeywords": [ "IsekaiMagicSoulRend" ],
+    "WeaponKeywords": [ "WeapTypeWarAxe" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDE0",
+    "EnchantmentKeywords": [ "IsekaiMagicSoulRend" ],
+    "WeaponKeywords": [ "WeapTypeMace" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDE1",
+    "EnchantmentKeywords": [ "IsekaiMagicSoulRend" ],
+    "WeaponKeywords": [ "WeapTypeBattleaxe" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDE2",
+    "EnchantmentKeywords": [ "IsekaiMagicSoulRend" ],
+    "WeaponKeywords": [ "WeapTypeWarhammer" ]
   }
 ]
