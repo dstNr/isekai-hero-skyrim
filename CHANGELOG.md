@@ -25,6 +25,25 @@ All notable changes to Isekai Hero are documented here. The format follows
   Effects sliders no longer affect them. The slider is saved only with SSE Engine Fixes'
   `bSaveAddedSoundCategories`; without it it resets to 100 % on restart. `check.mjs` checks
   the category and that all twenty descriptors use it.
+- **The System enchantments have their own effects** (CC0 flipbooks and noise textures, credited
+  in the README). Divine Judgment's golden flames, Stormchain's violet arcs and Soul Rend's
+  dark-red smoke sit on the blade through Enchantment Art Extender (optional; one mesh per weapon
+  type, matched by the keywords `IsekaiMagicDivineJudgment`, `IsekaiMagicStormchain`,
+  `IsekaiMagicSoulRend` on the effect, so table-made copies get them too). Hits: a violet spark
+  shower and a bolt to each Stormchain jump target (0.4 s, fixed reach 800); Soul Rend smoke
+  and one stream of soul wisps back to the attacker (it replaces the vanilla absorb beams).
+  Armor idles as hit art kept by FXPersist: a faint Bulwark veil, Thorncrown's thorn tendrils,
+  Phoenix Heart's embers, Voidstep's mist at the feet; their membranes now 0.1 alpha with
+  CC0 noise fills and no shader particles. The plugin plays the moments no record covers:
+  Bulwark's cell burst and ground ring and Thorncrown's recoil toward the attacker on a hostile
+  hit (each at most once per actor per 0.4 s; heals and self-hits show nothing), the Phoenix
+  rescue burst (replacing its shader flash) and the Voidstep landing ring (player, tag
+  `JumpLandEnd`). Short light flashes for the rescue and the recoil through Light Placer
+  (optional; the FOMOD now installs the `LightPlacer` folder). Every trigger carries a burst of
+  small cyan System sparks. Records `0xDCD`–`0xDF2` (Part O of `docs/CREATION_KIT_ESP.md`);
+  self-test row `isekai.enchantvfx` (35 of 35 resolved); `check.mjs` refuses an EAE entry that
+  names enchantments instead of keywords. Untested in game; test list
+  `docs/superpowers/plans/2026-12-04-enchantment-vfx-testlist.md`.
 
 ## [1.0.0] — 2026-11-18
 

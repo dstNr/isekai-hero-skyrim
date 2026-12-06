@@ -1020,7 +1020,7 @@ attenuation (copied from the UI sounds) leaves them loud enough next to dialogue
 
 ---
 
-## Part O — Enchantment effects — **spike done, and not in the Creation Kit**
+## Part O — Enchantment effects — **all eight built, untested in game, and not in the Creation Kit**
 
 The enchantments' own particle effects
 ([design](superpowers/specs/2026-12-04-enchantment-vfx-design.md),
@@ -1255,6 +1255,44 @@ Self-test row `isekai.enchantvfx`: every ARTO and RFCT of Part O's enchantment e
 Checked offline: `test_bulwark_react`, `test_thorn_react`, `test_phoenix_rescue`, `test_void_land`,
 `test_reaction_textures`, the `ReactionReady` / `ReactionSet` unit tests, and `verify6.py`: `HEDR` 151, 135
 records, only the fourteen changed records of the earlier steps changed, 30 new.
+
+### 2026-12-06: the package (`1.0.0-vfx6`) and what is left
+
+All of this plan's records, in one place (each is described in its step above):
+
+| Local id | Type | What |
+|---|---|---|
+| `0xDD5`–`0xDE2` | ARTO, EnchantmentEffect | Stormchain and Soul Rend weapon idles, seven weapon types each, through EAE |
+| `0xDE3`, `0xDE4` | KYWD | EAE keywords on `0xDA0` and `0xDA3` |
+| `0xDE5`, `0xDE6` | ARTO, MagicHitEffect | Stormchain and Soul Rend hits (`HitEffectArt` of `0xDA0`/`0xDA2` and `0xDA3`) |
+| `0xDE7`–`0xDEA` | ARTO, MagicHitEffect | armor idles (`HitEffectArt` of `0xDA6`, `0xDA7`, `0xDA8`, `0xDAA`, FXPersist) |
+| `0xDEB`, `0xDEC` | ARTO, MagicHitEffect | Soul Rend stream and Stormchain arc art |
+| `0xDED`, `0xDEE` | RFCT, Face Target | Soul Rend stream (absorb script `TargetVFX` of `0xDA3`), Stormchain arc (plugin) |
+| `0xDEF`–`0xDF2` | ARTO, MagicHitEffect | plugin moments: Bulwark and Thorncrown reactions, Phoenix rescue, Voidstep landing |
+| `0xD93`–`0xD98` | EFSH (changed) | the six membranes: CC0 noise fills/holes, armor fills at alpha 0.1, armor particle shader off |
+| `0xDA0`, `0xDA2`, `0xDA3`, `0xDA4`, `0xDA6`–`0xDA8`, `0xDAA` | MGEF (changed) | keywords, `HitEffectArt`, the absorb script's two visual effects; `0xDA4` only the latter |
+
+`0xDF3` (a `LIGH`) stays free: the two flashes come from Light Placer. Divine Judgment's
+`0xDCD`–`0xDD4` and `0xD92` are as in "the flames move to Enchantment Art Extender"; System
+Breach (`0xD99`, `0xDA5`) is unchanged.
+
+**How it was verified, all together** (2026-12-06, on the packaged state): `verify6.py` against
+the plugin before this plan (`9c31624^`) → `ok records 135 groups 16 HEDR 151`, the fourteen
+changed records named above, 30 new, every other record byte-identical, every model and texture
+path present, the EAE JSON mapping each new art once; `node tools\check.mjs` (every own `ARTO`
+model ships; the new check "eae: weapon art matches enchantment keywords, never enchantment
+FormIDs" refuses an `Enchantments` key, so player-made copies match, Review Focus 3); the C++
+unit tests (`ReactionReady`, `ReactionSet`, `HostileHit`, `StormArc`, `MomentDurations`); the
+asset pipeline's `pytest` (every look's layout, budget, burst timing, colours, blend, attach node
+and height); `build.bat`.
+
+**What is left** is the game: test list rows X1–X12 in
+[the test list](superpowers/plans/2026-12-04-enchantment-vfx-testlist.md). The open questions it
+settles: whether hit art without a `NiMultiTargetTransformController` plays `mIdle`; the +Z facing
+of the stream, the arc and the recoil; whether Light Placer's `models` lights `ApplyArtObject`
+art and starts its `fadeController` with it; the landing tag `JumpLandEnd` in first person and on
+directional landings; the FPS gate (at most 5 % against the state before this package). Then
+the particle counts, sizes and membrane alphas are tuned by eye.
 
 ---
 

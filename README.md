@@ -268,6 +268,24 @@ save with a higher rank does not announce it. Switch: `SystemVoice` in `[Voice]`
 The lines are in English and are listed in `voice/lines.tsv`; `voice/README.md` says how
 they were made.
 
+### How the System enchantments look
+
+Each of the eight ENCHANT-band enchantments has its own effect: subtle while it is worn,
+loud for a moment when it triggers, every trigger marked by a short burst of small cyan
+System sparks. **Stormchain** crackles with small violet arcs along the blade; a hit throws a
+violet spark shower, and a bolt jumps from the struck target to each enemy the chain reaches.
+**Soul Rend** trails dark-red smoke off the blade; a hit pulls red soul wisps out of the
+target and back to the attacker. **Bulwark** is a barely visible blue honeycomb veil; a hit
+on the wearer lights the cells and runs out as a blue ring on the ground. **Thorncrown**
+shows fine red thorn tendrils at shoulders and back that pulse slowly; a hit sends red
+sparks and thorns back at the attacker with a red flash. **Phoenix Heart** lets a few embers
+rise from the chest; its rescue is a fire burst with a fire ring, falling embers and a
+gold-white flash. **Voidstep** keeps a violet mist at the feet and leaves dark sparks behind
+while moving; a landing raises a void ring and a whirl of mist. Divine Judgment's golden
+flames and System Breach's cyan glitch shards are as before. Built from CC0 simulated and
+rendered flipbooks and noise textures (Credits), no stylised sprites; at most 40 particles
+idle and 200 per trigger, gone within 2 s, nothing left on a corpse or after unequipping.
+
 ### Optional SkyrimNet integration *(experimental, untested)*
 
 When [SkyrimNet](https://github.com/MinLL/SkyrimNet-GamePlugin) (AI-driven NPCs) is
@@ -291,7 +309,8 @@ without SkyrimNet, and can be switched off in `IsekaiHero.ini`.
 | **Required** | [Magelight UI](https://www.nexusmods.com/skyrimspecialedition/mods/193303) **1.7.0 or newer** — draws every screen of the mod |
 | **Optional** | [SkyUI](https://www.nexusmods.com/skyrimspecialedition/mods/12604) + [MCM Helper](https://www.nexusmods.com/skyrimspecialedition/mods/53000) — for the MCM component |
 | **Optional** | [SkyrimNet](https://github.com/MinLL/SkyrimNet-GamePlugin) — for AI NPC awareness |
-| **Optional** | [Enchantment Art Extender](https://www.nexusmods.com/skyrimspecialedition/mods/105492) — Divine Judgment's flames on the weapon (without it the blade keeps its glowing cracks only) |
+| **Optional** | [Enchantment Art Extender](https://www.nexusmods.com/skyrimspecialedition/mods/105492) — the weapon idle looks of Divine Judgment, Stormchain and Soul Rend (without it the blade keeps only its membrane; hits and the rest still show) |
+| **Optional** | [Light Placer](https://www.nexusmods.com/skyrimspecialedition/mods/127557) — the light flashes of Divine Judgment, the Phoenix Heart rescue and Thorncrown's recoil (without it they play unlit) |
 
 <details>
 <summary><b>Skyrim VR (experimental)</b></summary>
@@ -450,6 +469,11 @@ keep returning V1.
 - **The System's voice** generated with [ElevenLabs](https://elevenlabs.io) text-to-speech (model `eleven_v4`, paid plan)
 - **Weapon meshes and textures** generated with [Meshy](https://www.meshy.ai), used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Divine Judgment flames**: *Flame03-hollow* and *SmallFlame01* flipbooks by Unity Labs ([Free VFX image sequences & flipbooks](https://unity.com/blog/engine-platform/free-vfx-image-sequences-flipbooks)), [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Crack texture *Cracks 10* from the [Noise Texture Pack](https://opengameart.org/content/noise-texture-pack) by Screaming Brain Studios, [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Both recoloured and re-laid out for the mod.
+- **Soul Rend, Phoenix Heart and Voidstep smoke and fire**: *WispySmoke03*, *FireBall02* and *DiscSmoke01* flipbooks by Unity Labs ([Free VFX image sequences & flipbooks](https://unity.com/blog/engine-platform/free-vfx-image-sequences-flipbooks)), [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Recoloured and re-laid out for the mod.
+- **Stormchain arcs**: frames of [Lightning animation](https://opengameart.org/content/lightning-animation) by Calinou, [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Split, tapered and recoloured for the mod.
+- **Stormchain hit and Soul Rend smoke**: *vfx_sequence_x64_air* and *vfx_sequence_x64_smoke_1* from the [RPG VFX Pack](https://opengameart.org/content/rpg-vfx-pack) by System G6, [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Recoloured and re-laid out for the mod.
+- **Bulwark, Phoenix Heart and Voidstep rings**: *ring/blueish_flame*, *ring/fire* and *ring/blueish_smoke* from [25 special effects rendered with Blender](https://opengameart.org/content/25-special-effects-rendered-with-blender) by rubberduck, [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Re-laid out for the mod.
+- **Enchantment membranes and thorns**: *Vein 3*, *Milky 5*, *Super Perlin 1*, *Super Perlin 2*, *Super Perlin 11*, *Voronoi 10* and *Cracks 7* from the [Noise Texture Pack](https://opengameart.org/content/noise-texture-pack) by Screaming Brain Studios, [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Contrast-stretched, cut into sprites or recoloured for the mod.
 - **Skill-tree node icons** by The Higalina Vault — [40 Spell Icons (Fantasy Style)](https://higalina.itch.io/40-spell-icons-fantasy-style-png-512x512). Every other icon in `icons/` is AI-generated artwork made for this mod.
 - **Crafting integration** — the Dimensional Storage reads/consumes the chest at a
   workbench without moving items, adapting the zero-transfer hooking technique from

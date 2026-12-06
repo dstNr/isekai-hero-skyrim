@@ -2094,6 +2094,18 @@ check("esp: every own ARTO model exists in the repo", () => {
   return `${arts.length} ARTO(s), every model present`;
 });
 
+check("eae: weapon art matches enchantment keywords, never enchantment FormIDs", () => {
+  // A player-made copy of an enchantment gets a new ENCH FormID; only the keyword on its
+  // MGEF reaches it (Review Focus 3 of the enchantment-vfx-six plan).
+  const entries = JSON.parse(read("EnchantmentArtExtender/IsekaiHero.json"));
+  need(entries.length > 0, "the EAE JSON maps nothing");
+  for (const e of entries) {
+    need(!("Enchantments" in e), `EAE entry ${e.WeaponArt} names enchantments, which misses player-made copies`);
+    need(e.EnchantmentKeywords?.length > 0, `EAE entry ${e.WeaponArt} has no EnchantmentKeywords`);
+  }
+  return `${entries.length} entries, all by keyword`;
+});
+
 /* -- 7. milestones --------------------------------------------------------- */
 
 check("milestones: keys and quest editor IDs are unique", () => {
