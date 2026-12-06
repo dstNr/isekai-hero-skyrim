@@ -1141,7 +1141,7 @@ record group; the later tasks extend it), read back by `verify6.py` beside it.
 | `0xDD5`–`0xDDB` | ARTO (new, EnchantmentEffect) | `IsekaiArtStorm_Dagger` … `_Warhammer` | as `0xDCD`–`0xDD3`; model `isekai\effects\storm_<type>.nif` |
 | `0xDDC`–`0xDE2` | ARTO (new, EnchantmentEffect) | `IsekaiArtSoul_Dagger` … `_Warhammer` | model `isekai\effects\soul_<type>.nif` |
 | `0xDE5` | ARTO (new, MagicHitEffect) | `IsekaiArtStormHit` | modelled on vanilla `AbsorbSpellHitEffect01` (`0EA518`); `storm_hit.nif`; `HitEffectArt` (MGEF `DATA` offset 96) of `0xDA0` and `0xDA2 IsekaiME_StormchainJump` |
-| `0xDE6` | ARTO (new, MagicHitEffect) | `IsekaiArtSoulHit` | `soul_hit.nif`; `HitEffectArt` of `0xDA3` and `0xDA4 IsekaiME_SoulRendMagicka` |
+| `0xDE6` | ARTO (new, MagicHitEffect) | `IsekaiArtSoulHit` | `soul_hit.nif`; `HitEffectArt` of `0xDA3` only (ruling 2026-12-06: `0xDA4 IsekaiME_SoulRendMagicka` sits in the same enchantment, so it keeps `0`, and one hit plays the art once) |
 | `0xD93` | EFSH (changed) | `IsekaiShaderStormchain` | fill `isekai\effects\vfx_stormveins.dds` (CC0 *Vein 3*, still through `GradVioBright`, still scrolling); fill and edge fade-in / full / fade-out times and fill full / persistent alpha halved (`DATA` 20–32, 60–68, 84) |
 | `0xD94` | EFSH (changed) | `IsekaiShaderSoulRend` | fill `vfx_soulmilk.dds` (*Milky 5*), holes `vfx_soulholes.dds` (*Super Perlin 1*, `NAM7`), holes end time 10 → 5 s (252); the same halving; membrane dest blend One → Inverse Source Alpha (92) and fill colour key 2 → 100/14/25 (312), so the membrane darkens (additive cannot) |
 
@@ -1162,6 +1162,32 @@ Checked offline: pipeline tests (`test_storm_soul_idle_per_weapon_type`, `test_s
 `test_storm_soul_textures`, `test_hit_reference_frame`) and `verify6.py`: records + groups = `HEDR` 138,
 only the six records above changed, every other record byte-identical, every `DATA` byte that changed lies in
 the fields named, every model and texture path exists, the JSON maps each new art once.
+
+### 2026-12-06: Bulwark, Thorncrown, Phoenix Heart, Voidstep (idle)
+
+Second step, same `vfx6.py` / `verify6.py`.
+
+| Local id | Type | EditorID | What |
+|---|---|---|---|
+| `0xDE7`–`0xDEA` | ARTO (new, MagicHitEffect) | `IsekaiArtBulwarkIdle`, `IsekaiArtThornIdle`, `IsekaiArtPhoenixIdle`, `IsekaiArtVoidIdle` | modelled on `AbsorbSpellHitEffect01`; models `isekai\effectsulwark_idle.nif`, `thorn_idle.nif`, `phoenix_idle.nif`, `void_idle.nif`; `HitEffectArt` (96) of `0xDA6 IsekaiME_Bulwark`, `0xDA7 IsekaiME_Thorncrown`, `0xDA8 IsekaiME_PhoenixHeart`, `0xDAA IsekaiME_VoidstepSpeed`, whose **FXPersist** stays set: the art stays while the armor is worn and goes with the effect |
+| `0xD95`–`0xD97` | EFSH (changed) | `IsekaiShaderBulwark`, `…Thorncrown`, `…PhoenixHeart` | fill `vfx_bulwarkcells.dds` (*Voronoi 10*), `vfx_thorncracks.dds` (*Cracks 7*, lines bright), `vfx_phoenixveins.dds` (*Super Perlin 11*); fill persistent and full alpha → 0.1 (32, 84); particle shader off (flags 384 \| `0x08`), so the idle particles are only the art's |
+| `0xD98` | EFSH (changed) | `IsekaiShaderVoidstep` | fill as it was; holes `vfx_voidholes.dds` (*Super Perlin 2*, `NAM7`), holes end time 10 → 2 s (252) and end value 0 → 120 (260), so the holes stay; fill alpha 0.1; particle shader off |
+
+Idle meshes (`build-enchant-vfx.py --only <look>`): no light, no System accent, at most 40 live particles,
+free-running looping emitters (as enchant art). Hit art sits at the actor's root (the feet) unless the NIF
+names a node; Thorncrown and Phoenix Heart name `MagicEffectsNode` as vanilla cloak art does (pipeline
+`docs/EFFECTS.md`).
+
+- **Bulwark:** about six faint blue motes about the body; the Voronoi membrane does the rest.
+- **Thorncrown:** fine red tendrils cut from *Cracks 7*, across shoulders and back, each fading in and out over
+  about 3 s (the slow pulse).
+- **Phoenix Heart:** about eight orange embers rising calmly from the chest.
+- **Voidstep:** violet DiscSmoke01 mist and dark sparks at the feet, alpha blended, in world space so they
+  stay behind while moving.
+
+Checked offline: `test_armor_idles`, `test_armor_idle_textures`, `test_cloak_reference_attach`, and
+`verify6.py`: `HEDR` 142, only the thirteen records named in both steps changed (`0xDA4` byte-identical to
+the shipped plugin), FXPersist set on the four armor effects.
 
 ---
 
