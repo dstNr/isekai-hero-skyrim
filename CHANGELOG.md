@@ -45,6 +45,14 @@ All notable changes to Isekai Hero are documented here. The format follows
   names enchantments instead of keywords. Untested in game; test list
   `docs/superpowers/plans/2026-12-04-enchantment-vfx-testlist.md`.
 
+### Fixed
+- **Invisible window froze the game at the Greybeards' call** (Nexus bug report). The
+  "Dragon Rising" milestone fired during the scripted scene after the first dragon soul and
+  opened its reward window over it: the window took the input without being drawn. Reward
+  windows (milestones, the Dormant awakening) now wait until no game menu or dialogue is
+  open, the game is not paused and the player's controls are not locked, checking once a
+  second. The reward itself is still granted at once.
+
 ## [1.0.0] — 2026-11-18
 
 ### Added

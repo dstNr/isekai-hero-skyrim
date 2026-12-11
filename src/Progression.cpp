@@ -289,16 +289,12 @@ namespace Isekai::Progression {
         // replaces the open window outright, and clobbering, say, the blessing
         // selection would throw away its callback and hang the reincarnation.
         void ShowPanelWhenFree(std::string a_body) {
-            if (UI::IsSystemScreenOpen()) {
-                DelayedMainThread(1000, [body = std::move(a_body)]() mutable {
-                    ShowPanelWhenFree(std::move(body));
-                });
-                return;
-            }
-            // A milestone payout: gold (spec 7.2).
-            UI::ShowSystemWindow(L("window.system", "[ SYSTEM ]"), std::move(a_body),
-                                 { L("button.accept", "ACCEPT") }, [](int) {}, 45.0f, 720.0f,
-                                 UI::Logic::Tone::Gold);
+            WhenGameFree([body = std::move(a_body)]() mutable {
+                // A milestone payout: gold (spec 7.2).
+                UI::ShowSystemWindow(L("window.system", "[ SYSTEM ]"), std::move(body),
+                                     { L("button.accept", "ACCEPT") }, [](int) {}, 45.0f, 720.0f,
+                                     UI::Logic::Tone::Gold);
+            });
         }
 
         // Fire the flourish, then bring up the panel once it has played out.

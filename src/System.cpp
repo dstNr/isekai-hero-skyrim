@@ -652,9 +652,11 @@ namespace Isekai {
                                   PowerName(a_tier));
             Voice::Say(Voice::Line::Dormant, 900);  // after the flourish's sting
             DelayedMainThread(1600, [body]() {
-                UI::ShowSystemWindow(L("window.system", "[ SYSTEM ]"), body,
-                                     { L("button.continue", "CONTINUE") }, [](int) {}, 45.0f, 720.0f,
-                                     UI::Logic::Tone::Gold);  // AWAKENED / TRANSCENDED (spec 7.2)
+                WhenGameFree([body]() {
+                    UI::ShowSystemWindow(L("window.system", "[ SYSTEM ]"), body,
+                                         { L("button.continue", "CONTINUE") }, [](int) {}, 45.0f, 720.0f,
+                                         UI::Logic::Tone::Gold);  // AWAKENED / TRANSCENDED (spec 7.2)
+                });
             });
         }
 
@@ -1497,6 +1499,19 @@ namespace Isekai {
                 task->AddTask([fn = std::move(fn)]() { fn(); });
             }
         }).detach();
+    }
+
+    void WhenGameFree(std::function<void()> a_fn) {
+        // A reward window opened over a game menu or a scripted scene (the Greybeards'
+        // call after the first dragon soul) took the input without being drawn, and the
+        // game looked frozen. Readiness covers pause, loading, chargen and locked controls.
+        auto* ui = RE::UI::GetSingleton();
+        if (UI::IsSystemScreenOpen() || !Readiness::IsPlayerReady() ||
+            (ui && ui->IsMenuOpen(RE::DialogueMenu::MENU_NAME))) {
+            DelayedMainThread(1000, [fn = std::move(a_fn)]() mutable { WhenGameFree(std::move(fn)); });
+            return;
+        }
+        a_fn();
     }
 
     State& GetState() {

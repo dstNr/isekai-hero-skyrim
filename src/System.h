@@ -23,6 +23,11 @@ namespace Isekai {
     // thread, so a detached timer marshals back through SKSE's task interface.
     void DelayedMainThread(std::uint32_t a_ms, std::function<void()> a_fn);
 
+    // Run fn on the main thread once the game is free for a System window: none of ours
+    // open, no game menu or dialogue, player controls not locked by a scripted scene.
+    // Checks once a second until then.
+    void WhenGameFree(std::function<void()> a_fn);
+
     // How much power the System grants on reincarnation.
     enum class PowerLevel {
         Normal,    // no boost, pure challenge
