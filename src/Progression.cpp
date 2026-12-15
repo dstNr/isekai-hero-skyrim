@@ -384,6 +384,7 @@ namespace Isekai::Progression {
             case AV::kResistFrost:   return L("stat.resistFrost", "Frost Resist");
             case AV::kResistShock:   return L("stat.resistShock", "Shock Resist");
             case AV::kResistDisease: return L("stat.resistDisease", "Disease Resist");
+            case AV::kDamageResist:  return L("stat.armorRating", "Armor Rating");
             default:                 return "?";
             }
         }

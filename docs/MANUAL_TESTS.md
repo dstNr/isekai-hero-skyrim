@@ -355,8 +355,8 @@ Restore the card in `src/Shop.cpp` to run it as written.
 
 | Node kind | How to confirm |
 |---|---|
-| Attribute nodes (Vital Surge, Enduring Vigor) | The stat rises, and the `System:` ability under **Active Effects** shows the new total. |
-| `kDirectStat` nodes (Fleet of Foot, Storm Ward, Iron Skin) | The value changes on the character sheet. These write the actor value directly and do **not** appear as an ability. |
+| Attribute nodes (Vital Surge, Enduring Vigor, Iron Skin) | The stat rises, and the `System:` ability under **Active Effects** shows the new total. |
+| `kDirectStat` nodes (Fleet of Foot, Storm Ward) | The value changes on the character sheet. These write the actor value directly and do **not** appear as an ability. |
 | Knowledge unlocks (the four Omniscience nodes) | Shouts appear and are usable; enchantments are listed at a table without disenchanting; every ingredient effect is known; spells are in your book. |
 | Perk Synthesis | Perk points go up by 5 per purchase, and it stops paying at 255. |
 

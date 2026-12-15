@@ -171,6 +171,7 @@ reward.passive = REWARDS\n\n  Passive   {}\n            {}
 reward.perks = \n  Perk Points   +{}
 reward.points = \n\n  System Points +{}
 reward.souls = \n  Dragon Souls  +{}
+stat.armorRating = Armor Rating
 stat.carryWeight = Carry Weight
 stat.health = Health
 stat.magicka = Magicka

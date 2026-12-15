@@ -1308,3 +1308,18 @@ the particle counts, sizes and membrane alphas are tuned by eye.
 | Passives don't take effect | Ability type is `Spell` instead of `Ability` (Part B) |
 | Effect doesn't show in the menu | `Hide in UI` accidentally ticked (Part A) |
 | Can't add an effect to a potion in SSEEdit | Use the Creation Kit for those — **Magic → Potion** has a real effect list. Part H was originally written for xEdit and that was the wrong tool. |
+
+## Part P — Iron Skin ability — **done, and not in the Creation Kit**
+
+Fixes the Nexus bug "Iron Skin Augment" (2026-12-13): the skill-tree node wrote `DamageResist`
+directly and nothing showed. Two new records, cloned from the Shock Resist pair of Part I with
+only these fields changed; no existing record changed, masters still `Skyrim.esm` and `Update.esm`.
+
+| Local id | Type | EditorID | Name | What |
+|---|---|---|---|---|
+| `0xDF4` | MGEF | `IsekaiME_DamageResist` | `System: Iron Skin` | Peak Value Modifier, Assoc. Item 1 `DamageResist` (39), flags as `IsekaiME_ResistShock` |
+| `0xDF5` | SPEL | `IsekaiAB_DamageResist` | `System: Iron Skin` | Ability, one effect `0xDF4` at magnitude 0 (the DLL drives it) |
+
+Same setup as the vanilla `AbResistDamage` (archetype 34, Recover). Read back: 135 → 137 records,
+16 groups, header count 151 → 153, every old record byte-identical. `0xDF5` is in
+`kAbilityFormIDs` (`src/Passives.cpp`); the node is `kAttributes` now.

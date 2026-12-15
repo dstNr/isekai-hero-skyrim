@@ -32,6 +32,7 @@ namespace Isekai::Passives {
             // ability to carry their bonus and silently granted nothing — the milestone
             // table names nine actor values and this list had only eight.
             0x000D8C,  // System: Shock Resist
+            0x000DF5,  // System: Iron Skin (DamageResist, skill tree node "Iron Skin")
         };
 
         struct Ability {

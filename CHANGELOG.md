@@ -52,6 +52,13 @@ All notable changes to Isekai Hero are documented here. The format follows
   windows (milestones, the Dormant awakening) now wait until no game menu or dialogue is
   open, the game is not paused and the player's controls are not locked, checking once a
   second. The reward itself is still granted at once.
+- **Iron Skin added no armor** (Nexus bug report). The node wrote the player's `DamageResist`
+  base directly, which the game recomputes from worn armor, so neither the inventory armor
+  rating nor `getav damageresist` changed. It now rides a new ability `System: Iron Skin`
+  (MGEF `0xDF4` `IsekaiME_DamageResist`, SPEL `0xDF5` `IsekaiAB_DamageResist`, Peak Value
+  Modifier on DamageResist like the vanilla `AbResistDamage`; Part P of
+  `docs/CREATION_KIT_ESP.md`). Ranks already bought apply on the next load. Self-test now
+  expects 10 ability spells.
 
 ## [1.0.0] — 2026-11-18
 

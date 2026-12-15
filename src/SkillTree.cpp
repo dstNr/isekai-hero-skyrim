@@ -208,7 +208,10 @@ namespace Isekai::SkillTree {
               "spells_20_frame.png", 95.0f, 505.0f, 5, kN, { 0, 0 }, Effect::kDirectStat,
               { { AV::kAbsorbChance, 4.0f } }, true, 10, 0.0f },
             { 21, Zone::kMastery, "Iron Skin", "The System hardens your hide.\n+10 Armor Rating per rank.",
-              "spells_23_frame.png", 95.0f, 576.0f, 4, kN, { 0, 0 }, Effect::kDirectStat,
+              // kAttributes, not kDirectStat: the engine recomputes DamageResist from worn
+              // armor, so a direct base write never showed (Nexus bug). The ESP ability
+              // "System: Iron Skin" carries it, like the vanilla AbResistDamage.
+              "spells_23_frame.png", 95.0f, 576.0f, 4, kN, { 0, 0 }, Effect::kAttributes,
               { { AV::kDamageResist, 10.0f } }, true, 10, 0.0f },
             { 22, Zone::kMastery, "Rapid Recovery", "The System accelerates your body's grace.\n+10% Health, Magicka and Stamina regeneration per rank.",
               "spells_24_frame.png", 95.0f, 647.0f, 5, kN, { 0, 0 }, Effect::kDirectStat,
