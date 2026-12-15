@@ -208,9 +208,9 @@ namespace Isekai::SkillTree {
               "spells_20_frame.png", 95.0f, 505.0f, 5, kN, { 0, 0 }, Effect::kDirectStat,
               { { AV::kAbsorbChance, 4.0f } }, true, 10, 0.0f },
             { 21, Zone::kMastery, "Iron Skin", "The System hardens your hide.\n+10 Armor Rating per rank.",
-              // kAttributes, not kDirectStat: the engine recomputes DamageResist from worn
-              // armor, so a direct base write never showed (Nexus bug). The ESP ability
-              // "System: Iron Skin" carries it, like the vanilla AbResistDamage.
+              // kAttributes, not kDirectStat: a direct DamageResist base write never showed
+              // in game (Nexus bug). The ESP ability "System: Iron Skin" carries it, like
+              // the vanilla AbResistDamage.
               "spells_23_frame.png", 95.0f, 576.0f, 4, kN, { 0, 0 }, Effect::kAttributes,
               { { AV::kDamageResist, 10.0f } }, true, 10, 0.0f },
             { 22, Zone::kMastery, "Rapid Recovery", "The System accelerates your body's grace.\n+10% Health, Magicka and Stamina regeneration per rank.",
@@ -803,6 +803,20 @@ namespace Isekai::SkillTree {
         for (const auto& node : kNodes) {
             if (node.repeatable && Rank(node.key) > 0) {
                 ApplyEffect(node);
+            }
+        }
+        // Iron Skin (key 21) used to write DamageResist's base directly. If a save kept that
+        // write, the ability would now stack on top of it: clear it when it matches exactly.
+        if (const auto* ironSkin = Find(21); ironSkin && Rank(21) > 0) {
+            if (auto* player = RE::PlayerCharacter::GetSingleton()) {
+                if (auto* avOwner = player->AsActorValueOwner()) {
+                    const float old = ironSkin->bonus[0].amount * Config::NodeEffectScale() *
+                                      static_cast<float>(Rank(21));
+                    if (std::abs(avOwner->GetBaseActorValue(AV::kDamageResist) - old) < 0.01f) {
+                        avOwner->SetBaseActorValue(AV::kDamageResist, 0.0f);
+                        logger::info("SkillTree: cleared the old Iron Skin base write ({:.0f})", old);
+                    }
+                }
             }
         }
         if (!unlocked.empty()) {
