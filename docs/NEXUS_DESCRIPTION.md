@@ -12,8 +12,10 @@ You died. The System chose you. Begin your new life in Skyrim as a reincarnated 
 ## Description (BBCode)
 
 ```
-[size=4][b]✨ Version 1.0.0 — one interface, drawn by Magelight UI[/b][/size]
-Every screen of the System is now drawn by [url=https://www.nexusmods.com/skyrimspecialedition/mods/193303]Magelight UI[/url] [b]1.7.0 or newer[/b], which is [b]required[/b] from this version on — install it first. PrismaUI and the old overlay are no longer needed, and the installer no longer asks how the System is drawn. Your 0.9.0 saves carry over. Still one download for [b]SE, AE and VR[/b], from 1.6.1170 up to 1.7.104.
+[size=4][b]✨ Version 1.1.0 — the System speaks, and teaches eight enchantments[/b][/size]
+The System now has a voice: 67 English lines at its key moments, with its own [b]System Voice[/b] slider in the audio settings. A new [b]Enchant band[/b] in the skill tree teaches eight System enchantments — Divine Judgment, Stormchain, Soul Rend, System Breach, Bulwark, Thorncrown, Phoenix Heart and Voidstep — each with its own look. Your 1.0.0 saves carry over; once saved with 1.1.0 they do not go back. [i]The enchantment effects and this version's four fixes are built and checked, but not yet played through in game — reports are welcome.[/i]
+
+Since 1.0.0, every screen of the System is now drawn by [url=https://www.nexusmods.com/skyrimspecialedition/mods/193303]Magelight UI[/url] [b]1.7.0 or newer[/b], which is [b]required[/b] from this version on — install it first. PrismaUI and the old overlay are no longer needed, and the installer no longer asks how the System is drawn. Your 0.9.0 saves carry over. Still one download for [b]SE, AE and VR[/b], from 1.6.1170 up to 1.7.104.
 
 [line]
 
@@ -98,7 +100,7 @@ The blessing you choose keeps mattering — everything the System pays out is mu
 [list]
 [*][b]Reward scale[/b] on every milestone (passive stat bonuses, System Points, dragon souls): NORMAL [b]×1[/b], HERO [b]×2[/b], ASCENDED [b]×4[/b].
 [*][b]Perk points[/b] per milestone endpoint: NORMAL none, HERO +10, ASCENDED a full pool.
-[*][b]The skill tree itself deepens with the blessing.[/b] NORMAL walks the self-made half — stats, resistances, Perk Synthesis, faster Thu'um. HERO additionally unlocks the four [b]Omniscience[/b] gifts (shouts, enchantments, ingredients, spells). ASCENDED additionally unlocks the [b]World Tree[/b] capstone. Sealed nodes are visible but greyed, so you always see what a deeper rebirth would have granted — and on a DORMANT blessing they name the level at which they awaken.
+[*][b]The skill tree itself deepens with the blessing.[/b] NORMAL walks the self-made half — stats, resistances, Perk Synthesis, faster Thu'um. HERO additionally unlocks the four [b]Omniscience[/b] gifts (shouts, enchantments, ingredients, spells) and six of the eight System enchantments; ASCENDED adds System Breach and Phoenix Heart. ASCENDED additionally unlocks the [b]World Tree[/b] capstone. Sealed nodes are visible but greyed, so you always see what a deeper rebirth would have granted — and on a DORMANT blessing they name the level at which they awaken.
 [/list]
 
 [size=4][b]Dimensional Storage[/b][/size]
@@ -140,12 +142,13 @@ An optional ini at [i]Data/SKSE/Plugins/IsekaiHero.ini[/i] — ships with sane d
 [*][url=https://skse.silverlock.org/]SKSE64[/url]
 [*][url=https://www.nexusmods.com/skyrimspecialedition/mods/32444]Address Library for SKSE Plugins[/url] — on 1.7.x this has to be a current build; in VR, the VR Address Library for SKSEVR
 [*][url=https://www.nexusmods.com/skyrimspecialedition/mods/193303]Magelight UI[/url] [b]1.7.0 or newer[/b] — draws every screen of the mod
+[*][i]Optional:[/i] [url=https://www.nexusmods.com/skyrimspecialedition/mods/105492]Enchantment Art Extender[/url] for the weapon looks of the System enchantments, [url=https://www.nexusmods.com/skyrimspecialedition/mods/127557]Light Placer[/url] for their light flashes
 [/list]
 
 [size=4][b]Installation & Compatibility[/b][/size]
 Install with your mod manager. The archive is a [b]FOMOD[/b] and asks two things — whether the System boots itself or waits for your hotkey, and whether you want the threat readings. Everything it sets is one line in the ini and can be changed afterwards. Install [url=https://www.nexusmods.com/skyrimspecialedition/mods/193303]Magelight UI[/url] first; the mod needs it.
 
-The first page also offers the optional [b]Mod Configuration Menu[/b]: 28 of the mod's settings in SkyUI, each with the explanation the ini gives it. It needs [url=https://www.nexusmods.com/skyrimspecialedition/mods/12604]SkyUI[/url] and [url=https://www.nexusmods.com/skyrimspecialedition/mods/53000]MCM Helper[/url], which is why it is optional — leave it unticked and nothing is lost, the settings simply stay in the ini file.
+The first page also offers the optional [b]Mod Configuration Menu[/b]: 38 of the mod's settings in SkyUI, each with the explanation the ini gives it. It needs [url=https://www.nexusmods.com/skyrimspecialedition/mods/12604]SkyUI[/url] and [url=https://www.nexusmods.com/skyrimspecialedition/mods/53000]MCM Helper[/url], which is why it is optional — leave it unticked and nothing is lost, the settings simply stay in the ini file.
 
 The plugin is [b]ESL-flagged[/b] (no load order slot), adds only new records and [b]overrides nothing[/b] — load order position does not matter. No patches needed.
 

@@ -7,7 +7,7 @@
 ![Skyrim](https://img.shields.io/badge/Skyrim-SE%20%2F%20AE%20%2F%20VR%20up%20to%201.7.104-0b2942?style=flat-square)
 ![SKSE64](https://img.shields.io/badge/requires-SKSE64-1f4e79?style=flat-square)
 ![CommonLibSSE-NG](https://img.shields.io/badge/built%20with-CommonLibSSE--NG-2d82c8?style=flat-square)
-![Version](https://img.shields.io/badge/version-1.0.0-59ccff?style=flat-square)
+![Version](https://img.shields.io/badge/version-1.1.0-59ccff?style=flat-square)
 ![Licence](https://img.shields.io/badge/licence-MIT-3fb950?style=flat-square)
 
 **An Isekai / "reincarnated hero" system for Skyrim Special Edition** — a native
@@ -22,9 +22,14 @@ whose interface is a set of HTML/CSS pages drawn by
 
 </div>
 
-> ### ✨ 1.0.0: one interface, drawn by Magelight UI.
+> ### ✨ 1.1.0: the System speaks, and teaches eight enchantments of its own.
 >
-> The whole System (skill tree, panels, toasts, level-up flourish, threat labels) is a set
+> 67 voiced lines at the System's key moments, with their own volume slider, and a new
+> Enchant band in the skill tree with eight System enchantments, each with its own look.
+> Saves from 1.0.0 carry over; once saved with 1.1.0 they do not go back to 1.0.0
+> (co-save v17).
+>
+> **Since 1.0.0:** the whole System (skill tree, panels, toasts, level-up flourish, threat labels) is a set
 > of HTML/CSS pages drawn by **[Magelight UI](https://www.nexusmods.com/skyrimspecialedition/mods/193303)
 > 1.7.0 or newer**, which is now required. The ImGui overlay and the optional PrismaUI
 > patch are gone, so the installer no longer asks how the System is drawn. The co-save
@@ -237,7 +242,7 @@ newer) draws. It is a required mod. Without it the mod holds the reincarnation p
 and says so in the log rather than leave the character without a way to choose a blessing.
 See `src/UI/Magelight.cpp` for the host side.
 
-An optional **MCM** component puts 28 of the 32 ini settings into SkyUI, each row carrying
+An optional **MCM** component puts 38 of the ini settings into SkyUI, each row carrying
 the explanation the ini gives it. It needs [SkyUI](https://www.nexusmods.com/skyrimspecialedition/mods/12604)
 and [MCM Helper](https://www.nexusmods.com/skyrimspecialedition/mods/53000); the plugin
 itself uses no MCM Helper API — the menu writes a plain ini that `Config` layers over the
@@ -484,7 +489,9 @@ keep returning V1.
 
 ## Status
 
-**v1.0.0**, the first release out of the `0.x` pre-release line. The balance values are
+**v1.1.0**. The enchantments' effects and the four fixes since 1.0.0 (the Greybeards'
+call window, Iron Skin, the menu modifier held after the menu, the rank announcement in the
+skill tree) were built and checked, not yet played through end to end. The balance values are
 all ini settings, so disagreeing with them is a number, not a fork. Skyrim VR is supported
 in code but still untested in a headset ([docs/VR.md](docs/VR.md)). Version history in
 [CHANGELOG.md](CHANGELOG.md), player-facing in

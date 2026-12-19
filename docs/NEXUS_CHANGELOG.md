@@ -7,6 +7,22 @@ are still in the older, longer style — that is how they already sit on Nexus.)
 
 ---
 
+## 1.1.0
+
+Added: **eight System enchantments** — a new Enchant band in the skill tree teaches Divine Judgment, Stormchain, Soul Rend, System Breach, Bulwark, Thorncrown, Phoenix Heart and Voidstep.
+
+Added: **the enchantments have their own effects** — flames, arcs and smoke on the blade (with Enchantment Art Extender), idle looks and hit moments on armor, light flashes with Light Placer.
+
+Added: **the System speaks** — 67 voiced English lines at its key moments, with its own "System Voice" volume slider; switch it off with SystemVoice.
+
+Fixed: **no more invisible, game-freezing window at the Greybeards' call** — reward windows wait until scenes and menus are over.
+
+Fixed: **Iron Skin now really adds armor**; ranks you already bought apply on the next load.
+
+Fixed: **the menu modifier key is no longer remembered as held** after the System menu closes.
+
+Fixed: **a System rank bought in the skill tree is announced right away**, not after closing the menu.
+
 ## 1.0.0
 
 Changed: **the interface is drawn by Magelight UI** — PrismaUI and the ImGui overlay are no longer needed.

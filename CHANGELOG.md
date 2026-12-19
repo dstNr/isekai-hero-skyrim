@@ -6,7 +6,22 @@ All notable changes to Isekai Hero are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.1.0] — 2026-12-19
+
 ### Added
+- **Eight System enchantments in a new Enchant band of the skill tree**, hanging off Arcane
+  Omniscience (key 7), each its own one-shot node at 30–40 SP that teaches one enchantment
+  for the enchanting table (HERO for six, ASCENDED for System Breach and Phoenix Heart; not
+  refundable, like the other knowledge nodes). Weapons: Divine Judgment (sun damage, double
+  against undead), Stormchain (shock that jumps to up to three more hostiles), Soul Rend
+  (absorbs health and magicka), System Breach (damage that ignores armor and resistances).
+  Armor: Bulwark (armor rating and damage reduction), Thorncrown (reflects part of melee damage,
+  capped below 100 %), Phoenix Heart (regeneration and a rescue heal at low health once a
+  minute), Voidstep (speed, cheaper stamina, no fall damage). Records `0xD91`–`0xDB6` (Part M
+  of `docs/CREATION_KIT_ESP.md`); Stormchain, System Breach and the Phoenix rescue run in the
+  plugin. Arcane Omniscience does not teach the eight. The Phoenix cooldown survives a reload
+  (co-save v17; older versions cannot read a v17 co-save). Self-test rows for the eight and
+  the tree.
 - **The System speaks.** 67 English lines (ElevenLabs, model `eleven_v4`) at eleven moments:
   binding, the blessing, milestone, System rank rise, new and finished System
   quest, Dormant awakening, reboot, a LETHAL threat, guild promotion and a lost co-save.
