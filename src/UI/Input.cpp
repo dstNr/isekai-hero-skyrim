@@ -131,6 +131,12 @@ namespace Isekai::UI {
                     return RE::BSEventNotifyControl::kContinue;
                 }
 
+                // A panel just closed: releases during it may not have arrived.
+                if (static Logic::CaptureEdge s_capture; s_capture.Released(HoldsInput())) {
+                    std::scoped_lock lock(g_heldMutex);
+                    g_held.clear();
+                }
+
                 // Hotkeys work whether or not a panel is open, so they are handled
                 // before the capture check below.
                 for (auto* event = *a_event; event; event = event->next) {

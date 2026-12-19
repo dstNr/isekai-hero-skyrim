@@ -60,6 +60,10 @@ All notable changes to Isekai Hero are documented here. The format follows
   `docs/CREATION_KIT_ESP.md`). Ranks already bought apply on the next load; a leftover base
   write from the old code is cleared then, so it cannot stack. Self-test now
   expects 10 ability spells.
+- **Sticky hotkey** (Nexus bug report): after the System menu, the game could act as if
+  the menu modifier (Right Shift) were still held, so S alone reopened the menu. A key
+  released while a panel holds UI mode may not report its release; held keys are now
+  forgotten on the first input after a panel closes (keys still down re-report at once).
 
 ## [1.0.0] — 2026-11-18
 

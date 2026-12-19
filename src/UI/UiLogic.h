@@ -460,6 +460,25 @@ namespace Isekai::UI::Logic {
         bool deferred_ = false;
     };
 
+    // --- Held keys after a panel ---------------------------------------------------
+
+    // While a panel holds UI mode the host suspends controls, and a key released then
+    // (the menu modifier, Right Shift) may never report its release: it would stay "held"
+    // for the hotkeys, and S alone would reopen the System menu (Nexus "Sticky hotkey").
+    // True once, on the first input after the panel let go: forget held keys then. Keys
+    // still down re-report every frame, so nothing real is lost.
+    class CaptureEdge {
+    public:
+        bool Released(bool a_capturing) {
+            const bool released = was_ && !a_capturing;
+            was_ = a_capturing;
+            return released;
+        }
+
+    private:
+        bool was_ = false;
+    };
+
     // --- Page / build match --------------------------------------------------------
 
     // The page reports the build it was made for; both must be present and equal.

@@ -453,6 +453,15 @@ namespace {
         EXPECT(!PageMatchesBuild("a1b2c3", ""));
     }
 
+    void CaptureEdgeOnce() {
+        CaptureEdge edge;
+        EXPECT(!edge.Released(false));  // never captured
+        EXPECT(!edge.Released(true));   // panel opens
+        EXPECT(!edge.Released(true));   // still open
+        EXPECT(edge.Released(false));   // panel closed: forget held keys
+        EXPECT(!edge.Released(false));  // only once
+    }
+
     struct Test {
         const char* name;
         void (*fn)();
@@ -485,6 +494,7 @@ int main() {
         { "LabelKeepCadence", LabelKeepCadence },
         { "ConsoleLimit", ConsoleLimit },
         { "PageBuild", PageBuild },
+        { "CaptureEdgeOnce", CaptureEdgeOnce },
     };
 
     int failedTests = 0;
