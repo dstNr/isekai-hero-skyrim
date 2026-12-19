@@ -3,6 +3,7 @@
 #include "Config.h"
 #include "IsekaiBuildId.h"
 #include "Loc.h"
+#include "ModAPI.h"     // PublishIfChanged: a rank-up bought here is announced at once
 #include "Progression.h"  // StatusJson, for nav back to the status screen and the reroll re-push
 #include "Quests.h"       // Reroll, the status screen's "new task"
 #include "Shop.h"         // Open, Buy
@@ -638,11 +639,15 @@ namespace Isekai::UI::Screens::detail {
             case Action::Type::Buy:
                 if (s != Screen::Tree) return;
                 SkillTree::TryUnlock(action->number);
+                // The panel pauses the game, so the tick that announces a new rank does not
+                // run until it closes: publish (and say the rank) now.
+                ModAPI::PublishIfChanged();
                 Refresh(Screen::Tree, Payloads::Tree());
                 return;
             case Action::Type::Respec:
                 if (s != Screen::Tree) return;
                 SkillTree::Respec();
+                ModAPI::PublishIfChanged();
                 Refresh(Screen::Tree, Payloads::Tree());  // the refunded points, the cleared nodes
                 return;
             case Action::Type::ShopBuy:

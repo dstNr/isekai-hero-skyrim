@@ -64,6 +64,10 @@ All notable changes to Isekai Hero are documented here. The format follows
   the menu modifier (Right Shift) were still held, so S alone reopened the menu. A key
   released while a panel holds UI mode may not report its release; held keys are now
   forgotten on the first input after a panel closes (keys still down re-report at once).
+- **Rank-up voice only after closing the menu.** A System rank reached by buying a skill
+  tree node was announced only once the menu closed: the rank is checked on the player's
+  update tick, which does not run while the panel pauses the game. A purchase or respec
+  now checks (and announces) the rank at once.
 
 ## [1.0.0] — 2026-11-18
 
