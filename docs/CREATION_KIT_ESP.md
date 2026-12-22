@@ -1430,3 +1430,18 @@ Also to check in game: Divine Judgment's blade flames must light nothing (they s
 `vfx_djflamepal` has no gradient rule), and blood mist and black smoke must stay visible in a dark interior. The rescue's
 light now comes from about 80 flames at its peak (Open Shaders merges neighbours) on top of the Light Placer flash, and the
 heart is the only standing light on an idle: both on purpose, both to be turned down in the rules if it is too much.
+
+### 2026-12-22: Bulwark, Phoenix Heart and Voidstep refined (not yet seen in game)
+
+No line about the wearer any more (concepts 05-A2, 07-A, 08-A). Built by `refine.py`, read back by `verify_refine.py` (same folder
+as `restpoc.py`): 28 bytes in two records, no id, master or count changed.
+
+| What | Change | If it fails |
+|---|---|---|
+| `0xD95` `IsekaiShaderBulwark` | edge and fill 0 (were 0.4 and 0.03) | the pale line is still there: another plugin wins, or the old effect is still running in the save |
+| `0xD97` `IsekaiShaderPhoenixHeart` | edge and its pulse 0 (were 0.2 and 0.1) | as above, in red |
+| `bulwark_idle` | a one-sided shell that always bends the view a little at its rim (`vfx_still_n`, strength 0.13 to 0.2) | nothing to see, a grey shape, or a warped view in first person |
+| `phoenix_idle` | glowing cracks on the chest (`vfx_heartcracks`), swelling with the beat; the art now sits on `NPC Spine2 [Spn2]` | the cracks lie at the feet, or the armour swallows them |
+| `void_land` | a disc on the ground carries a closed ring (`vfx_groundring`), smaller smoke rides on it | a black disc, or a ring that does not move |
+
+The cracks are fitted to the vanilla steel cuirass: iron and elven ones hide a part, thick armour may hide more, on robes they float.
