@@ -152,6 +152,9 @@ Copy-Item (Join-Path $root "textures") $stage -Recurse
 # Without Light Placer the file is simply never read.
 Copy-Item (Join-Path $root "LightPlacer") $stage -Recurse
 
+# --- Particle lights (optional): Phoenix Heart's heart and flames as lights, in Open Shaders only.
+Copy-Item (Join-Path $root "ParticleLights") $stage -Recurse
+
 # --- Enchantment Art Extender (optional): Divine Judgment's flames, one mesh per weapon type.
 # Without EAE the file is never read and the blade keeps only its crack membrane.
 $eae = Join-Path $plugins "EnchantmentArtExtender"

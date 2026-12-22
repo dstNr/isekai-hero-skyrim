@@ -96,6 +96,7 @@ const xml = `<?xml version="1.0" encoding="utf-8"?>
     <folder source="meshes"                            destination="meshes"/>
     <folder source="textures"                          destination="textures"/>
     <folder source="LightPlacer"                       destination="LightPlacer"/>
+    <folder source="ParticleLights"                    destination="ParticleLights"/>
   </requiredInstallFiles>
 
   <installSteps order="Explicit">

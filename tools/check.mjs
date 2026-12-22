@@ -989,6 +989,13 @@ check("fomod: the installer offers files that exist, and presets that are curren
     need(xml.includes(`<folder source="${dir}"`),
          `package.ps1 stages the folder "${dir}", which ModuleConfig never installs`);
   }
+  // Open Shaders finds a particle light by its texture's file name: a rule named after nothing lights nothing.
+  for (const dir of ["ParticleLights", "ParticleLights/Gradients"]) {
+    for (const ini of readdirSync(join(ROOT, dir)).filter((f) => f.endsWith(".ini"))) {
+      need(existsSync(join(ROOT, "textures/isekai/effects", ini.replace(/ini$/, "dds"))),
+           `${dir}/${ini} names no texture in textures/isekai/effects`);
+    }
+  }
   for (const page of [SYSTEM_PAGE, HUD_PAGE]) {
     const html = read(page);
     for (const [, ref] of html.matchAll(/<(?:script|link)\b[^>]*\b(?:src|href)="([^"]+)"/g)) {

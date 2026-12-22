@@ -23,6 +23,7 @@
     <folder source="meshes"                            destination="meshes"/>
     <folder source="textures"                          destination="textures"/>
     <folder source="LightPlacer"                       destination="LightPlacer"/>
+    <folder source="ParticleLights"                    destination="ParticleLights"/>
   </requiredInstallFiles>
 
   <installSteps order="Explicit">
