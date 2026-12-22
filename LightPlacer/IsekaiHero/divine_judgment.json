@@ -7,7 +7,7 @@
         "data": {
           "flags": "PortalStrict|Linear",
           "light": "MagicLightWhite01",
-          "color": [255, 170, 95],
+          "color": [255, 200, 140],
           "radius": 128,
           "fade": 1.5
         }
