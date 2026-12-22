@@ -891,8 +891,8 @@ wearer, how bright the colours read, whether `SpeedMult` takes effect without a 
 nudge, whether the two perks apply while the item is worn and leave with it (Bulwark on body
 and shield at once included). One thing the ESP cannot do: a shader "at the feet" only (an
 effect shader covers the whole body). `IsekaiArtSystemBreach` now points at its own mesh,
-`isekai\effects\systembreach_hit.nif` (cyan glitch shards, built by the asset pipeline's
-`tools/build-systembreach-hit.py`, texture `textures\isekai\effects\systembreach_glitch.dds`);
+`isekai\effects\systembreach_hit.nif` (cyan glitch shards then; replaced on 2026-12-22, see
+above);
 only its `MODL` changed (OBND and the empty `MODT` are still the shock-cloak's). Whether it
 plays in game is the same test.
 
@@ -1374,3 +1374,40 @@ flashes for 0.3 s (160/185/255, radius 220); the chain targets carry no light of
 War axe and warhammer: the boxes in `DJ_WEAPONS` sat beyond the heads (30–46 and 47–63 along the haft; vanilla iron, steel and
 daedric heads lie at 18–42 and 30–59). Moved to 21–37 and 36–52, which also moves the flames of Divine Judgment and the smoke of
 Soul Rend on these two types (`dj_`/`soul_waraxe.nif`, `dj_`/`soul_warhammer.nif`).
+
+### 2026-12-22: the other six enchantments (rework, not yet seen in game)
+
+Soul Rend "Blood mist" (concept 03-A), System Breach "Fracture" (04-A), Bulwark "Force of water and glass" (05-A), Thorncrown
+"Ember briar" (06-A), and from the written ideas Phoenix Heart "Ember heart" (07-A) and Voidstep "Black smoke" (08-A). Built by
+`.superpowers/sdd/2026-12-04-enchantment-vfx/esp/restpoc.py`, which can apply each enchantment alone, read back by
+`verify_restpoc.py` (`HEDR` 157 → 167, only the records below changed).
+
+| Local id | Type | EditorID | What |
+|---|---|---|---|
+| `0xDFA` | EFSH (new, copy of `0xDF8`) | `IsekaiShaderSoulRendBlade` | `vfx_soulmilk.dds` through `vfx_bloodpal.dds`, fill 0.12; edge 180/16/40 at 0.5. Enchant shader of `0xDA3` and `0xDA4`, instead of the vanilla `0D7661` |
+| `0xDFB` | EFSH (new, copy of `0xDF8`) | `IsekaiShaderSystemBreachBlade` | `vfx_glass.dds` through `vfx_breachpal.dds`, fill 0.03; edge 215/240/250 at 0.4. Enchant shader of `0xDA5`, instead of the vanilla `05D608` |
+| `0xDFC` | KYWD (new) | `IsekaiMagicSystemBreach` | on `0xDA5`, for the EAE mapping |
+| `0xDFD`–`0xE03` | ARTO (new, EnchantmentEffect) | `IsekaiArtBreach_<Type>` | `isekai\effects\breach_<type>.nif` for dagger, sword, greatsword, war axe, mace, battleaxe, warhammer |
+| `0xD95` | EFSH (changed) | `IsekaiShaderBulwark` | glass instead of cells: a thin pale rim (200/228/255, 0.4, falloff 3), fill 0.03 |
+| `0xD96` | EFSH (changed) | `IsekaiShaderThorncrown` | ember instead of red: edge 200/80/24 at 0.2, fill 0.04, slow |
+| `0xD97` | EFSH (changed) | `IsekaiShaderPhoenixHeart` | no fill (the veins of `vfx_phoenixveins.dds` are gone); edge 200/90/30 at 0.2, pulsing at 0.8 |
+| `0xD98` | EFSH (changed) | `IsekaiShaderVoidstep` | edge 90/40/150 at 0.15, fill 0.05 |
+
+`0xD94` (Soul Rend on the target) stays as it is. Every mesh keeps its name, so the DLL is untouched; `systembreach_hit.nif` is
+0.9 s because the DLL takes that art off after 1.0 s. The cyan accent is gone from all looks; System Breach is cyan by itself.
+Light Placer: new short flashes on `systembreach_hit`, `bulwark_react` and `soul_hit`; `thorn_react` is orange now, and
+`phoenix_rescue` is warmer and lasts 1.2 s.
+
+What the game has to show, with the vanilla file each is modelled on:
+
+| Technique | Used by | Vanilla | If it fails |
+|---|---|---|---|
+| Shader falloff, bright at the rim only | `bulwark_react` | `AlterPosFXHand01.nif` | the shell is evenly milky, or not there |
+| Art on `NPC Spine2 [Spn2]` | `thorn_idle` | `BloodSprayDecap01.nif` | the vines lie at the feet or stand crooked |
+| Alpha-blended meshes, looping offsets | vines, mist, wings | common | black or white rectangles, or nothing moves |
+| Tilted and flat emitters | `void_land`, `phoenix_rescue` | flat rings by declination 1.57 | smoke rises instead of spreading |
+
+Vines are rigid and fitted to steel and fur cuirasses: a bulky armor can swallow them. From inside, in first person, Bulwark's
+shell is nearly invisible, and Phoenix Heart's wings are behind the player. `vfx_bulwark*`, `vfx_thornlines`, `vfx_phoenixfire`,
+`vfx_phoenixring`, `vfx_soulpal`, `vfx_voidmist`, `vfx_voidring` and `systembreach_glitch` are no longer used;
+they stay until the look is accepted.

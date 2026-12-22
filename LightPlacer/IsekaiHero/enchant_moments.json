@@ -7,15 +7,15 @@
         "data": {
           "flags": "PortalStrict|Linear",
           "light": "MagicLightWhite01",
-          "color": [255, 220, 160],
+          "color": [255, 175, 105],
           "radius": 320,
           "fadeController": {
             "interpolation": "Cubic",
             "keys": [
               {"backward": 0.0, "forward": 0.0, "time": 0.0, "value": 0.0},
               {"backward": 0.0, "forward": 0.0, "time": 0.05, "value": 2.0},
-              {"backward": 0.0, "forward": 0.0, "time": 0.2, "value": 2.0},
-              {"backward": 0.0, "forward": 0.0, "time": 0.45, "value": 0.0},
+              {"backward": 0.0, "forward": 0.0, "time": 0.6, "value": 1.5},
+              {"backward": 0.0, "forward": 0.0, "time": 1.2, "value": 0.0},
               {"backward": 0.0, "forward": 0.0, "time": 100000, "value": 0.0}
             ]
           }
@@ -31,7 +31,7 @@
         "data": {
           "flags": "PortalStrict|Linear",
           "light": "MagicLightWhite01",
-          "color": [255, 60, 50],
+          "color": [255, 130, 50],
           "radius": 160,
           "fadeController": {
             "interpolation": "Cubic",
@@ -89,6 +89,78 @@
               {"backward": 0.0, "forward": 0.0, "time": 0.07, "value": 0.8},
               {"backward": 0.0, "forward": 0.0, "time": 0.1, "value": 1.7},
               {"backward": 0.0, "forward": 0.0, "time": 0.3, "value": 0.0},
+              {"backward": 0.0, "forward": 0.0, "time": 100000, "value": 0.0}
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "models": ["isekai\\effects\\systembreach_hit.nif"],
+    "lights": [
+      {
+        "points": [[0.0, 0.0, 0.0]],
+        "data": {
+          "flags": "PortalStrict|Linear",
+          "light": "MagicLightWhite01",
+          "color": [150, 225, 240],
+          "radius": 160,
+          "fadeController": {
+            "interpolation": "Cubic",
+            "keys": [
+              {"backward": 0.0, "forward": 0.0, "time": 0.0, "value": 0.0},
+              {"backward": 0.0, "forward": 0.0, "time": 0.03, "value": 1.4},
+              {"backward": 0.0, "forward": 0.0, "time": 0.1, "value": 1.4},
+              {"backward": 0.0, "forward": 0.0, "time": 0.3, "value": 0.0},
+              {"backward": 0.0, "forward": 0.0, "time": 100000, "value": 0.0}
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "models": ["isekai\\effects\\bulwark_react.nif"],
+    "lights": [
+      {
+        "points": [[0.0, 0.0, 95.0]],
+        "data": {
+          "flags": "PortalStrict|Linear",
+          "light": "MagicLightWhite01",
+          "color": [205, 232, 255],
+          "radius": 220,
+          "fadeController": {
+            "interpolation": "Cubic",
+            "keys": [
+              {"backward": 0.0, "forward": 0.0, "time": 0.0, "value": 0.0},
+              {"backward": 0.0, "forward": 0.0, "time": 0.04, "value": 1.2},
+              {"backward": 0.0, "forward": 0.0, "time": 0.15, "value": 1.2},
+              {"backward": 0.0, "forward": 0.0, "time": 0.4, "value": 0.0},
+              {"backward": 0.0, "forward": 0.0, "time": 100000, "value": 0.0}
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "models": ["isekai\\effects\\soul_hit.nif"],
+    "lights": [
+      {
+        "points": [[0.0, 0.0, 0.0]],
+        "data": {
+          "flags": "PortalStrict|Linear",
+          "light": "MagicLightWhite01",
+          "color": [200, 40, 45],
+          "radius": 140,
+          "fadeController": {
+            "interpolation": "Cubic",
+            "keys": [
+              {"backward": 0.0, "forward": 0.0, "time": 0.0, "value": 0.0},
+              {"backward": 0.0, "forward": 0.0, "time": 0.05, "value": 0.9},
+              {"backward": 0.0, "forward": 0.0, "time": 0.2, "value": 0.9},
+              {"backward": 0.0, "forward": 0.0, "time": 0.6, "value": 0.0},
               {"backward": 0.0, "forward": 0.0, "time": 100000, "value": 0.0}
             ]
           }

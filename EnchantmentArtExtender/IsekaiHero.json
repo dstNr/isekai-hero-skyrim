@@ -103,5 +103,40 @@
     "WeaponArt": "IsekaiHero.esp|0xDE2",
     "EnchantmentKeywords": [ "IsekaiMagicSoulRend" ],
     "WeaponKeywords": [ "WeapTypeWarhammer" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDFD",
+    "EnchantmentKeywords": [ "IsekaiMagicSystemBreach" ],
+    "WeaponKeywords": [ "WeapTypeDagger" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDFE",
+    "EnchantmentKeywords": [ "IsekaiMagicSystemBreach" ],
+    "WeaponKeywords": [ "WeapTypeSword" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xDFF",
+    "EnchantmentKeywords": [ "IsekaiMagicSystemBreach" ],
+    "WeaponKeywords": [ "WeapTypeGreatsword" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xE00",
+    "EnchantmentKeywords": [ "IsekaiMagicSystemBreach" ],
+    "WeaponKeywords": [ "WeapTypeWarAxe" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xE01",
+    "EnchantmentKeywords": [ "IsekaiMagicSystemBreach" ],
+    "WeaponKeywords": [ "WeapTypeMace" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xE02",
+    "EnchantmentKeywords": [ "IsekaiMagicSystemBreach" ],
+    "WeaponKeywords": [ "WeapTypeBattleaxe" ]
+  },
+  {
+    "WeaponArt": "IsekaiHero.esp|0xE03",
+    "EnchantmentKeywords": [ "IsekaiMagicSystemBreach" ],
+    "WeaponKeywords": [ "WeapTypeWarhammer" ]
   }
 ]
