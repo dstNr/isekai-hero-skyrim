@@ -97,6 +97,7 @@ const xml = `<?xml version="1.0" encoding="utf-8"?>
     <folder source="textures"                          destination="textures"/>
     <folder source="LightPlacer"                       destination="LightPlacer"/>
     <folder source="ParticleLights"                    destination="ParticleLights"/>
+    <folder source="PBRNifPatcher"                     destination="PBRNifPatcher"/>
   </requiredInstallFiles>
 
   <installSteps order="Explicit">

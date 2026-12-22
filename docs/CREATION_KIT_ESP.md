@@ -531,7 +531,7 @@ quest IDs. So there is no guessed number in the code.
 Two records, not one. Everything else is inherited by duplicating a vanilla sword.
 
 The asset side is finished: `meshes/isekai/weapons/systemblade.nif` with collision, BSX
-flags and an attachment point, plus two 2048² BC7 textures. How they were built is in
+flags and an attachment point, plus its BC7 textures (remade 2026-12-22, plain and True PBR). How they were built is in
 the [asset pipeline repository](https://github.com/dstNr/isekai-asset-pipeline); none of it matters here.
 
 ### K.0 — Before you start the Creation Kit
@@ -551,7 +551,7 @@ robocopy textures "$env:SKYRIM_DATA\textures" /E
 Then confirm this file exists before going further:
 
 ```
-<Skyrim>\Data\meshes\isekai\weapons\systemblade.nif      432,233 bytes
+<Skyrim>\Data\meshes\isekai\weapons\systemblade.nif      622,483 bytes
 ```
 
 These copies exist only for the Creation Kit's benefit. The mod ships its meshes through
@@ -632,10 +632,10 @@ The path is relative to `Data\meshes\`, so **no leading `meshes\`**. Confirmed a
 | Field | Value | Note |
 |---|---|---|
 | **Name** | `Flameforged Oathblade` | Must match the shop card exactly — the code carries the same string. |
-| **Damage** | `20` | Vanilla's ceiling is Daedric 14, Dragonbone 15. |
-| **Critical Damage** | `10` | The iron sword is 3. |
+| **Damage** | `15` | Vanilla's ceiling is Daedric 14, Dragonbone 15. Was 20 until 2026-12-22. |
+| **Critical Damage** | `8` | The iron sword is 3. |
 | **Value** | `2500` | The iron sword is 25. |
-| **Weight** | `6.0` | The iron sword is 9.0; ours is a shorter blade. |
+| **Weight** | `6.0` | The iron sword is 9.0; most of our blade is light. |
 
 **These five are balance, not correctness.** Retune them at any time without touching the
 mesh, the code or anything else — nothing reads them.

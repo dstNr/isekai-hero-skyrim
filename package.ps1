@@ -155,6 +155,10 @@ Copy-Item (Join-Path $root "LightPlacer") $stage -Recurse
 # --- Particle lights (optional): Phoenix Heart's heart and flames as lights, in Open Shaders only.
 Copy-Item (Join-Path $root "ParticleLights") $stage -Recurse
 
+# --- True PBR (optional): tells PGPatcher which of our textures have a PBR set (textures\pbr\isekai).
+# Without PGPatcher the file is never read and the plain textures are used.
+Copy-Item (Join-Path $root "PBRNifPatcher") $stage -Recurse
+
 # --- Enchantment Art Extender (optional): Divine Judgment's flames, one mesh per weapon type.
 # Without EAE the file is never read and the blade keeps only its crack membrane.
 $eae = Join-Path $plugins "EnchantmentArtExtender"

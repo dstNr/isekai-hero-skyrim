@@ -326,11 +326,15 @@ Restore the card in `src/Shop.cpp` to run it as written.
 
 | Step | Expected |
 |---|---|
-| ~~Open the Shop.~~ | ~~An **ARMAMENTS** shelf, holding the Oathblade with its icon, **Damage 20** and **Critical 10**.~~ Parked — the shop has no ARMAMENTS shelf. |
+| ~~Open the Shop.~~ | ~~An **ARMAMENTS** shelf, holding the Oathblade with its icon, **Damage 15** and **Critical 8**.~~ Parked — the shop has no ARMAMENTS shelf. |
 | ~~Buy it (40 SP).~~ | Parked. Use `player.additem` with the ID from `help oathblade` instead. |
-| Equip it. | In the hand at a believable size — visibly shorter than an iron sword. |
+| Equip it. | In the hand at a believable size — as long as an iron sword, the hand on the leather between pommel and sun. |
 | Draw and sheathe. | One-handed animations; sheathed, it hangs whole at the hip (no scabbard, by design). |
 | Switch to first person. | **This** blade, not an iron sword. |
+| Look at the stones for ten seconds, in the hand and in the inventory. | Their light drifts and pulses, single facets spark, a short star now and then; the blade of light pulses along. Nothing flickers, no flat sheet shows from the side. |
+| Turn to the edge and to the back of the blade. | No holes, the same stones on both sides. |
+| Stand in the dark with Light Placer installed. | The stone throws a warm, slowly pulsing light on hand and surroundings. |
+| In a True PBR setup, compare with a PBR weapon. | Steel and gold reflect like metal, neither black nor white; without PBR the plain textures show, never purple. |
 | Drop it, then pick it up. | It lands on the ground, and returns with its name and stats. |
 | Look at the blade under a torch or a raking light. | Carved detail reads as carved. If it reads raised, the normal map's green channel is inverted — see the weapon guide's texture stage in the [asset pipeline](https://github.com/dstNr/isekai-asset-pipeline). |
 

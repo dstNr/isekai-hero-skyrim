@@ -472,7 +472,7 @@ keep returning V1.
 
 - **UI sounds** by Nathan Gibson (Cyrex Studios) — [UI Sound Pack](https://cyrex-studios.itch.io/ui-sound-pack), used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **The System's voice** generated with [ElevenLabs](https://elevenlabs.io) text-to-speech (model `eleven_v4`, paid plan)
-- **Weapon meshes and textures** generated with [Meshy](https://www.meshy.ai), used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- **Weapon meshes and textures** modelled and baked in [Blender](https://www.blender.org) for this mod
 - **Divine Judgment flames**: *Flame03-hollow* and *SmallFlame01* flipbooks by Unity Labs ([Free VFX image sequences & flipbooks](https://unity.com/blog/engine-platform/free-vfx-image-sequences-flipbooks)), [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Crack texture *Cracks 10* from the [Noise Texture Pack](https://opengameart.org/content/noise-texture-pack) by Screaming Brain Studios, [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Both recoloured and re-laid out for the mod.
 - **Soul Rend, Phoenix Heart and Voidstep smoke and fire**: *WispySmoke03*, *FireBall02* and *DiscSmoke01* flipbooks by Unity Labs ([Free VFX image sequences & flipbooks](https://unity.com/blog/engine-platform/free-vfx-image-sequences-flipbooks)), [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Recoloured and re-laid out for the mod.
 - **Stormchain arcs**: frames of [Lightning animation](https://opengameart.org/content/lightning-animation) by Calinou, [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Split, tapered and recoloured for the mod.

@@ -1,0 +1,24 @@
+[
+  {
+    "models": ["isekai\\weapons\\systemblade.nif"],
+    "lights": [
+      {
+        "points": [[0.0, 7.5, 0.0]],
+        "data": {
+          "flags": "PortalStrict|Linear",
+          "light": "MagicLightWhite01",
+          "color": [255, 185, 105],
+          "radius": 112,
+          "fadeController": {
+            "interpolation": "Cubic",
+            "keys": [
+              {"backward": 0.0, "forward": 0.0, "time": 0.0, "value": 0.5},
+              {"backward": 0.0, "forward": 0.0, "time": 2.0, "value": 1.0},
+              {"backward": 0.0, "forward": 0.0, "time": 4.0, "value": 0.5}
+            ]
+          }
+        }
+      }
+    ]
+  }
+]
