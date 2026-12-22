@@ -1411,3 +1411,17 @@ Vines are rigid and fitted to steel and fur cuirasses: a bulky armor can swallow
 shell is nearly invisible, and Phoenix Heart's wings are behind the player. `vfx_bulwark*`, `vfx_thornlines`, `vfx_phoenixfire`,
 `vfx_phoenixring`, `vfx_soulpal`, `vfx_voidmist`, `vfx_voidring` and `systembreach_glitch` are no longer used;
 they stay until the look is accepted.
+
+### 2026-12-22: lit smoke, refraction, particle lights (not yet seen in game)
+
+Meshes, textures and rules only; the plugin and the DLL are unchanged. Background: `docs/EFFECTS.md` in `isekai-asset-pipeline`.
+
+| What | Files | If it fails |
+|---|---|---|
+| Smoke takes the light around it | `soul_*`, `thorn_idle`, `thorn_react`, `void_idle`, `void_land`, `phoenix_rescue` | smoke is black in the dark, or still glows |
+| The view bends: rings, splinters, heat | `bulwark_react` (`vfx_ripple_n`), `systembreach_hit` (`vfx_shards_n`), `phoenix_rescue` (`vfx_haze_n`) | nothing bends, or a grey or violet shape shows |
+| Particles as lights, Open Shaders only | `ParticleLights\vfx_djflames.ini` with `Gradients\vfx_phoenixpal.ini`, `ParticleLights\vfx_heartglow.ini` | no light, or too much together with Light Placer |
+
+In first person Bulwark bends the player's own view for about a second; the strength is 0.3 (`BulwarkLens` in `bulwark_react()`).
+Open Shaders counts particle lights when enemies look for the player (`EnableParticleLightsDetection`), so the
+beating heart of Phoenix Heart makes sneaking harder. Without `vfx_heartglow.ini` it does not.
