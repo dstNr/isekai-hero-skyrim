@@ -332,6 +332,8 @@ Restore the card in `src/Shop.cpp` to run it as written.
 | Draw and sheathe. | One-handed animations; sheathed, it hangs whole at the hip (no scabbard, by design). |
 | Switch to first person. | **This** blade, not an iron sword. |
 | Look at the stones for ten seconds, in the hand and in the inventory. | Their light drifts and pulses, single facets spark, a short star now and then; the blade of light pulses along. Nothing flickers, no flat sheet shows from the side. |
+| Enchant it with Divine Judgment, then with another System enchantment. | The effect lies on steel and gold. No lit rectangles or discs around stone and blade (the glow sheets must stay out of it). |
+| Swing it in first person; look at the hand. | The hand clears the sun's rays and the hub. |
 | Turn to the edge and to the back of the blade. | No holes, the same stones on both sides. |
 | Stand in the dark with Light Placer installed. | The stone throws a warm, slowly pulsing light on hand and surroundings. |
 | In a True PBR setup, compare with a PBR weapon. | Steel and gold reflect like metal, neither black nor white; without PBR the plain textures show, never purple. |

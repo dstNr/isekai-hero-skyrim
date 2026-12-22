@@ -640,7 +640,7 @@ The path is relative to `Data\meshes\`, so **no leading `meshes\`**. Confirmed a
 **These five are balance, not correctness.** Retune them at any time without touching the
 mesh, the code or anything else — nothing reads them.
 
-Optional, if you want the shorter blade to *feel* shorter: **Speed** `1.1` (the iron sword
+Optional, if you want the blade to feel lighter: **Speed** `1.1` (the iron sword
 is `1.0`, a Daedric dagger `1.3`). Leave **Reach** at `1.0`; cutting it makes a weapon feel
 worse far more than it makes it feel small.
 
