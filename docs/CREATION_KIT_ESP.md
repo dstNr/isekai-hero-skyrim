@@ -1425,3 +1425,8 @@ Meshes, textures and rules only; the plugin and the DLL are unchanged. Backgroun
 In first person Bulwark bends the player's own view for about a second; the strength is 0.3 (`BulwarkLens` in `bulwark_react()`).
 Open Shaders counts particle lights when enemies look for the player (`EnableParticleLightsDetection`), so the
 beating heart of Phoenix Heart makes sneaking harder. Without `vfx_heartglow.ini` it does not.
+
+Also to check in game: Divine Judgment's blade flames must light nothing (they share `vfx_djflames.dds`, but
+`vfx_djflamepal` has no gradient rule), and blood mist and black smoke must stay visible in a dark interior. The rescue's
+light now comes from about 80 flames at its peak (Open Shaders merges neighbours) on top of the Light Placer flash, and the
+heart is the only standing light on an idle: both on purpose, both to be turned down in the rules if it is too much.
