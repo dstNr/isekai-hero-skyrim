@@ -1347,3 +1347,30 @@ with hit art has; *FX Persist* stays set, as on nine of the ten vanilla duration
 If the game cuts the art off, `dj_hit` can move to the 3 s burn `0xD9E`; the shaft cannot (`0xD9E` has no
 undead condition) and would need a short duration on `0xD9F`. The shaft hangs on the actor's root, so its
 slant turns with the target.
+### 2026-12-22: Stormchain "Live wire" (proof of concept, not yet seen in game)
+
+Rework after concept 02-A: bare cold steel, hair-thin forked blue-white arcs snapping along it; a hit throws a jagged bolt
+from target to target. Built by `.superpowers/sdd/2026-12-04-enchantment-vfx/esp/stormpoc.py`, read back by
+`verify_stormpoc.py` (`HEDR` 155 → 157, only the records below changed, every other record byte-identical).
+
+| Local id | Type | EditorID | What |
+|---|---|---|---|
+| `0xDF8` | EFSH (new, copy of `0xD92`) | `IsekaiShaderStormchainBlade` | fill `vfx_stormveins.dds` through `vfx_livepal.dds`, persistent alpha only 0.06, flickering at 2.5; edge 170/185/255 at 0.45, falloff 2.2; no particles. Enchant shader (MGEF `DATA` offset 36) of `0xDA0`, instead of the vanilla purple `05D607` |
+| `0xDF9` | ARTO (new, MagicHitEffect) | `IsekaiArtStormJump` | `isekai\effects\storm_jump.nif`, 1 s: the lighter discharge on each chain target. `HitEffectArt` of `0xDA2`, which used `0xDE5` |
+| `0xD93` | EFSH (changed) | `IsekaiShaderStormchain` | the same palette, edge and colour keys on the target (the old first key was greenish), fill 0.13, *No Particle Shader* set |
+
+`storm_<type>.nif`, `storm_hit.nif` and `storm_arc.nif` keep their ids and the EAE mapping. The arcs are meshes now: a
+particle always faces the camera and cannot follow a blade. Each path carries two narrow ribbons at right angles, so it is
+one bolt from every side. On a weapon eight arcs (about 8,900 vertices in all) flicker through looping controllers on their
+own shaders (flags `0x48`, as `FXIceWraithTest`), each with its own period; every arc has four paths, and a v offset brings
+one of them onto the only lit row of `vfx_wire.dds`. `storm_arc.nif` fires three bolts one after the other within 0.4 s
+along the fixed 800 units; past 320 units they dim, but a short jump still overshoots, which only the DLL could change.
+One hit with three jumps stays under 200 particles. The cyan accent is gone. No source image: the lightning is drawn by
+`vfx_textures.py` and `build-enchant-vfx.py` in `isekai-asset-pipeline`. `vfx_stormarcs`, `vfx_stormburst` and
+`vfx_stormpal` are no longer used; they stay until the look is accepted.
+Light Placer: `stormchain.json` hangs a small flickering light on `0xDF8` (150/175/255, radius 112), `storm_hit.nif`
+flashes for 0.3 s (160/185/255, radius 220); the chain targets carry no light of their own.
+
+War axe and warhammer: the boxes in `DJ_WEAPONS` sat beyond the heads (30–46 and 47–63 along the haft; vanilla iron, steel and
+daedric heads lie at 18–42 and 30–59). Moved to 21–37 and 36–52, which also moves the flames of Divine Judgment and the smoke of
+Soul Rend on these two types (`dj_`/`soul_waraxe.nif`, `dj_`/`soul_warhammer.nif`).

@@ -1,0 +1,30 @@
+[
+  {
+    "formIDs": ["0xDF8~IsekaiHero.esp"],
+    "lights": [
+      {
+        "points": [[0.0, 0.0, 0.0]],
+        "data": {
+          "flags": "PortalStrict|Linear",
+          "light": "MagicLightWhite01",
+          "color": [150, 175, 255],
+          "radius": 112,
+          "fadeController": {
+            "interpolation": "Cubic",
+            "keys": [
+              {"backward": 0.0, "forward": 0.0, "time": 0.0, "value": 0.5},
+              {"backward": 0.0, "forward": 0.0, "time": 0.12, "value": 1.1},
+              {"backward": 0.0, "forward": 0.0, "time": 0.25, "value": 0.6},
+              {"backward": 0.0, "forward": 0.0, "time": 0.55, "value": 0.9},
+              {"backward": 0.0, "forward": 0.0, "time": 0.7, "value": 0.4},
+              {"backward": 0.0, "forward": 0.0, "time": 1.1, "value": 1.2},
+              {"backward": 0.0, "forward": 0.0, "time": 1.25, "value": 0.6},
+              {"backward": 0.0, "forward": 0.0, "time": 1.6, "value": 0.8},
+              {"backward": 0.0, "forward": 0.0, "time": 1.9, "value": 0.5}
+            ]
+          }
+        }
+      }
+    ]
+  }
+]
