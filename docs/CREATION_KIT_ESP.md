@@ -892,7 +892,7 @@ nudge, whether the two perks apply while the item is worn and leave with it (Bul
 and shield at once included). One thing the ESP cannot do: a shader "at the feet" only (an
 effect shader covers the whole body). `IsekaiArtSystemBreach` now points at its own mesh,
 `isekai\effects\systembreach_hit.nif` (cyan glitch shards then; replaced on 2026-12-22, see
-above);
+below);
 only its `MODL` changed (OBND and the empty `MODT` are still the shock-cloak's). Whether it
 plays in game is the same test.
 
