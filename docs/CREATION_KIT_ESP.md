@@ -631,7 +631,7 @@ The path is relative to `Data\meshes\`, so **no leading `meshes\`**. Confirmed a
 
 | Field | Value | Note |
 |---|---|---|
-| **Name** | `Flameforged Oathblade` | Must match the shop card exactly — the code carries the same string. |
+| **Name** | `Sovereign Oathblade` | Must match the shop card exactly — the code carries the same string. |
 | **Damage** | `15` | Vanilla's ceiling is Daedric 14, Dragonbone 15. Was 20 until 2026-12-22. |
 | **Critical Damage** | `8` | The iron sword is 3. |
 | **Value** | `2500` | The iron sword is 25. |

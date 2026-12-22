@@ -313,7 +313,7 @@ ceiling. Test on the modlist, from the packaged archive — `build.bat` does not
 | REBOOT that character and choose ASCENDED again. | Prices now doubled, self-test reports `x2.00`, and a respec refunds exactly what was paid. |
 | Run the **self-test**. | `level grant retired — the System no longer sets the character level`. |
 
-### 1.2d The Flameforged Oathblade (the first shipped mesh)
+### 1.2d The Sovereign Oathblade (the first shipped mesh)
 
 The first thing this mod ships that is a mesh rather than code. Passed once, on 2026-09-11;
 repeat it for any release that touches `meshes\`, `textures\`, the plugin or the shop
@@ -331,11 +331,11 @@ Restore the card in `src/Shop.cpp` to run it as written.
 | Equip it. | In the hand at a believable size — as long as an iron sword, the hand on the leather between pommel and sun. |
 | Draw and sheathe. | One-handed animations; sheathed, it hangs whole at the hip (no scabbard, by design). |
 | Switch to first person. | **This** blade, not an iron sword. |
-| Look at the stones for ten seconds, in the hand and in the inventory. | Their light drifts and pulses, single facets spark, a short star now and then; the blade of light pulses along. Nothing flickers, no flat sheet shows from the side. |
+| Look at the stones for ten seconds, in the hand and in the inventory. | Their light drifts and pulses, single facets spark, a short star now and then; the strands in the blade run to the tip and pulse along. Nothing flickers, no flat sheet shows from the side. |
 | Enchant it with Divine Judgment, then with another System enchantment. | The effect lies on steel and gold. No lit rectangles or discs around stone and blade (the glow sheets must stay out of it). |
 | Swing it in first person; look at the hand. | The hand clears the sun's rays and the hub. |
 | Turn to the edge and to the back of the blade. | No holes, the same stones on both sides. |
-| Stand in the dark with Light Placer installed. | The stone throws a warm, slowly pulsing light on hand and surroundings. |
+| Stand in the dark with Light Placer installed. | Stone and blade throw a warm, slowly pulsing light on hand and surroundings. |
 | In a True PBR setup, compare with a PBR weapon. | Steel and gold reflect like metal, neither black nor white; without PBR the plain textures show, never purple. |
 | Drop it, then pick it up. | It lands on the ground, and returns with its name and stats. |
 | Look at the blade under a torch or a raking light. | Carved detail reads as carved. If it reads raised, the normal map's green channel is inverted — see the weapon guide's texture stage in the [asset pipeline](https://github.com/dstNr/isekai-asset-pipeline). |

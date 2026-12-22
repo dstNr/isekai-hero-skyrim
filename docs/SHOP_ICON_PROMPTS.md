@@ -131,7 +131,7 @@ inventing one — the card is a promise about what the player receives.
 
 | File name | Card | Subject line |
 |---|---|---|
-| `shop_blade.png` | Flameforged Oathblade | `an ornate one-handed short sword laid diagonally from lower-left to upper-right, its broad double-edged blade polished silver-white with veins of glowing azure energy running along the fuller, an elaborate scrolled dark-steel crossguard set with a round blue gem, a dark leather-wrapped grip, and a matching blue gem in the pommel.` |
+| `shop_blade.png` | Sovereign Oathblade (icon still shows the old sword) | `an ornate one-handed short sword laid diagonally from lower-left to upper-right, its broad double-edged blade polished silver-white with veins of glowing azure energy running along the fuller, an elaborate scrolled dark-steel crossguard set with a round blue gem, a dark leather-wrapped grip, and a matching blue gem in the pommel.` |
 
 Generated with Higgsfield, model `gpt_image_2`, aspect `1:1`, two variants; the one whose
 crossguard read better at tile size was kept.

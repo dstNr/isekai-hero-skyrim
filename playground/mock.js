@@ -275,7 +275,7 @@
       fx: "Fortify Magicka Regen 1000  (60 min)\nFortify Magicka 1000  (60 min)" },
     { name: "Titan's Draught",          qty: "x10", cost: 6, icon: "shop_elixir_titan.png", shelf: "ELIXIRS",
       fx: "Fortify Carry Weight 2000  (60 min)\nFortify Stamina 500  (60 min)\nWaterbreathing  (60 min)" }
-    // The Flameforged Oathblade and its ARMAMENTS shelf are parked; see src/Shop.cpp.
+    // The Sovereign Oathblade and its ARMAMENTS shelf are parked; see src/Shop.cpp.
   ];
 
   var SHOP_SHELVES = ["MATERIALS", "WEALTH", "RESTORATIVES", "ELIXIRS"];

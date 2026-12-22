@@ -7,12 +7,13 @@ All notable changes to Isekai Hero are documented here. The format follows
 ## [Unreleased]
 
 ### Changed
-- **The Flameforged Oathblade is a new sword.** Steel split around a blade of light, a gold
-  sun for a guard, and cut stones that glow from inside: their light drifts through the
-  facets on an eight-second round, single facets spark, and stones and blade pulse together.
+- **The Flameforged Oathblade is a new sword, the Sovereign Oathblade.** Steel split around
+  running strands of light, a gold sun for a guard, and cut stones that glow from inside:
+  their light drifts through the facets on an eight-second round, single facets spark, and
+  stones and strands pulse together.
   12,908 triangles for the metal and the grip, 2048² textures, and a second, True PBR set
   (`textures\pbr\isekai\weapons`, with the `PBRNifPatcher` entry PGPatcher needs). With
-  Light Placer the stone also lights what is around it. It is as long as an iron sword now;
+  Light Placer stone and strands also light what is around them. It is as long as an iron sword now;
   damage 15 instead of 20 and critical 8 instead of 10, just above Daedric. Still not in the
   shop.
 

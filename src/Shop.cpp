@@ -145,7 +145,7 @@ namespace Isekai::Shop {
               Kind::kOurItem, Cat::kSmithing, 10, Shelf::kElixirs, 0x000D89 },
             { "shop.titansDraught", "Titan's Draught", "x10", 6, "shop_elixir_titan.png",
               Kind::kOurItem, Cat::kSmithing, 10, Shelf::kElixirs, 0x000D8A },
-            // { "shop.systemBlade", "Flameforged Oathblade", "x1", 40, "shop_blade.png",
+            // { "shop.systemBlade", "Sovereign Oathblade", "x1", 40, "shop_blade.png",
             //   Kind::kOurItem, Cat::kSmithing, 1, Shelf::kArmaments, 0x000D8F },
         };
 
