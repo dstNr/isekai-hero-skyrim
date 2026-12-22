@@ -46,5 +46,29 @@
         }
       }
     ]
+  },
+  {
+    "models": ["isekai\\effects\\dj_hit.nif"],
+    "lights": [
+      {
+        "points": [[0.0, 0.0, 0.0]],
+        "data": {
+          "flags": "PortalStrict|Linear",
+          "light": "MagicLightWhite01",
+          "color": [255, 190, 110],
+          "radius": 200,
+          "fadeController": {
+            "interpolation": "Cubic",
+            "keys": [
+              {"backward": 0.0, "forward": 0.0, "time": 0.0, "value": 0.0},
+              {"backward": 0.0, "forward": 0.0, "time": 0.03, "value": 1.5},
+              {"backward": 0.0, "forward": 0.0, "time": 0.15, "value": 1.5},
+              {"backward": 0.0, "forward": 0.0, "time": 0.5, "value": 0.0},
+              {"backward": 0.0, "forward": 0.0, "time": 100000, "value": 0.0}
+            ]
+          }
+        }
+      }
+    ]
   }
 ]

@@ -1323,3 +1323,21 @@ only these fields changed; no existing record changed, masters still `Skyrim.esm
 Same setup as the vanilla `AbResistDamage` (archetype 34, Recover). Read back: 135 → 137 records,
 16 groups, header count 151 → 153, every old record byte-identical. `0xDF5` is in
 `kAbilityFormIDs` (`src/Passives.cpp`); the node is `kAttributes` now.
+
+### 2026-12-22: Divine Judgment "Sunforged" (proof of concept, not yet seen in game)
+
+Rework after concept 01-A: the steel glows from within instead of burning. Built by
+`.superpowers/sdd/2026-12-04-enchantment-vfx/esp/djpoc.py`, read back by `verify_djpoc.py`
+(`HEDR` 153 → 155, only the four records below changed, every other record byte-identical).
+
+| Local id | Type | EditorID | What |
+|---|---|---|---|
+| `0xDF6` | ARTO (new, MagicHitEffect) | `IsekaiArtDJHit` | `isekai\effects\dj_hit.nif`, 2 s, on `MagicEffectsNode`: small flash, spark spray, embers and ash peeling off. `HitEffectArt` of `0xD9D` |
+| `0xDF7` | ARTO (new, MagicHitEffect) | `IsekaiArtDJShaft` | `isekai\effects\dj_shaft.nif`, 2 s, at the feet: a slanting shaft of sunlight, a pool of light, gold dust. `HitEffectArt` of `0xD9F`, so undead only |
+| `0xD92` | EFSH (changed) | `IsekaiShaderDivineJudgmentBlade` | fill `vfx_djheat.dds` through `vfx_djheatpal.dds`, persistent alpha 0.9, pulse 0.2, scroll 0.03; edge 255/140/50, falloff 1.5 |
+| `0xD91` | EFSH (changed) | `IsekaiShaderDivineJudgment` | the same heat on the target, fill scale 3, same edge, *No Particle Shader* set |
+
+`dj_<type>.nif` keep their ids and the EAE mapping, but now shed a few embers instead of flames.
+Light Placer: the blade light is warmer (255/170/95), `dj_hit.nif` flashes for 0.5 s (255/190/110,
+radius 200). Both carrying effects have duration 0, as vanilla `dunKatariahScimitarEffect` (`105A01`)
+with hit art has. If the game cuts the art off, move it to the 3 s burn `0xD9E`.
