@@ -1430,8 +1430,3 @@ Also to check in game: Divine Judgment's blade flames must light nothing (they s
 `vfx_djflamepal` has no gradient rule), and blood mist and black smoke must stay visible in a dark interior. The rescue's
 light now comes from about 80 flames at its peak (Open Shaders merges neighbours) on top of the Light Placer flash, and the
 heart is the only standing light on an idle: both on purpose, both to be turned down in the rules if it is too much.
-
-System Breach on the weapon, reworked the same day: the webs beside the edge looked like thorns. Now the steel itself is
-cracked, `breach_<type>.nif` with `vfx_crackcut` (dark cuts, blended) and `vfx_crack` (a faint light that surges from the guard
-to the point every 4.6 s). On heads the cracks lie where vanilla iron, steel and daedric have steel; other models may
-hide some of them. A variant whose view of the blade jumps as the light passes is `breach_cracks(kind, lens=True)`.
