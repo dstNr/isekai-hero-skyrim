@@ -19,6 +19,7 @@ verified in game on 2026-09-11.
 **M is done the same way** — the eight System enchantments; see Part M for the FormIDs.
 **N as well** — the twenty voice descriptors of the System and their sound category; see Part N.
 **O has started** — Divine Judgment's blade art, the spike for the enchantments' own effects; see Part O.
+**Q is done** — the greatsword, dagger, war axe and bow of the shop's weapon shelf; see Part Q.
 The **G fix** is a single `FULL - Name` change — see the warning box in Part G. **J** only
 if you want to go further.
 
@@ -1445,3 +1446,25 @@ as `restpoc.py`): 28 bytes in two records, no id, master or count changed.
 | `void_land` | a disc on the ground carries a closed ring (`vfx_groundring`), smaller smoke rides on it | a black disc, or a ring that does not move |
 
 The cracks are fitted to the vanilla steel cuirass: iron and elven ones hide a part, thick armour may hide more, on robes they float.
+
+## Part Q — Four more System weapons — **done, and not in the Creation Kit**
+
+One weapon of each remaining kind for the shop's ARMAMENTS shelf (2026-12-22). Eight new
+records; no existing record changed, masters still `Skyrim.esm` and `Update.esm`.
+
+| STAT (first person) | WEAP | EditorID | Name | Damage / critical / value / weight |
+|---|---|---|---|---|
+| `0xE04` | `0xE05` | `IsekaiSystemGreatsword` | Fallen Star Greatblade | 26 / 13 / 5000 / 9 |
+| `0xE06` | `0xE07` | `IsekaiSystemDagger` | Abyss Fang | 12 / 6 / 1000 / 2 |
+| `0xE08` | `0xE09` | `IsekaiSystemWaraxe` | Frostbound Reaver | 16 / 8 / 3000 / 7 |
+| `0xE0A` | `0xE0B` | `IsekaiSystemBow` | Ascended Stormbow | 20 / 10 / 5000 / 7 |
+
+The STATs are `0xD8D` with another id, name, bounds and mesh (`IsekaiSystem…1st`). The WEAPs
+take animation, equip slot, sounds, impact data, speed, reach and stagger from the vanilla
+Daedric weapon of their kind, with `WeapMaterialIron` in place of `WeapMaterialDaedric` (as
+the sword in Part K, so no Daedric perk or recipe applies). Meshes:
+`meshes\isekai\weapons\system{greatsword,dagger,waraxe,bow}.nif`, built by
+`tools/build-weapons.py` of the asset pipeline.
+
+Checked offline: the diff shows eight records added and only the header count changed
+(167 → 175). Not yet seen in game; the steps are in 1.2d of `docs/MANUAL_TESTS.md`.

@@ -1,0 +1,98 @@
+[
+  {
+    "models": [
+      "isekai\\weapons\\systemgreatsword.nif"
+    ],
+    "lights": [
+      {
+        "points": [
+          [
+            0.0,
+            24.0,
+            0.0
+          ],
+          [
+            0.0,
+            48.0,
+            0.0
+          ]
+        ],
+        "data": {
+          "flags": "PortalStrict|Linear",
+          "light": "MagicLightWhite01",
+          "color": [
+            255,
+            120,
+            45
+          ],
+          "radius": 80,
+          "fadeController": {
+            "interpolation": "Cubic",
+            "keys": [
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 0.0,
+                "value": 0.4
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 2.0,
+                "value": 0.7
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 4.0,
+                "value": 0.4
+              }
+            ]
+          }
+        }
+      },
+      {
+        "points": [
+          [
+            0.0,
+            73.0,
+            0.0
+          ]
+        ],
+        "data": {
+          "flags": "PortalStrict|Linear",
+          "light": "MagicLightWhite01",
+          "color": [
+            255,
+            135,
+            55
+          ],
+          "radius": 112,
+          "fadeController": {
+            "interpolation": "Cubic",
+            "keys": [
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 0.0,
+                "value": 0.5
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 2.0,
+                "value": 0.9
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 4.0,
+                "value": 0.5
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

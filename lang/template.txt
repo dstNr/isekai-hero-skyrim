@@ -202,6 +202,7 @@ quest.tally = {}   {} / {}
 selftest.busy = [ SYSTEM ] Self-test: {} of {} checks passed. Full report: IsekaiHeroSKSE.log
 
 ; --- src/Shop.cpp (catalog) ---
+shelf.ARMAMENTS = ARMAMENTS
 shelf.ELIXIRS = ELIXIRS
 shelf.MATERIALS = MATERIALS
 shelf.RESTORATIVES = RESTORATIVES
@@ -242,6 +243,14 @@ shop.soulGems = Soul Gems
 shop.soulGems.qty = 50 of each
 shop.systemBlade = Sovereign Oathblade
 shop.systemBlade.qty = x1
+shop.systemBow = Ascended Stormbow
+shop.systemBow.qty = x1
+shop.systemDagger = Abyss Fang
+shop.systemDagger.qty = x1
+shop.systemGreatsword = Fallen Star Greatblade
+shop.systemGreatsword.qty = x1
+shop.systemWaraxe = Frostbound Reaver
+shop.systemWaraxe.qty = x1
 shop.titansDraught = Titan's Draught
 shop.titansDraught.qty = x10
 

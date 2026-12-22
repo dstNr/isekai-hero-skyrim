@@ -274,11 +274,20 @@
     { name: "Elixir of Endless Casting", qty: "x10", cost: 6, icon: "shop_elixir_casting.png", shelf: "ELIXIRS",
       fx: "Fortify Magicka Regen 1000  (60 min)\nFortify Magicka 1000  (60 min)" },
     { name: "Titan's Draught",          qty: "x10", cost: 6, icon: "shop_elixir_titan.png", shelf: "ELIXIRS",
-      fx: "Fortify Carry Weight 2000  (60 min)\nFortify Stamina 500  (60 min)\nWaterbreathing  (60 min)" }
-    // The Sovereign Oathblade and its ARMAMENTS shelf are parked; see src/Shop.cpp.
+      fx: "Fortify Carry Weight 2000  (60 min)\nFortify Stamina 500  (60 min)\nWaterbreathing  (60 min)" },
+    { name: "Sovereign Oathblade",      qty: "x1", cost: 40, icon: "shop_blade.png", shelf: "ARMAMENTS",
+      fx: "Damage 15\nCritical 8" },
+    { name: "Fallen Star Greatblade",   qty: "x1", cost: 45, icon: "shop_greatsword.png", shelf: "ARMAMENTS",
+      fx: "Damage 26\nCritical 13" },
+    { name: "Abyss Fang",               qty: "x1", cost: 30, icon: "shop_dagger.png", shelf: "ARMAMENTS",
+      fx: "Damage 12\nCritical 6" },
+    { name: "Frostbound Reaver",        qty: "x1", cost: 40, icon: "shop_waraxe.png", shelf: "ARMAMENTS",
+      fx: "Damage 16\nCritical 8" },
+    { name: "Ascended Stormbow",        qty: "x1", cost: 45, icon: "shop_bow.png", shelf: "ARMAMENTS",
+      fx: "Damage 20\nCritical 10" }
   ];
 
-  var SHOP_SHELVES = ["MATERIALS", "WEALTH", "RESTORATIVES", "ELIXIRS"];
+  var SHOP_SHELVES = ["MATERIALS", "WEALTH", "RESTORATIVES", "ELIXIRS", "ARMAMENTS"];
 
   function buildShop() { return { points: G.points, shelves: SHOP_SHELVES, items: SHOP_ITEMS }; }
 

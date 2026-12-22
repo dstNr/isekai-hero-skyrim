@@ -1,0 +1,93 @@
+[
+  {
+    "models": [
+      "isekai\\weapons\\systemwaraxe.nif"
+    ],
+    "lights": [
+      {
+        "points": [
+          [
+            0.0,
+            38.0,
+            0.0
+          ]
+        ],
+        "data": {
+          "flags": "PortalStrict|Linear",
+          "light": "MagicLightWhite01",
+          "color": [
+            170,
+            220,
+            255
+          ],
+          "radius": 64,
+          "fadeController": {
+            "interpolation": "Cubic",
+            "keys": [
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 0.0,
+                "value": 0.5
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 2.0,
+                "value": 0.9
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 4.0,
+                "value": 0.5
+              }
+            ]
+          }
+        }
+      },
+      {
+        "points": [
+          [
+            -9.0,
+            36.0,
+            0.0
+          ]
+        ],
+        "data": {
+          "flags": "PortalStrict|Linear",
+          "light": "MagicLightWhite01",
+          "color": [
+            120,
+            200,
+            255
+          ],
+          "radius": 88,
+          "fadeController": {
+            "interpolation": "Cubic",
+            "keys": [
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 0.0,
+                "value": 0.4
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 2.0,
+                "value": 0.75
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 4.0,
+                "value": 0.4
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

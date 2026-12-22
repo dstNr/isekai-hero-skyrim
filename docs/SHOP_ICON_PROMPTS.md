@@ -126,26 +126,21 @@ cheap spammable ones, and the elixirs should read as the prize.
 ## Weapon icons
 
 Same requirements, same style block. A weapon differs from a potion in one way: the item
-already exists as a 3D model, so the subject line describes **that model** rather than
+already exists as a 3D model, so the icon shows **that model** rather than
 inventing one — the card is a promise about what the player receives.
 
-| File name | Card | Subject line |
-|---|---|---|
-| `shop_blade.png` | Sovereign Oathblade (icon still shows the old sword) | `an ornate one-handed short sword laid diagonally from lower-left to upper-right, its broad double-edged blade polished silver-white with veins of glowing azure energy running along the fuller, an elaborate scrolled dark-steel crossguard set with a round blue gem, a dark leather-wrapped grip, and a matching blue gem in the pommel.` |
+| File name | Card |
+|---|---|
+| `shop_blade.png` | Sovereign Oathblade |
+| `shop_greatsword.png` | Fallen Star Greatblade |
+| `shop_dagger.png` | Abyss Fang |
+| `shop_waraxe.png` | Frostbound Reaver |
+| `shop_bow.png` | Ascended Stormbow |
 
-Generated with Higgsfield, model `gpt_image_2`, aspect `1:1`, two variants; the one whose
-crossguard read better at tile size was kept.
-
-> **The output is not transparent, whatever the prompt says.** It arrives as a 1024² RGB
-> image with the transparency checkerboard *painted in*. Cut it out and size it in one step:
->
-> ```
-> python tools/icon-cutout.py <raw>.png icons/shop_blade.png
-> ```
->
-> The script removes only background connected to the frame border, so white highlights
-> inside the subject survive. Then look at the result on a dark background — that is what
-> the shop tile is, and a white fringe that vanishes on white is obvious there.
+These are not generated: they are renders of the shipped mesh with its shipped textures, so
+the promise holds by construction. In the asset pipeline, `tools/blender/weapons/preview.py
+-- <weapon> <out> <mod folder> icon` renders shape and light, `tools/icon-from-preview.py`
+joins them into the transparent 512² icon. Render them again whenever a mesh changes.
 
 ## After generating
 

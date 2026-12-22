@@ -28,15 +28,12 @@ namespace Isekai::Shop {
             kWealth,        // septims
             kRestoratives,  // the cheap, spammable potions
             kElixirs,       // the expensive ones
-            // kArmaments is parked: the Oathblade is out of the shop until its balance
-            // is settled. The ESP record and the icon stay; only the shelf and the card
-            // below are commented out, so putting it back is uncommenting three places.
-            // kArmaments,  // weapons the System hands over
+            kArmaments,     // weapons the System hands over
             kCount
         };
 
         constexpr const char* kShelfNames[] = { "MATERIALS", "WEALTH", "RESTORATIVES",
-                                                "ELIXIRS" };
+                                                "ELIXIRS", "ARMAMENTS" };
         static_assert(std::size(kShelfNames) == static_cast<std::size_t>(Shelf::kCount),
                       "every shelf needs a name");
 
@@ -145,8 +142,22 @@ namespace Isekai::Shop {
               Kind::kOurItem, Cat::kSmithing, 10, Shelf::kElixirs, 0x000D89 },
             { "shop.titansDraught", "Titan's Draught", "x10", 6, "shop_elixir_titan.png",
               Kind::kOurItem, Cat::kSmithing, 10, Shelf::kElixirs, 0x000D8A },
-            // { "shop.systemBlade", "Sovereign Oathblade", "x1", 40, "shop_blade.png",
-            //   Kind::kOurItem, Cat::kSmithing, 1, Shelf::kArmaments, 0x000D8F },
+
+            // --- System weapons (docs/CREATION_KIT_ESP.md, Parts K and Q) ---
+            // One of each kind, a little above Daedric. The price is a top skill node's:
+            // a weapon is a goal to save for, not something a starting blessing hands over
+            // on the side.
+            { "shop.systemBlade", "Sovereign Oathblade", "x1", 40, "shop_blade.png",
+              Kind::kOurItem, Cat::kSmithing, 1, Shelf::kArmaments, 0x000D8F },
+            { "shop.systemGreatsword", "Fallen Star Greatblade", "x1", 45,
+              "shop_greatsword.png",
+              Kind::kOurItem, Cat::kSmithing, 1, Shelf::kArmaments, 0x000E05 },
+            { "shop.systemDagger", "Abyss Fang", "x1", 30, "shop_dagger.png",
+              Kind::kOurItem, Cat::kSmithing, 1, Shelf::kArmaments, 0x000E07 },
+            { "shop.systemWaraxe", "Frostbound Reaver", "x1", 40, "shop_waraxe.png",
+              Kind::kOurItem, Cat::kSmithing, 1, Shelf::kArmaments, 0x000E09 },
+            { "shop.systemBow", "Ascended Stormbow", "x1", 45, "shop_bow.png",
+              Kind::kOurItem, Cat::kSmithing, 1, Shelf::kArmaments, 0x000E0B },
         };
 
         // The form an entry hands over, or nullptr for the material packs (which are

@@ -313,21 +313,18 @@ ceiling. Test on the modlist, from the packaged archive — `build.bat` does not
 | REBOOT that character and choose ASCENDED again. | Prices now doubled, self-test reports `x2.00`, and a respec refunds exactly what was paid. |
 | Run the **self-test**. | `level grant retired — the System no longer sets the character level`. |
 
-### 1.2d The Sovereign Oathblade (the first shipped mesh)
+### 1.2d The System weapons (shop shelf ARMAMENTS)
 
-The first thing this mod ships that is a mesh rather than code. Passed once, on 2026-09-11;
-repeat it for any release that touches `meshes\`, `textures\`, the plugin or the shop
+Five weapons: Sovereign Oathblade, Fallen Star Greatblade, Abyss Fang, Frostbound Reaver and
+Ascended Stormbow. Repeat this for any release that touches `meshes\`, `textures\`, the plugin or the shop
 catalog. From the **packaged archive** — `build.bat` does not carry assets.
 
-**Parked.** The blade is out of the shop while its balance is settled, so there is no way
-to buy one in game. The ESP record, the mesh and the icon all still ship, so the mesh half
-of this test can be run with `help oathblade` and `player.additem`; the first row cannot.
-Restore the card in `src/Shop.cpp` to run it as written.
+The rows are written for the sword; run them for each weapon, then the table below them.
 
 | Step | Expected |
 |---|---|
-| ~~Open the Shop.~~ | ~~An **ARMAMENTS** shelf, holding the Oathblade with its icon, **Damage 15** and **Critical 8**.~~ Parked — the shop has no ARMAMENTS shelf. |
-| ~~Buy it (40 SP).~~ | Parked. Use `player.additem` with the ID from `help oathblade` instead. |
+| Open the Shop. | An **ARMAMENTS** shelf after ELIXIRS with five cards and icons. Each card shows the weapon's damage and critical: sword 15/8, greatsword 26/13, dagger 12/6, war axe 16/8, bow 20/10. |
+| Buy each one (40, 45, 30, 40, 45 SP). | The points go down by the price, one weapon lands in the inventory, lying straight in the item view. |
 | Equip it. | In the hand at a believable size — as long as an iron sword, the hand on the leather between pommel and sun. |
 | Draw and sheathe. | One-handed animations; sheathed, it hangs whole at the hip (no scabbard, by design). |
 | Switch to first person. | **This** blade, not an iron sword. |
@@ -339,6 +336,13 @@ Restore the card in `src/Shop.cpp` to run it as written.
 | In a True PBR setup, compare with a PBR weapon. | Steel and gold reflect like metal, neither black nor white; without PBR the plain textures show, never purple. |
 | Drop it, then pick it up. | It lands on the ground, and returns with its name and stats. |
 | Look at the blade under a torch or a raking light. | Carved detail reads as carved. If it reads raised, the normal map's green channel is inverted — see the weapon guide's texture stage in the [asset pipeline](https://github.com/dstNr/isekai-asset-pipeline). |
+
+| Weapon | Also look at |
+|---|---|
+| Fallen Star Greatblade | Two-handed grip and animations, on the back when sheathed. The lava flows between the stone halves; the broken pieces near the tip stay with the blade; embers rise and do not hang in the air behind it. |
+| Abyss Fang | Hangs at the hip like a dagger. The stars drift inside the crystal; the blade is no flat violet shape from the side. |
+| Frostbound Reaver | The edge points forward, on the hip and in the hand. The ice is clear and not milky; the frost mist falls and stays small. |
+| Ascended Stormbow | **Draw it slowly:** limbs and string bend together, no feather or stone stays behind or tears off, the arrow sits on the string. Lightning runs along both limbs. On the back it does not cut through the body more than a vanilla bow. |
 
 ### 1.3 Mastery tiers (the cost maths changed, and so did respec)
 
