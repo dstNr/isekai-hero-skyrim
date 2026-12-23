@@ -227,6 +227,12 @@ in a small and a large size) or on gold, all delivered straight into the Dimensi
 Storage. This is how the storage gets filled at all, and it means points keep mattering
 long after the skill tree is bought out.
 
+The installer can add goods from other mods to the ARMAMENTS shelf: the swords of
+Kingsglaive and the spell tomes of Radiant Bow and Phalanx and Soulmass Magic. Only mods you
+have installed show up. The list is a text file,
+`SKSE\Plugins\IsekaiHero\shop\mod-goods.txt`; every `.txt` in that folder is read when the
+game starts, one `plugin | FormID | price | icon` per line.
+
 ### Custom UI and sound
 
 Solo-Levelling-inspired panels in a holographic "projection" look (a translucent cyan

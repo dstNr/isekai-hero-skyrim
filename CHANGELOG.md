@@ -21,6 +21,13 @@ All notable changes to Isekai Hero are documented here. The format follows
   along the limbs. Each has plain and True PBR textures, animated stones and glow, and a
   small Light Placer light without shadows. Records `0xE04`–`0xE0B` (Part Q of
   `docs/CREATION_KIT_ESP.md`). They cannot be improved at a grindstone, like the sword.
+- **Installer option "Shop goods from other mods".** Eleven more ARMAMENTS cards: the three
+  swords of Kingsglaive (45 SP each), the tome of Radiant Bow (40 SP) and the seven tomes of
+  Phalanx and Soulmass Magic (15 to 30 SP). It installs one text file,
+  `SKSE\Plugins\IsekaiHero\shop\mod-goods.txt`; the plugin reads every `.txt` there at
+  startup and looks the items up in the load order, so there is no new master, and a mod that
+  is not installed simply has no card. Name, damage and spell description come from the item.
+  Radiant Bow is sold as its tome because the bow exists only while it is conjured.
 
 ### Fixed
 - The sword lies the right way round in the inventory: its marker turned it about the wrong

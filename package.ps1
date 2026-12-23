@@ -89,6 +89,11 @@ $lang = Join-Path $plugins "IsekaiHero\lang"
 New-Item -ItemType Directory -Force $lang | Out-Null
 Copy-Item (Join-Path $root "lang\template.txt") $lang
 
+# --- the shop goods from other mods, as an installer option (Shop.cpp reads shop\*.txt) ---
+$shop = Join-Path $plugins "IsekaiHero\shop"
+New-Item -ItemType Directory -Force $shop | Out-Null
+Copy-Item (Join-Path $root "shop\mod-goods.txt") $shop
+
 # --- FOMOD installer, and the ini presets it chooses between ---
 # Regenerated here rather than trusted from the repo: the presets are derived from
 # IsekaiHero.ini, and shipping a stale copy would hand players settings that no longer

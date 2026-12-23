@@ -61,6 +61,7 @@ add_commonlibsse_plugin(
         src/SkillTree.h
         src/Shop.cpp
         src/Shop.h
+        src/ShopGoods.h
         src/SkyrimNet.cpp
         src/SkyrimNet.h
         src/Sounds.cpp

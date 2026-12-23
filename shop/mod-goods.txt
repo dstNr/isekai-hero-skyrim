@@ -1,0 +1,21 @@
+; Goods from other mods on the System Shop's ARMAMENTS shelf, one card per line:
+;   plugin | local FormID | price in System Points | icon (a file from Magelight\IsekaiHero\icons)
+; Name, damage and description come from the item itself. A line whose plugin is not
+; installed shows nothing. Remove a line to take the card off the shelf.
+
+; Kingsglaive - Moveset for ADXP I MCO: the three two-handed swords
+Kingsglaive.esp      | 0x0089C7 | 45 | spells_40_frame.png
+Kingsglaive.esp      | 0x142FBA | 45 | spells_40_frame.png
+Kingsglaive.esp      | 0x184D5E | 45 | spells_40_frame.png
+
+; Radiant Bow: the tome that teaches the spell, the bow itself exists only while conjured
+RadiantBow.esp       | 0x810    | 40 | spells_23_frame.png
+
+; Phalanx and Soulmass Magic: the seven tomes
+PhalanxSorceries.esp | 0x88D    | 15 | spells_01_frame.png
+PhalanxSorceries.esp | 0x88A    | 15 | spells_18_frame.png
+PhalanxSorceries.esp | 0x88C    | 20 | spells_06_frame.png
+PhalanxSorceries.esp | 0x88E    | 20 | spells_38_frame.png
+PhalanxSorceries.esp | 0x88B    | 25 | spells_16_frame.png
+PhalanxSorceries.esp | 0x88F    | 25 | spells_08_frame.png
+PhalanxSorceries.esp | 0x8A3    | 30 | spells_37_frame.png

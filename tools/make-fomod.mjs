@@ -102,8 +102,7 @@ const xml = `<?xml version="1.0" encoding="utf-8"?>
 
   <installSteps order="Explicit">
     <!-- The interface is one thing now (Magelight UI pages, installed above), so there is
-         nothing to choose about it; the only optional file is the MCM. SelectAny with a
-         single entry is how FOMOD spells "a checkbox". -->
+         nothing to choose about it; the optional files are the MCM and the shop goods. -->
     <installStep name="Extras">
       <optionalFileGroups order="Explicit">
         <group name="Extras" type="SelectAny">
@@ -115,6 +114,14 @@ const xml = `<?xml version="1.0" encoding="utf-8"?>
                         destination="MCM\\Config\\IsekaiHero"/>
                 <file source="Scripts\\IsekaiHeroMCM.pex"
                       destination="Scripts\\IsekaiHeroMCM.pex"/>
+              </files>
+              <typeDescriptor><type name="Optional"/></typeDescriptor>
+            </plugin>
+            <plugin name="Shop goods from other mods">
+              <description>Puts goods from three mods by korosukenari on the ARMAMENTS shelf of the System Shop: the three swords of Kingsglaive, the spell tome of Radiant Bow, and the seven tomes of Phalanx and Soulmass Magic. Nothing from those mods is included. You need the mods themselves, and only the ones you have installed show up in the shop.</description>
+              <files>
+                <file source="SKSE\\Plugins\\IsekaiHero\\shop\\mod-goods.txt"
+                      destination="SKSE\\Plugins\\IsekaiHero\\shop\\mod-goods.txt"/>
               </files>
               <typeDescriptor><type name="Optional"/></typeDescriptor>
             </plugin>

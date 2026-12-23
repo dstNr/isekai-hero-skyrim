@@ -2,10 +2,15 @@
 
 #include "Loc.h"
 #include "Plugin.h"
+#include "ShopGoods.h"
 #include "Sounds.h"
 #include "Storage.h"
 #include "System.h"
 #include "UI/Screens.h"
+
+#include <algorithm>
+#include <filesystem>
+#include <fstream>
 
 namespace Isekai::Shop {
 
@@ -17,6 +22,7 @@ namespace Isekai::Shop {
             kPack,     // stock every material of a category, `amount` of each
             kGold,     // hand over `amount` septims
             kOurItem,  // hand over `amount` of a form from IsekaiHero.esp
+            kModItem,  // the same for `form`, an item of another mod (LoadModGoods)
         };
 
         // How the shelves are laid out. Purely a display grouping — Storage's
@@ -62,6 +68,7 @@ namespace Isekai::Shop {
             std::int32_t              amount;
             Shelf                     shelf;
             RE::FormID                localID = 0;  // kOurItem only, ESP-local
+            RE::TESBoundObject*       form = nullptr;  // kModItem only
         };
 
         using Cat = Storage::MaterialCategory;
@@ -160,6 +167,55 @@ namespace Isekai::Shop {
               Kind::kOurItem, Cat::kSmithing, 1, Shelf::kArmaments, 0x000E0B },
         };
 
+        // The optional goods from other mods: the installer's shop\*.txt, read once at
+        // kDataLoaded. g_goods owns the strings g_modEntries points at.
+        std::vector<Good>  g_goods;
+        std::vector<Entry> g_modEntries;
+
+        void LoadModGoods() {
+            namespace fs = std::filesystem;
+            g_goods.clear();
+            g_modEntries.clear();
+
+            std::vector<fs::path> files;
+            std::error_code       ec;
+            for (fs::directory_iterator it("Data\\SKSE\\Plugins\\IsekaiHero\\shop", ec), end;
+                 !ec && it != end; it.increment(ec)) {
+                if (it->path().extension() == ".txt") {
+                    files.push_back(it->path());
+                }
+            }
+            std::sort(files.begin(), files.end());
+            for (const auto& path : files) {
+                std::ifstream in(path);
+                std::string   line;
+                for (std::size_t n = 1; std::getline(in, line); ++n) {
+                    if (auto good = ParseGood(line)) {
+                        g_goods.push_back(std::move(*good));
+                    } else if (!IsGoodsComment(line)) {
+                        logger::warn("Shop: goods file line {} is not \"plugin | FormID | price | "
+                                     "icon\", skipped",
+                                     n);
+                    }
+                }
+            }
+
+            for (const auto& good : g_goods) {
+                const auto id = Plugin::ResolveLocalID(good.localID, good.plugin.c_str());
+                auto*      form = id ? RE::TESForm::LookupByID<RE::TESBoundObject>(id) : nullptr;
+                const char* name = form ? form->GetName() : nullptr;
+                if (!name || !*name || !form->IsInventoryObject()) {
+                    logger::info("Shop: {} {:#x} is not an item in this load order, no card",
+                                 good.plugin, good.localID);
+                    continue;
+                }
+                // No translation key: the name arrives in the other mod's own language.
+                g_modEntries.push_back({ "", name, "x1", good.cost, good.icon.c_str(),
+                                         Kind::kModItem, Cat::kSmithing, 1, Shelf::kArmaments, 0,
+                                         form });
+            }
+        }
+
         // The form an entry hands over, or nullptr for the material packs (which are
         // sweeps, not a single form).
         [[nodiscard]] RE::TESBoundObject* EntryForm(const Entry& a_entry) {
@@ -170,6 +226,8 @@ namespace Isekai::Shop {
                 return a_entry.localID == 0
                            ? nullptr  // record not created yet — card stays hidden
                            : Plugin::LookupOurForm<RE::TESBoundObject>(a_entry.localID);
+            case Kind::kModItem:
+                return a_entry.form;
             default:
                 return nullptr;
             }
@@ -191,6 +249,14 @@ namespace Isekai::Shop {
                 return LF("shop.weaponDamage", "Damage {}", weapon->GetAttackDamage()) +
                        '\n' +
                        LF("shop.weaponCritical", "Critical {}", weapon->GetCritDamage());
+            }
+            // A tome says what its spell does; the book itself has no description.
+            if (auto* book = form->As<RE::TESObjectBOOK>(); book && book->TeachesSpell()) {
+                RE::BSString text;
+                if (auto* spell = book->GetSpell()) {
+                    spell->GetDescription(text, nullptr);
+                }
+                return text.c_str() ? text.c_str() : "";
             }
             auto* potion = form->As<RE::AlchemyItem>();
             if (!potion) {
@@ -237,16 +303,19 @@ namespace Isekai::Shop {
                     out.push_back(&e);
                 }
             }
+            for (const auto& e : g_modEntries) {
+                out.push_back(&e);
+            }
             return out;
         }
     }
 
     void Install() {
-        // Nothing to resolve up front any more: the material packs are sweeps run at
-        // purchase time (so a mid-playthrough load-order change is picked up), and gold
-        // is a single well-known form. Kept as an install hook because System.cpp's
-        // kDataLoaded sequence calls it and a future catalog may need it again.
-        logger::info("Shop: catalog ready ({} entries)", std::size(kCatalog));
+        // Our own catalog needs nothing up front: the material packs are sweeps run at
+        // purchase time, and gold is a single well-known form.
+        LoadModGoods();
+        logger::info("Shop: catalog ready ({} entries, {} from other mods)", std::size(kCatalog),
+                     g_modEntries.size());
     }
 
     bool Available() {

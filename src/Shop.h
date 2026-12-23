@@ -41,8 +41,7 @@ namespace Isekai::Shop {
     // its place instead of silently reordering the ones around it.
     [[nodiscard]] std::vector<std::string> Shelves();
 
-    // Resolve the catalog's soul-gem forms out of Skyrim.esm. Call at kDataLoaded, after
-    // Storage::Install() (independent of it, but keeps load-order intent obvious).
+    // Read the optional goods from other mods (ShopGoods.h). Call once, at kDataLoaded.
     void Install();
 
     // True under the same conditions as Storage::Available() — the shop delivers into

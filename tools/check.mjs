@@ -949,6 +949,7 @@ check("fomod: the installer offers files that exist, and presets that are curren
     "Magelight\\IsekaiHero": "magelight/IsekaiHero",   // pages; icons and version.js are staged into it
     "SKSE\\Plugins\\IsekaiHero.ini": "IsekaiHero.ini",
     "SKSE\\Plugins\\IsekaiHero\\lang\\template.txt": "lang/template.txt",
+    "SKSE\\Plugins\\IsekaiHero\\shop\\mod-goods.txt": "shop/mod-goods.txt",
     "SKSE\\Plugins\\EnchantmentArtExtender\\IsekaiHero.json": "EnchantmentArtExtender/IsekaiHero.json",
     "LICENSE": "LICENSE",
     "Sound": "sounds",
@@ -1020,6 +1021,22 @@ check("fomod: the installer offers files that exist, and presets that are curren
          "run node tools/make-fomod.mjs and commit the result");
   }
   return `${PRESETS.length} presets, ${sources.length} sources`;
+});
+
+check("shop: the goods from other mods parse and have icons", () => {
+  // The plugin skips a line it cannot read (src/ShopGoods.h), so a typo is a card that never shows.
+  const lines = read("shop/mod-goods.txt").split(/\r?\n/).filter((l) => l.trim() && !/^\s*[;#]/.test(l));
+  const seen = new Set();
+  for (const line of lines) {
+    const m = line.match(/^\s*([^|]+\.es[pml])\s*\|\s*(0x[0-9A-F]{1,6})\s*\|\s*([1-9]\d*)\s*\|\s*([\w.-]+)\s*$/i);
+    need(m, `shop/mod-goods.txt: cannot read "${line}"`);
+    need(existsSync(join(ROOT, "icons", m[4])), `shop/mod-goods.txt names icons/${m[4]}, which does not exist`);
+    const id = `${m[1]}|${parseInt(m[2], 16)}`.toLowerCase();
+    need(!seen.has(id), `shop/mod-goods.txt offers ${m[1]} ${m[2]} twice`);
+    seen.add(id);
+  }
+  need(lines.length > 0, "shop/mod-goods.txt offers nothing");
+  return `${lines.length} goods`;
 });
 
 check("ui: UiScale reaches both pages", () => {

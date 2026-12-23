@@ -344,6 +344,15 @@ The rows are written for the sword; run them for each weapon, then the table bel
 | Frostbound Reaver | The edge points forward, on the hip and in the hand. The ice is clear and not milky; the frost mist falls and stays small. |
 | Ascended Stormbow | **Draw it slowly:** limbs and string bend together, no feather or stone stays behind or tears off, the arrow sits on the string. Lightning runs along both limbs. On the back it does not cut through the body more than a vanilla bow. |
 
+**Goods from other mods** (installer option "Shop goods from other mods"):
+
+| Step | Expected |
+|---|---|
+| Install with the option and with Kingsglaive, Radiant Bow, and Phalanx and Soulmass Magic. Open the Shop. | Eleven more cards after the Stormbow: three swords (45 SP) with damage and critical, the Radiant Bow tome (40 SP), seven tomes (15 to 30 SP) with the text of their spell. Every card has an icon. |
+| Buy one sword and one tome, take them out of the storage. | The points go down by the price. The sword can be equipped, reading the tome teaches its spell. |
+| Untick one of the three mods and start again. | Its cards are gone, the others stay. `IsekaiHeroSKSE.log` names each missing item. |
+| Install without the option. | The five System weapons only. |
+
 ### 1.3 Mastery tiers (the cost maths changed, and so did respec)
 
 | Step | Expected |
