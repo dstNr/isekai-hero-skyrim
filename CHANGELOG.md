@@ -31,6 +31,11 @@ All notable changes to Isekai Hero are documented here. The format follows
   sets for CBBE 3BA, the vanilla male body and HIMBO are included; the built meshes fit 3BA
   (zeroed) and the vanilla man. Records `0xE0C`–`0xE15` (Part R of
   `docs/CREATION_KIT_ESP.md`).
+- **The Fallen Star armour, a second set** ("Fallen Star Armor Set", 90 SP): Cuirass,
+  Gauntlets, Boots, Crown and Cape with the armour ratings and slots of the Sovereign pieces.
+  Dark meteor iron and engraved bronze over glowing lava, for women (heeled boots) and men,
+  with the same plain and True PBR textures, lights, moving cloth and BodySlide sets. Records
+  `0xE16`–`0xE1F` (Part S of `docs/CREATION_KIT_ESP.md`).
 - **Installer option "Shop goods from other mods".** Eleven more ARMAMENTS cards: the three
   swords of Kingsglaive (45 SP each), the tome of Radiant Bow (40 SP) and the seven tomes of
   Phalanx and Soulmass Magic (15 to 30 SP). It installs one text file,

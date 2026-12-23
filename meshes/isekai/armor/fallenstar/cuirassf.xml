@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<system xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="description.xsd">
+	<bone name="NPC L Calf [LClf]"/>
+	<bone name="NPC L Foot [Lft ]"/>
+	<bone name="NPC L Thigh [LThg]"/>
+	<bone name="NPC Pelvis [Pelv]"/>
+	<bone name="NPC R Calf [RClf]"/>
+	<bone name="NPC R Foot [Rft ]"/>
+	<bone name="NPC R Thigh [RThg]"/>
+	<bone name="NPC Spine [Spn0]"/>
+	<bone name="NPC Spine1 [Spn1]"/>
+	<bone-default name="Tabard">
+		<mass>1</mass>
+		<inertia x="100" y="100" z="100"/>
+		<linearDamping>0.85</linearDamping>
+		<angularDamping>0.9</angularDamping>
+		<friction>0.1</friction>
+	</bone-default>
+	<bone name="FallenStar L Tabard1 00" template="Tabard"/>
+	<bone name="FallenStar L Tabard1 01" template="Tabard"/>
+	<bone name="FallenStar L Tabard1 02" template="Tabard"/>
+	<bone name="FallenStar L Tabard1 03" template="Tabard"/>
+	<bone name="FallenStar L Tabard1 04" template="Tabard"/>
+	<bone name="FallenStar R Tabard1 00" template="Tabard"/>
+	<bone name="FallenStar R Tabard1 01" template="Tabard"/>
+	<bone name="FallenStar R Tabard1 02" template="Tabard"/>
+	<bone name="FallenStar R Tabard1 03" template="Tabard"/>
+	<bone name="FallenStar R Tabard1 04" template="Tabard"/>
+	<generic-constraint-default name="TabardTop">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.01" y="-0.01" z="-0.01"/>
+		<linearUpperLimit x="0.01" y="0.01" z="0.01"/>
+		<angularLowerLimit x="-0.6" y="-0.18" z="-0.05"/>
+		<angularUpperLimit x="0.6" y="0.18" z="0.05"/>
+		<angularStiffness x="1" y="1" z="1"/>
+	</generic-constraint-default>
+	<generic-constraint-default name="TabardChain">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.01" y="-0.01" z="-0.01"/>
+		<linearUpperLimit x="0.01" y="0.01" z="0.01"/>
+		<angularLowerLimit x="-0.36" y="-0.16" z="-0.05"/>
+		<angularUpperLimit x="0.36" y="0.16" z="0.05"/>
+		<angularStiffness x="1" y="1" z="1"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="FallenStar L Tabard1 00" bodyB="NPC Pelvis [Pelv]" template="TabardTop"/>
+	<generic-constraint bodyA="FallenStar L Tabard1 01" bodyB="FallenStar L Tabard1 00" template="TabardChain"/>
+	<generic-constraint bodyA="FallenStar L Tabard1 02" bodyB="FallenStar L Tabard1 01" template="TabardChain"/>
+	<generic-constraint bodyA="FallenStar L Tabard1 03" bodyB="FallenStar L Tabard1 02" template="TabardChain"/>
+	<generic-constraint bodyA="FallenStar L Tabard1 04" bodyB="FallenStar L Tabard1 03" template="TabardChain"/>
+	<generic-constraint bodyA="FallenStar R Tabard1 00" bodyB="NPC Pelvis [Pelv]" template="TabardTop"/>
+	<generic-constraint bodyA="FallenStar R Tabard1 01" bodyB="FallenStar R Tabard1 00" template="TabardChain"/>
+	<generic-constraint bodyA="FallenStar R Tabard1 02" bodyB="FallenStar R Tabard1 01" template="TabardChain"/>
+	<generic-constraint bodyA="FallenStar R Tabard1 03" bodyB="FallenStar R Tabard1 02" template="TabardChain"/>
+	<generic-constraint bodyA="FallenStar R Tabard1 04" bodyB="FallenStar R Tabard1 03" template="TabardChain"/>
+	<generic-constraint-default name="TabardSide1">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.85" y="-0.85" z="-0.85"/>
+		<linearUpperLimit x="0.85" y="0.85" z="0.85"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="FallenStar L Tabard1 01" bodyB="FallenStar R Tabard1 01" template="TabardSide1"/>
+	<generic-constraint-default name="TabardSide2">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.88" y="-0.88" z="-0.88"/>
+		<linearUpperLimit x="0.88" y="0.88" z="0.88"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="FallenStar L Tabard1 02" bodyB="FallenStar R Tabard1 02" template="TabardSide2"/>
+	<generic-constraint-default name="TabardSide3">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.92" y="-0.92" z="-0.92"/>
+		<linearUpperLimit x="0.92" y="0.92" z="0.92"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="FallenStar L Tabard1 03" bodyB="FallenStar R Tabard1 03" template="TabardSide3"/>
+	<generic-constraint-default name="TabardSide4">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.95" y="-0.95" z="-0.95"/>
+		<linearUpperLimit x="0.95" y="0.95" z="0.95"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="FallenStar L Tabard1 04" bodyB="FallenStar R Tabard1 04" template="TabardSide4"/>
+	<bone-default name="Train">
+		<mass>1</mass>
+		<inertia x="100" y="100" z="100"/>
+		<linearDamping>0.85</linearDamping>
+		<angularDamping>0.9</angularDamping>
+		<friction>0.1</friction>
+	</bone-default>
+	<bone name="FallenStar L Train1 00" template="Train"/>
+	<bone name="FallenStar L Train1 01" template="Train"/>
+	<bone name="FallenStar L Train1 02" template="Train"/>
+	<bone name="FallenStar L Train1 03" template="Train"/>
+	<bone name="FallenStar L Train1 04" template="Train"/>
+	<bone name="FallenStar Train0 00" template="Train"/>
+	<bone name="FallenStar Train0 01" template="Train"/>
+	<bone name="FallenStar Train0 02" template="Train"/>
+	<bone name="FallenStar Train0 03" template="Train"/>
+	<bone name="FallenStar Train0 04" template="Train"/>
+	<bone name="FallenStar R Train1 00" template="Train"/>
+	<bone name="FallenStar R Train1 01" template="Train"/>
+	<bone name="FallenStar R Train1 02" template="Train"/>
+	<bone name="FallenStar R Train1 03" template="Train"/>
+	<bone name="FallenStar R Train1 04" template="Train"/>
+	<generic-constraint-default name="TrainTop">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.01" y="-0.01" z="-0.01"/>
+		<linearUpperLimit x="0.01" y="0.01" z="0.01"/>
+		<angularLowerLimit x="-0.5" y="-0.18" z="-0.05"/>
+		<angularUpperLimit x="0.5" y="0.18" z="0.05"/>
+		<angularStiffness x="1" y="1" z="1"/>
+	</generic-constraint-default>
+	<generic-constraint-default name="TrainChain">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.01" y="-0.01" z="-0.01"/>
+		<linearUpperLimit x="0.01" y="0.01" z="0.01"/>
+		<angularLowerLimit x="-0.32" y="-0.16" z="-0.05"/>
+		<angularUpperLimit x="0.32" y="0.16" z="0.05"/>
+		<angularStiffness x="1" y="1" z="1"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="FallenStar L Train1 00" bodyB="NPC Pelvis [Pelv]" template="TrainTop"/>
+	<generic-constraint bodyA="FallenStar L Train1 01" bodyB="FallenStar L Train1 00" template="TrainChain"/>
+	<generic-constraint bodyA="FallenStar L Train1 02" bodyB="FallenStar L Train1 01" template="TrainChain"/>
+	<generic-constraint bodyA="FallenStar L Train1 03" bodyB="FallenStar L Train1 02" template="TrainChain"/>
+	<generic-constraint bodyA="FallenStar L Train1 04" bodyB="FallenStar L Train1 03" template="TrainChain"/>
+	<generic-constraint bodyA="FallenStar Train0 00" bodyB="NPC Pelvis [Pelv]" template="TrainTop"/>
+	<generic-constraint bodyA="FallenStar Train0 01" bodyB="FallenStar Train0 00" template="TrainChain"/>
+	<generic-constraint bodyA="FallenStar Train0 02" bodyB="FallenStar Train0 01" template="TrainChain"/>
+	<generic-constraint bodyA="FallenStar Train0 03" bodyB="FallenStar Train0 02" template="TrainChain"/>
+	<generic-constraint bodyA="FallenStar Train0 04" bodyB="FallenStar Train0 03" template="TrainChain"/>
+	<generic-constraint bodyA="FallenStar R Train1 00" bodyB="NPC Pelvis [Pelv]" template="TrainTop"/>
+	<generic-constraint bodyA="FallenStar R Train1 01" bodyB="FallenStar R Train1 00" template="TrainChain"/>
+	<generic-constraint bodyA="FallenStar R Train1 02" bodyB="FallenStar R Train1 01" template="TrainChain"/>
+	<generic-constraint bodyA="FallenStar R Train1 03" bodyB="FallenStar R Train1 02" template="TrainChain"/>
+	<generic-constraint bodyA="FallenStar R Train1 04" bodyB="FallenStar R Train1 03" template="TrainChain"/>
+	<generic-constraint-default name="TrainSide1">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.84" y="-0.84" z="-0.84"/>
+		<linearUpperLimit x="0.84" y="0.84" z="0.84"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="FallenStar L Train1 01" bodyB="FallenStar Train0 01" template="TrainSide1"/>
+	<generic-constraint bodyA="FallenStar Train0 01" bodyB="FallenStar R Train1 01" template="TrainSide1"/>
+	<generic-constraint-default name="TrainSide2">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.96" y="-0.96" z="-0.96"/>
+		<linearUpperLimit x="0.96" y="0.96" z="0.96"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="FallenStar L Train1 02" bodyB="FallenStar Train0 02" template="TrainSide2"/>
+	<generic-constraint bodyA="FallenStar Train0 02" bodyB="FallenStar R Train1 02" template="TrainSide2"/>
+	<generic-constraint-default name="TrainSide3">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-1.07" y="-1.07" z="-1.07"/>
+		<linearUpperLimit x="1.07" y="1.07" z="1.07"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="FallenStar L Train1 03" bodyB="FallenStar Train0 03" template="TrainSide3"/>
+	<generic-constraint bodyA="FallenStar Train0 03" bodyB="FallenStar R Train1 03" template="TrainSide3"/>
+	<generic-constraint-default name="TrainSide4">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-1.19" y="-1.19" z="-1.19"/>
+		<linearUpperLimit x="1.19" y="1.19" z="1.19"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="FallenStar L Train1 04" bodyB="FallenStar Train0 04" template="TrainSide4"/>
+	<generic-constraint bodyA="FallenStar Train0 04" bodyB="FallenStar R Train1 04" template="TrainSide4"/>
+	<per-triangle-shape name="Guard">
+		<margin>0.25</margin>
+		<penetration>1</penetration>
+		<shared>private</shared>
+		<tag>FallenStarBody</tag>
+		<can-collide-with-tag>FallenStarCloth</can-collide-with-tag>
+	</per-triangle-shape>
+	<per-vertex-shape name="TabardNet">
+		<margin>0.25</margin>
+		<shared>private</shared>
+		<tag>FallenStarCloth</tag>
+		<can-collide-with-tag>FallenStarBody</can-collide-with-tag>
+	</per-vertex-shape>
+	<per-vertex-shape name="TrainNet">
+		<margin>0.25</margin>
+		<shared>private</shared>
+		<tag>FallenStarCloth</tag>
+		<can-collide-with-tag>FallenStarBody</can-collide-with-tag>
+	</per-vertex-shape>
+</system>

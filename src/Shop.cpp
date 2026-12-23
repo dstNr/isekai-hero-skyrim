@@ -22,7 +22,7 @@ namespace Isekai::Shop {
             kPack,     // stock every material of a category, `amount` of each
             kGold,     // hand over `amount` septims
             kOurItem,  // hand over `amount` of a form from IsekaiHero.esp
-            kArmorSet, // hand over one of each piece in kSovereignSet
+            kArmorSet, // hand over one of each piece of a set in kArmorSets
             kModItem,  // the same for `form`, an item of another mod (LoadModGoods)
         };
 
@@ -68,17 +68,19 @@ namespace Isekai::Shop {
             Storage::MaterialCategory category;  // kPack only
             std::int32_t              amount;
             Shelf                     shelf;
-            RE::FormID                localID = 0;  // kOurItem only, ESP-local
+            RE::FormID                localID = 0;  // ESP-local: the item (kOurItem), a set's cuirass (kArmorSet)
             RE::TESBoundObject*       form = nullptr;  // kModItem only
         };
 
         using Cat = Storage::MaterialCategory;
 
-        // The Sovereign armour is sold whole, never by the piece: cuirass, gauntlets,
-        // boots, diadem, cape. plugin/IsekaiHero.esp does not carry these records yet; the
-        // card shows only where the installed ESP has all five.
-        constexpr RE::FormID kSovereignSet[] = { 0x000E10, 0x000E11, 0x000E12, 0x000E13,
-                                                 0x000E15 };
+        // Armour is sold whole, never by the piece: cuirass, gauntlets, boots, head piece,
+        // cape. An entry names its set by the cuirass, and its card shows only where the
+        // installed ESP has all five.
+        constexpr RE::FormID kArmorSets[][5] = {
+            { 0x000E10, 0x000E11, 0x000E12, 0x000E13, 0x000E15 },  // Sovereign
+            { 0x000E1B, 0x000E1C, 0x000E1D, 0x000E1E, 0x000E1F },  // Fallen Star
+        };
 
         // Pricing is calibrated against two things, not guessed:
         //
@@ -172,10 +174,13 @@ namespace Isekai::Shop {
               Kind::kOurItem, Cat::kSmithing, 1, Shelf::kArmaments, 0x000E09 },
             { "shop.systemBow", "Ascended Stormbow", "x1", 45, "shop_bow.png",
               Kind::kOurItem, Cat::kSmithing, 1, Shelf::kArmaments, 0x000E0B },
-            // Five pieces for the price of two weapons. See kSovereignSet.
+            // Five pieces for the price of two weapons. See kArmorSets.
             { "shop.sovereignSet", "Sovereign Armor Set", "5 pieces", 90,
               "shop_armor_sovereign.png",
-              Kind::kArmorSet, Cat::kSmithing, 1, Shelf::kArmaments },
+              Kind::kArmorSet, Cat::kSmithing, 1, Shelf::kArmaments, 0x000E10 },
+            { "shop.fallenStarSet", "Fallen Star Armor Set", "5 pieces", 90,
+              "shop_armor_fallenstar.png",
+              Kind::kArmorSet, Cat::kSmithing, 1, Shelf::kArmaments, 0x000E1B },
         };
 
         // The optional goods from other mods: the installer's shop\*.txt, read once at
@@ -232,16 +237,21 @@ namespace Isekai::Shop {
             }
         }
 
-        // Every piece of the armour set, or nothing at all while one is missing: half a set
-        // for the full price is not a delivery.
-        [[nodiscard]] std::vector<RE::TESObjectARMO*> SetPieces() {
+        // Every piece of the entry's armour set, or nothing at all while one is missing:
+        // half a set for the full price is not a delivery.
+        [[nodiscard]] std::vector<RE::TESObjectARMO*> SetPieces(const Entry& a_entry) {
             std::vector<RE::TESObjectARMO*> out;
-            for (const auto id : kSovereignSet) {
-                auto* piece = Plugin::LookupOurForm<RE::TESObjectARMO>(id);
-                if (!piece) {
-                    return {};
+            for (const auto& set : kArmorSets) {
+                if (set[0] != a_entry.localID) {
+                    continue;
                 }
-                out.push_back(piece);
+                for (const auto id : set) {
+                    auto* piece = Plugin::LookupOurForm<RE::TESObjectARMO>(id);
+                    if (!piece) {
+                        return {};
+                    }
+                    out.push_back(piece);
+                }
             }
             return out;
         }
@@ -272,7 +282,7 @@ namespace Isekai::Shop {
             // A set lists what is in the box, each piece with its armour rating.
             if (a_entry.kind == Kind::kArmorSet) {
                 std::string out;
-                for (auto* piece : SetPieces()) {
+                for (auto* piece : SetPieces(a_entry)) {
                     out += (out.empty() ? "" : "\n") +
                            LF("shop.setPiece", "{}: armor {}", piece->GetName(),
                               static_cast<int>(piece->GetArmorRating()));
@@ -334,7 +344,7 @@ namespace Isekai::Shop {
         // is what lets the catalog ship ahead of the Creation Kit work.
         [[nodiscard]] bool EntryAvailable(const Entry& a_entry) {
             if (a_entry.kind == Kind::kArmorSet) {
-                return !SetPieces().empty();
+                return !SetPieces(a_entry).empty();
             }
             return a_entry.kind == Kind::kPack || EntryForm(a_entry) != nullptr;
         }
@@ -386,10 +396,11 @@ namespace Isekai::Shop {
         for (const auto& e : kCatalog) {
             if (e.kind == Kind::kOurItem && e.localID != 0) {
                 out.emplace_back(e.name, EntryForm(e));
+            } else if (e.kind == Kind::kArmorSet) {
+                for (auto* piece : SetPieces(e)) {
+                    out.emplace_back(piece->GetName(), piece);
+                }
             }
-        }
-        for (auto* piece : SetPieces()) {
-            out.emplace_back(piece->GetName(), piece);
         }
         return out;
     }
@@ -425,7 +436,7 @@ namespace Isekai::Shop {
         if (entry->kind == Kind::kPack) {
             delivered = Storage::StockCategory(entry->category, entry->amount) > 0;
         } else if (entry->kind == Kind::kArmorSet) {
-            const auto pieces = SetPieces();
+            const auto pieces = SetPieces(*entry);
             delivered = !pieces.empty() && std::ranges::all_of(pieces, [](auto* a_piece) {
                 return Storage::Deliver(a_piece, 1);
             });

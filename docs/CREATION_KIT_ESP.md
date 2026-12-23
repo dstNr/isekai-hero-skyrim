@@ -1499,3 +1499,18 @@ and 46 with priority 0, so gauntlets, boots and anything on slot 46 hide its sle
 leg cloth and its short back cloth. `ArmorMaterialIron` stands in for the Daedric keyword,
 as for the weapons. Meshes: `meshes\isekai\armor\sovereign\`, built by
 `tools/build-armor.py` of the asset pipeline.
+
+## Part S — The Fallen Star armour — **done, and not in the Creation Kit**
+
+The second set (2026-12-23). Ten new records after the pattern of Part R: same slots, armour
+ratings, weights, values and keywords.
+
+| ARMA | ARMO | EditorID | Name | Armour / value / weight | Slot |
+|---|---|---|---|---|---|
+| `0xE16` | `0xE1B` | `IsekaiFallenStarCuirass` | Fallen Star Cuirass | 54 / 6000 / 30 | 32 |
+| `0xE17` | `0xE1C` | `IsekaiFallenStarGauntlets` | Fallen Star Gauntlets | 20 / 1500 / 4 | 33 |
+| `0xE18` | `0xE1D` | `IsekaiFallenStarBoots` | Fallen Star Boots | 20 / 1500 / 6 | 37 |
+| `0xE19` | `0xE1E` | `IsekaiFallenStarDiadem` | Fallen Star Crown | 25 / 2500 / 2 | 42 |
+| `0xE1A` | `0xE1F` | `IsekaiFallenStarCape` | Fallen Star Cape | 10 / 2500 / 3 | 46 |
+
+Meshes: `meshes\isekai\armor\fallenstar\`.

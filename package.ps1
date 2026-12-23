@@ -164,7 +164,7 @@ Copy-Item (Join-Path $root "ParticleLights") $stage -Recurse
 # Without PGPatcher the file is never read and the plain textures are used.
 Copy-Item (Join-Path $root "PBRNifPatcher") $stage -Recurse
 
-# --- BodySlide (optional): slider sets of the Sovereign armour for 3BA, the vanilla male body and HIMBO.
+# --- BodySlide (optional): slider sets of the armour for 3BA, the vanilla male body and HIMBO.
 # Without BodySlide the files are never read and the built meshes under meshes\ are used.
 Copy-Item (Join-Path $root "CalienteTools") $stage -Recurse
 

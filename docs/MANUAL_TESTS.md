@@ -344,12 +344,15 @@ The rows are written for the sword; run them for each weapon, then the table bel
 | Frostbound Reaver | The edge points forward, on the hip and in the hand. The ice is clear and not milky; the frost mist falls and stays small. |
 | Ascended Stormbow | **Draw it slowly:** limbs and string bend together, no feather or stone stays behind or tears off, the arrow sits on the string. Lightning runs along both limbs. On the back it does not cut through the body more than a vanilla bow. |
 
-**The armour set:**
+**The armour sets:**
 
 | Step | Expected |
 |---|---|
 | Select the card Sovereign Armor Set. | 90 SP, "5 pieces", and five lines: cuirass 54, gauntlets 20, boots 20, diadem 25, cape 10. |
-| Buy it once. | 90 points go, one of each of the five pieces lies in the storage. |
+| Select the card Fallen Star Armor Set. | 90 SP, "5 pieces", the same five values, the fourth line is the crown. |
+| Buy each once. | 90 points go, one of each of the five pieces lies in the storage. |
+| Wear the Fallen Star set, as a woman and as a man; draw a weapon, sneak, run and turn. | No skin comes through the gauntlets. The cape and the waist cloth swing and settle; the cape does not hang in the legs. Lava and embers glow, no surface is purple or black. The woman stands on her heels, not in the ground. |
+| Set a body preset with OBody, then change it. | The armour follows the body. |
 
 **Goods from other mods** (installer option "Shop goods from other mods"):
 
