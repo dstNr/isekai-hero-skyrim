@@ -304,7 +304,7 @@ namespace Isekai::Shop {
             if (auto* book = form->As<RE::TESObjectBOOK>(); book && book->TeachesSpell()) {
                 RE::BSString text;
                 if (auto* spell = book->GetSpell()) {
-                    spell->GetDescription(text, nullptr);
+                    spell->GetDescription(text, spell);
                 }
                 return text.c_str() ? text.c_str() : "";
             }
