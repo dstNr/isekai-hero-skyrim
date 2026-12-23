@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<system xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="description.xsd">
+	<bone name="NPC L Calf [LClf]"/>
+	<bone name="NPC L Foot [Lft ]"/>
+	<bone name="NPC L Thigh [LThg]"/>
+	<bone name="NPC Pelvis [Pelv]"/>
+	<bone name="NPC R Calf [RClf]"/>
+	<bone name="NPC R Foot [Rft ]"/>
+	<bone name="NPC R Thigh [RThg]"/>
+	<bone name="NPC Spine [Spn0]"/>
+	<bone name="NPC Spine1 [Spn1]"/>
+	<bone-default name="Tabard">
+		<mass>1</mass>
+		<inertia x="100" y="100" z="100"/>
+		<linearDamping>0.85</linearDamping>
+		<angularDamping>0.9</angularDamping>
+		<friction>0.1</friction>
+	</bone-default>
+	<bone name="Rimebound L Tabard2 00" template="Tabard"/>
+	<bone name="Rimebound L Tabard2 01" template="Tabard"/>
+	<bone name="Rimebound L Tabard2 02" template="Tabard"/>
+	<bone name="Rimebound L Tabard2 03" template="Tabard"/>
+	<bone name="Rimebound L Tabard2 04" template="Tabard"/>
+	<bone name="Rimebound L Tabard2 05" template="Tabard"/>
+	<bone name="Rimebound L Tabard1 00" template="Tabard"/>
+	<bone name="Rimebound L Tabard1 01" template="Tabard"/>
+	<bone name="Rimebound L Tabard1 02" template="Tabard"/>
+	<bone name="Rimebound L Tabard1 03" template="Tabard"/>
+	<bone name="Rimebound L Tabard1 04" template="Tabard"/>
+	<bone name="Rimebound L Tabard1 05" template="Tabard"/>
+	<bone name="Rimebound R Tabard1 00" template="Tabard"/>
+	<bone name="Rimebound R Tabard1 01" template="Tabard"/>
+	<bone name="Rimebound R Tabard1 02" template="Tabard"/>
+	<bone name="Rimebound R Tabard1 03" template="Tabard"/>
+	<bone name="Rimebound R Tabard1 04" template="Tabard"/>
+	<bone name="Rimebound R Tabard1 05" template="Tabard"/>
+	<bone name="Rimebound R Tabard2 00" template="Tabard"/>
+	<bone name="Rimebound R Tabard2 01" template="Tabard"/>
+	<bone name="Rimebound R Tabard2 02" template="Tabard"/>
+	<bone name="Rimebound R Tabard2 03" template="Tabard"/>
+	<bone name="Rimebound R Tabard2 04" template="Tabard"/>
+	<bone name="Rimebound R Tabard2 05" template="Tabard"/>
+	<generic-constraint-default name="TabardTop">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.01" y="-0.01" z="-0.01"/>
+		<linearUpperLimit x="0.01" y="0.01" z="0.01"/>
+		<angularLowerLimit x="-0.6" y="-0.18" z="-0.05"/>
+		<angularUpperLimit x="0.6" y="0.18" z="0.05"/>
+		<angularStiffness x="1" y="1" z="1"/>
+	</generic-constraint-default>
+	<generic-constraint-default name="TabardChain">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.01" y="-0.01" z="-0.01"/>
+		<linearUpperLimit x="0.01" y="0.01" z="0.01"/>
+		<angularLowerLimit x="-0.36" y="-0.16" z="-0.05"/>
+		<angularUpperLimit x="0.36" y="0.16" z="0.05"/>
+		<angularStiffness x="1" y="1" z="1"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Rimebound L Tabard2 00" bodyB="NPC Pelvis [Pelv]" template="TabardTop"/>
+	<generic-constraint bodyA="Rimebound L Tabard2 01" bodyB="Rimebound L Tabard2 00" template="TabardChain"/>
+	<generic-constraint bodyA="Rimebound L Tabard2 02" bodyB="Rimebound L Tabard2 01" template="TabardChain"/>
+	<generic-constraint bodyA="Rimebound L Tabard2 03" bodyB="Rimebound L Tabard2 02" template="TabardChain"/>
+	<generic-constraint bodyA="Rimebound L Tabard2 04" bodyB="Rimebound L Tabard2 03" template="TabardChain"/>
+	<generic-constraint bodyA="Rimebound L Tabard2 05" bodyB="Rimebound L Tabard2 04" template="TabardChain"/>
+	<generic-constraint bodyA="Rimebound L Tabard1 00" bodyB="NPC Pelvis [Pelv]" template="TabardTop"/>
+	<generic-constraint bodyA="Rimebound L Tabard1 01" bodyB="Rimebound L Tabard1 00" template="TabardChain"/>
+	<generic-constraint bodyA="Rimebound L Tabard1 02" bodyB="Rimebound L Tabard1 01" template="TabardChain"/>
+	<generic-constraint bodyA="Rimebound L Tabard1 03" bodyB="Rimebound L Tabard1 02" template="TabardChain"/>
+	<generic-constraint bodyA="Rimebound L Tabard1 04" bodyB="Rimebound L Tabard1 03" template="TabardChain"/>
+	<generic-constraint bodyA="Rimebound L Tabard1 05" bodyB="Rimebound L Tabard1 04" template="TabardChain"/>
+	<generic-constraint bodyA="Rimebound R Tabard1 00" bodyB="NPC Pelvis [Pelv]" template="TabardTop"/>
+	<generic-constraint bodyA="Rimebound R Tabard1 01" bodyB="Rimebound R Tabard1 00" template="TabardChain"/>
+	<generic-constraint bodyA="Rimebound R Tabard1 02" bodyB="Rimebound R Tabard1 01" template="TabardChain"/>
+	<generic-constraint bodyA="Rimebound R Tabard1 03" bodyB="Rimebound R Tabard1 02" template="TabardChain"/>
+	<generic-constraint bodyA="Rimebound R Tabard1 04" bodyB="Rimebound R Tabard1 03" template="TabardChain"/>
+	<generic-constraint bodyA="Rimebound R Tabard1 05" bodyB="Rimebound R Tabard1 04" template="TabardChain"/>
+	<generic-constraint bodyA="Rimebound R Tabard2 00" bodyB="NPC Pelvis [Pelv]" template="TabardTop"/>
+	<generic-constraint bodyA="Rimebound R Tabard2 01" bodyB="Rimebound R Tabard2 00" template="TabardChain"/>
+	<generic-constraint bodyA="Rimebound R Tabard2 02" bodyB="Rimebound R Tabard2 01" template="TabardChain"/>
+	<generic-constraint bodyA="Rimebound R Tabard2 03" bodyB="Rimebound R Tabard2 02" template="TabardChain"/>
+	<generic-constraint bodyA="Rimebound R Tabard2 04" bodyB="Rimebound R Tabard2 03" template="TabardChain"/>
+	<generic-constraint bodyA="Rimebound R Tabard2 05" bodyB="Rimebound R Tabard2 04" template="TabardChain"/>
+	<generic-constraint-default name="TabardSide1">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.45" y="-0.45" z="-0.45"/>
+		<linearUpperLimit x="0.45" y="0.45" z="0.45"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Rimebound L Tabard2 01" bodyB="Rimebound L Tabard1 01" template="TabardSide1"/>
+	<generic-constraint bodyA="Rimebound L Tabard1 01" bodyB="Rimebound R Tabard1 01" template="TabardSide1"/>
+	<generic-constraint bodyA="Rimebound R Tabard1 01" bodyB="Rimebound R Tabard2 01" template="TabardSide1"/>
+	<generic-constraint-default name="TabardSide2">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.49" y="-0.49" z="-0.49"/>
+		<linearUpperLimit x="0.49" y="0.49" z="0.49"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Rimebound L Tabard2 02" bodyB="Rimebound L Tabard1 02" template="TabardSide2"/>
+	<generic-constraint bodyA="Rimebound L Tabard1 02" bodyB="Rimebound R Tabard1 02" template="TabardSide2"/>
+	<generic-constraint bodyA="Rimebound R Tabard1 02" bodyB="Rimebound R Tabard2 02" template="TabardSide2"/>
+	<generic-constraint-default name="TabardSide3">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.54" y="-0.54" z="-0.54"/>
+		<linearUpperLimit x="0.54" y="0.54" z="0.54"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Rimebound L Tabard2 03" bodyB="Rimebound L Tabard1 03" template="TabardSide3"/>
+	<generic-constraint bodyA="Rimebound L Tabard1 03" bodyB="Rimebound R Tabard1 03" template="TabardSide3"/>
+	<generic-constraint bodyA="Rimebound R Tabard1 03" bodyB="Rimebound R Tabard2 03" template="TabardSide3"/>
+	<generic-constraint-default name="TabardSide4">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.59" y="-0.59" z="-0.59"/>
+		<linearUpperLimit x="0.59" y="0.59" z="0.59"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Rimebound L Tabard2 04" bodyB="Rimebound L Tabard1 04" template="TabardSide4"/>
+	<generic-constraint bodyA="Rimebound L Tabard1 04" bodyB="Rimebound R Tabard1 04" template="TabardSide4"/>
+	<generic-constraint bodyA="Rimebound R Tabard1 04" bodyB="Rimebound R Tabard2 04" template="TabardSide4"/>
+	<generic-constraint-default name="TabardSide5">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.64" y="-0.64" z="-0.64"/>
+		<linearUpperLimit x="0.64" y="0.64" z="0.64"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Rimebound L Tabard2 05" bodyB="Rimebound L Tabard1 05" template="TabardSide5"/>
+	<generic-constraint bodyA="Rimebound L Tabard1 05" bodyB="Rimebound R Tabard1 05" template="TabardSide5"/>
+	<generic-constraint bodyA="Rimebound R Tabard1 05" bodyB="Rimebound R Tabard2 05" template="TabardSide5"/>
+	<bone-default name="Train">
+		<mass>1</mass>
+		<inertia x="100" y="100" z="100"/>
+		<linearDamping>0.85</linearDamping>
+		<angularDamping>0.9</angularDamping>
+		<friction>0.1</friction>
+	</bone-default>
+	<bone name="Rimebound L Train3 00" template="Train"/>
+	<bone name="Rimebound L Train3 01" template="Train"/>
+	<bone name="Rimebound L Train3 02" template="Train"/>
+	<bone name="Rimebound L Train3 03" template="Train"/>
+	<bone name="Rimebound L Train3 04" template="Train"/>
+	<bone name="Rimebound L Train3 05" template="Train"/>
+	<bone name="Rimebound L Train2 00" template="Train"/>
+	<bone name="Rimebound L Train2 01" template="Train"/>
+	<bone name="Rimebound L Train2 02" template="Train"/>
+	<bone name="Rimebound L Train2 03" template="Train"/>
+	<bone name="Rimebound L Train2 04" template="Train"/>
+	<bone name="Rimebound L Train2 05" template="Train"/>
+	<bone name="Rimebound L Train1 00" template="Train"/>
+	<bone name="Rimebound L Train1 01" template="Train"/>
+	<bone name="Rimebound L Train1 02" template="Train"/>
+	<bone name="Rimebound L Train1 03" template="Train"/>
+	<bone name="Rimebound L Train1 04" template="Train"/>
+	<bone name="Rimebound L Train1 05" template="Train"/>
+	<bone name="Rimebound Train0 00" template="Train"/>
+	<bone name="Rimebound Train0 01" template="Train"/>
+	<bone name="Rimebound Train0 02" template="Train"/>
+	<bone name="Rimebound Train0 03" template="Train"/>
+	<bone name="Rimebound Train0 04" template="Train"/>
+	<bone name="Rimebound Train0 05" template="Train"/>
+	<bone name="Rimebound R Train1 00" template="Train"/>
+	<bone name="Rimebound R Train1 01" template="Train"/>
+	<bone name="Rimebound R Train1 02" template="Train"/>
+	<bone name="Rimebound R Train1 03" template="Train"/>
+	<bone name="Rimebound R Train1 04" template="Train"/>
+	<bone name="Rimebound R Train1 05" template="Train"/>
+	<bone name="Rimebound R Train2 00" template="Train"/>
+	<bone name="Rimebound R Train2 01" template="Train"/>
+	<bone name="Rimebound R Train2 02" template="Train"/>
+	<bone name="Rimebound R Train2 03" template="Train"/>
+	<bone name="Rimebound R Train2 04" template="Train"/>
+	<bone name="Rimebound R Train2 05" template="Train"/>
+	<bone name="Rimebound R Train3 00" template="Train"/>
+	<bone name="Rimebound R Train3 01" template="Train"/>
+	<bone name="Rimebound R Train3 02" template="Train"/>
+	<bone name="Rimebound R Train3 03" template="Train"/>
+	<bone name="Rimebound R Train3 04" template="Train"/>
+	<bone name="Rimebound R Train3 05" template="Train"/>
+	<generic-constraint-default name="TrainTop">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.01" y="-0.01" z="-0.01"/>
+		<linearUpperLimit x="0.01" y="0.01" z="0.01"/>
+		<angularLowerLimit x="-0.5" y="-0.18" z="-0.05"/>
+		<angularUpperLimit x="0.5" y="0.18" z="0.05"/>
+		<angularStiffness x="1" y="1" z="1"/>
+	</generic-constraint-default>
+	<generic-constraint-default name="TrainChain">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.01" y="-0.01" z="-0.01"/>
+		<linearUpperLimit x="0.01" y="0.01" z="0.01"/>
+		<angularLowerLimit x="-0.32" y="-0.16" z="-0.05"/>
+		<angularUpperLimit x="0.32" y="0.16" z="0.05"/>
+		<angularStiffness x="1" y="1" z="1"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Rimebound L Train3 00" bodyB="NPC Pelvis [Pelv]" template="TrainTop"/>
+	<generic-constraint bodyA="Rimebound L Train3 01" bodyB="Rimebound L Train3 00" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound L Train3 02" bodyB="Rimebound L Train3 01" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound L Train3 03" bodyB="Rimebound L Train3 02" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound L Train3 04" bodyB="Rimebound L Train3 03" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound L Train3 05" bodyB="Rimebound L Train3 04" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound L Train2 00" bodyB="NPC Pelvis [Pelv]" template="TrainTop"/>
+	<generic-constraint bodyA="Rimebound L Train2 01" bodyB="Rimebound L Train2 00" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound L Train2 02" bodyB="Rimebound L Train2 01" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound L Train2 03" bodyB="Rimebound L Train2 02" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound L Train2 04" bodyB="Rimebound L Train2 03" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound L Train2 05" bodyB="Rimebound L Train2 04" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound L Train1 00" bodyB="NPC Pelvis [Pelv]" template="TrainTop"/>
+	<generic-constraint bodyA="Rimebound L Train1 01" bodyB="Rimebound L Train1 00" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound L Train1 02" bodyB="Rimebound L Train1 01" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound L Train1 03" bodyB="Rimebound L Train1 02" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound L Train1 04" bodyB="Rimebound L Train1 03" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound L Train1 05" bodyB="Rimebound L Train1 04" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound Train0 00" bodyB="NPC Pelvis [Pelv]" template="TrainTop"/>
+	<generic-constraint bodyA="Rimebound Train0 01" bodyB="Rimebound Train0 00" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound Train0 02" bodyB="Rimebound Train0 01" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound Train0 03" bodyB="Rimebound Train0 02" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound Train0 04" bodyB="Rimebound Train0 03" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound Train0 05" bodyB="Rimebound Train0 04" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound R Train1 00" bodyB="NPC Pelvis [Pelv]" template="TrainTop"/>
+	<generic-constraint bodyA="Rimebound R Train1 01" bodyB="Rimebound R Train1 00" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound R Train1 02" bodyB="Rimebound R Train1 01" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound R Train1 03" bodyB="Rimebound R Train1 02" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound R Train1 04" bodyB="Rimebound R Train1 03" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound R Train1 05" bodyB="Rimebound R Train1 04" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound R Train2 00" bodyB="NPC Pelvis [Pelv]" template="TrainTop"/>
+	<generic-constraint bodyA="Rimebound R Train2 01" bodyB="Rimebound R Train2 00" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound R Train2 02" bodyB="Rimebound R Train2 01" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound R Train2 03" bodyB="Rimebound R Train2 02" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound R Train2 04" bodyB="Rimebound R Train2 03" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound R Train2 05" bodyB="Rimebound R Train2 04" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound R Train3 00" bodyB="NPC Pelvis [Pelv]" template="TrainTop"/>
+	<generic-constraint bodyA="Rimebound R Train3 01" bodyB="Rimebound R Train3 00" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound R Train3 02" bodyB="Rimebound R Train3 01" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound R Train3 03" bodyB="Rimebound R Train3 02" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound R Train3 04" bodyB="Rimebound R Train3 03" template="TrainChain"/>
+	<generic-constraint bodyA="Rimebound R Train3 05" bodyB="Rimebound R Train3 04" template="TrainChain"/>
+	<generic-constraint-default name="TrainSide1">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-1.47" y="-1.47" z="-1.47"/>
+		<linearUpperLimit x="1.47" y="1.47" z="1.47"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Rimebound L Train3 01" bodyB="Rimebound L Train2 01" template="TrainSide1"/>
+	<generic-constraint bodyA="Rimebound L Train2 01" bodyB="Rimebound L Train1 01" template="TrainSide1"/>
+	<generic-constraint bodyA="Rimebound L Train1 01" bodyB="Rimebound Train0 01" template="TrainSide1"/>
+	<generic-constraint bodyA="Rimebound Train0 01" bodyB="Rimebound R Train1 01" template="TrainSide1"/>
+	<generic-constraint bodyA="Rimebound R Train1 01" bodyB="Rimebound R Train2 01" template="TrainSide1"/>
+	<generic-constraint bodyA="Rimebound R Train2 01" bodyB="Rimebound R Train3 01" template="TrainSide1"/>
+	<generic-constraint-default name="TrainSide2">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-1.56" y="-1.56" z="-1.56"/>
+		<linearUpperLimit x="1.56" y="1.56" z="1.56"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Rimebound L Train3 02" bodyB="Rimebound L Train2 02" template="TrainSide2"/>
+	<generic-constraint bodyA="Rimebound L Train2 02" bodyB="Rimebound L Train1 02" template="TrainSide2"/>
+	<generic-constraint bodyA="Rimebound L Train1 02" bodyB="Rimebound Train0 02" template="TrainSide2"/>
+	<generic-constraint bodyA="Rimebound Train0 02" bodyB="Rimebound R Train1 02" template="TrainSide2"/>
+	<generic-constraint bodyA="Rimebound R Train1 02" bodyB="Rimebound R Train2 02" template="TrainSide2"/>
+	<generic-constraint bodyA="Rimebound R Train2 02" bodyB="Rimebound R Train3 02" template="TrainSide2"/>
+	<generic-constraint-default name="TrainSide3">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-1.66" y="-1.66" z="-1.66"/>
+		<linearUpperLimit x="1.66" y="1.66" z="1.66"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Rimebound L Train3 03" bodyB="Rimebound L Train2 03" template="TrainSide3"/>
+	<generic-constraint bodyA="Rimebound L Train2 03" bodyB="Rimebound L Train1 03" template="TrainSide3"/>
+	<generic-constraint bodyA="Rimebound L Train1 03" bodyB="Rimebound Train0 03" template="TrainSide3"/>
+	<generic-constraint bodyA="Rimebound Train0 03" bodyB="Rimebound R Train1 03" template="TrainSide3"/>
+	<generic-constraint bodyA="Rimebound R Train1 03" bodyB="Rimebound R Train2 03" template="TrainSide3"/>
+	<generic-constraint bodyA="Rimebound R Train2 03" bodyB="Rimebound R Train3 03" template="TrainSide3"/>
+	<generic-constraint-default name="TrainSide4">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-1.77" y="-1.77" z="-1.77"/>
+		<linearUpperLimit x="1.77" y="1.77" z="1.77"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Rimebound L Train3 04" bodyB="Rimebound L Train2 04" template="TrainSide4"/>
+	<generic-constraint bodyA="Rimebound L Train2 04" bodyB="Rimebound L Train1 04" template="TrainSide4"/>
+	<generic-constraint bodyA="Rimebound L Train1 04" bodyB="Rimebound Train0 04" template="TrainSide4"/>
+	<generic-constraint bodyA="Rimebound Train0 04" bodyB="Rimebound R Train1 04" template="TrainSide4"/>
+	<generic-constraint bodyA="Rimebound R Train1 04" bodyB="Rimebound R Train2 04" template="TrainSide4"/>
+	<generic-constraint bodyA="Rimebound R Train2 04" bodyB="Rimebound R Train3 04" template="TrainSide4"/>
+	<generic-constraint-default name="TrainSide5">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-1.86" y="-1.86" z="-1.86"/>
+		<linearUpperLimit x="1.86" y="1.86" z="1.86"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Rimebound L Train3 05" bodyB="Rimebound L Train2 05" template="TrainSide5"/>
+	<generic-constraint bodyA="Rimebound L Train2 05" bodyB="Rimebound L Train1 05" template="TrainSide5"/>
+	<generic-constraint bodyA="Rimebound L Train1 05" bodyB="Rimebound Train0 05" template="TrainSide5"/>
+	<generic-constraint bodyA="Rimebound Train0 05" bodyB="Rimebound R Train1 05" template="TrainSide5"/>
+	<generic-constraint bodyA="Rimebound R Train1 05" bodyB="Rimebound R Train2 05" template="TrainSide5"/>
+	<generic-constraint bodyA="Rimebound R Train2 05" bodyB="Rimebound R Train3 05" template="TrainSide5"/>
+	<per-triangle-shape name="Guard">
+		<margin>0.25</margin>
+		<penetration>1</penetration>
+		<shared>private</shared>
+		<tag>RimeboundBody</tag>
+		<can-collide-with-tag>RimeboundCloth</can-collide-with-tag>
+	</per-triangle-shape>
+	<per-vertex-shape name="TabardNet">
+		<margin>0.25</margin>
+		<shared>private</shared>
+		<tag>RimeboundCloth</tag>
+		<can-collide-with-tag>RimeboundBody</can-collide-with-tag>
+	</per-vertex-shape>
+	<per-vertex-shape name="TrainNet">
+		<margin>0.25</margin>
+		<shared>private</shared>
+		<tag>RimeboundCloth</tag>
+		<can-collide-with-tag>RimeboundBody</can-collide-with-tag>
+	</per-vertex-shape>
+</system>

@@ -288,7 +288,9 @@
     { name: "Sovereign Armor Set",      qty: "5 pieces", cost: 90, icon: "shop_armor_sovereign.png", shelf: "ARMAMENTS",
       fx: "Sovereign Cuirass: armor 54\nSovereign Gauntlets: armor 20\nSovereign Boots: armor 20\nSovereign Diadem: armor 25\nSovereign Cape: armor 10" },
     { name: "Fallen Star Armor Set",    qty: "5 pieces", cost: 90, icon: "shop_armor_fallenstar.png", shelf: "ARMAMENTS",
-      fx: "Fallen Star Cuirass: armor 54\nFallen Star Gauntlets: armor 20\nFallen Star Boots: armor 20\nFallen Star Crown: armor 25\nFallen Star Cape: armor 10" }
+      fx: "Fallen Star Cuirass: armor 54\nFallen Star Gauntlets: armor 20\nFallen Star Boots: armor 20\nFallen Star Crown: armor 25\nFallen Star Cape: armor 10" },
+    { name: "Rimebound Armor Set",      qty: "5 pieces", cost: 90, icon: "shop_armor_rimebound.png", shelf: "ARMAMENTS",
+      fx: "Rimebound Cuirass: armor 54\nRimebound Gauntlets: armor 20\nRimebound Boots: armor 20\nRimebound Crown: armor 25\nRimebound Cape: armor 10" }
   ];
 
   var SHOP_SHELVES = ["MATERIALS", "WEALTH", "RESTORATIVES", "ELIXIRS", "ARMAMENTS"];

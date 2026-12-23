@@ -1,0 +1,102 @@
+[
+  {
+    "models": [
+      "isekai\\armor\\rimebound\\cuirassf_0.nif",
+      "isekai\\armor\\rimebound\\cuirassf_1.nif"
+    ],
+    "lights": [
+      {
+        "points": [
+          [
+            0.0,
+            18.18,
+            96.64
+          ]
+        ],
+        "data": {
+          "flags": "PortalStrict|Linear",
+          "light": "MagicLightWhite01",
+          "color": [
+            0.26,
+            0.46,
+            0.62
+          ],
+          "radius": 80.0,
+          "fadeController": {
+            "interpolation": "Cubic",
+            "keys": [
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 0.0,
+                "value": 0.35
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 2.0,
+                "value": 0.6
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 4.0,
+                "value": 0.35
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "models": [
+      "isekai\\armor\\rimebound\\cuirassm_0.nif",
+      "isekai\\armor\\rimebound\\cuirassm_1.nif"
+    ],
+    "lights": [
+      {
+        "points": [
+          [
+            0.0,
+            21.07,
+            94.47
+          ]
+        ],
+        "data": {
+          "flags": "PortalStrict|Linear",
+          "light": "MagicLightWhite01",
+          "color": [
+            0.26,
+            0.46,
+            0.62
+          ],
+          "radius": 80.0,
+          "fadeController": {
+            "interpolation": "Cubic",
+            "keys": [
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 0.0,
+                "value": 0.35
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 2.0,
+                "value": 0.6
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 4.0,
+                "value": 0.35
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

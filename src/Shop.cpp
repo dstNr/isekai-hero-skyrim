@@ -80,6 +80,7 @@ namespace Isekai::Shop {
         constexpr RE::FormID kArmorSets[][5] = {
             { 0x000E10, 0x000E11, 0x000E12, 0x000E13, 0x000E15 },  // Sovereign
             { 0x000E1B, 0x000E1C, 0x000E1D, 0x000E1E, 0x000E1F },  // Fallen Star
+            { 0x000E2F, 0x000E30, 0x000E31, 0x000E32, 0x000E33 },  // Rimebound
         };
 
         // Pricing is calibrated against two things, not guessed:
@@ -181,6 +182,9 @@ namespace Isekai::Shop {
             { "shop.fallenStarSet", "Fallen Star Armor Set", "5 pieces", 90,
               "shop_armor_fallenstar.png",
               Kind::kArmorSet, Cat::kSmithing, 1, Shelf::kArmaments, 0x000E1B },
+            { "shop.rimeboundSet", "Rimebound Armor Set", "5 pieces", 90,
+              "shop_armor_rimebound.png",
+              Kind::kArmorSet, Cat::kSmithing, 1, Shelf::kArmaments, 0x000E2F },
         };
 
         // The optional goods from other mods: the installer's shop\*.txt, read once at

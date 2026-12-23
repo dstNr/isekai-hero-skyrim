@@ -25,7 +25,8 @@ All notable changes to Isekai Hero are documented here. The format follows
   boots, diadem and cape, always together. The card lists the pieces with their armour
   ratings and shows only when the plugin holds all five records.
 - **The armour itself**: Sovereign Cuirass (54, slot 32), Gauntlets (20, slot 33), Boots
-  (20, slot 37), Diadem (25, slot 42) and Cape (10, slot 46), heavy, for women and men, with
+  (20, slot 37), Diadem (25, slot 42) and Cape (10, slot 46), heavy, for women (heeled boots)
+  and men: polished silver and engraved gold round a burning core, a sun disc at the back,
   glowing amber stones, plain and True PBR textures and small Light Placer lights. The cloth
   at the waist and the cape move with Faster HDT-SMP and hang still without it. BodySlide
   sets for CBBE 3BA, the vanilla male body and HIMBO are included; the built meshes fit 3BA
@@ -36,6 +37,9 @@ All notable changes to Isekai Hero are documented here. The format follows
   Dark meteor iron and engraved bronze over glowing lava, for women (heeled boots) and men,
   with the same plain and True PBR textures, lights, moving cloth and BodySlide sets. Records
   `0xE16`–`0xE1F` (Part S of `docs/CREATION_KIT_ESP.md`).
+- **The Rimebound armour, a third set** ("Rimebound Armor Set", 90 SP): the same five pieces,
+  ratings and slots in chased silver, clear glacier ice, fur and midnight cloth, with an arch
+  of ice at the back. Records `0xE2A`–`0xE33` (Part T of `docs/CREATION_KIT_ESP.md`).
 - **Installer option "Shop goods from other mods".** Eleven more ARMAMENTS cards: the three
   swords of Kingsglaive (45 SP each), the tome of Radiant Bow (40 SP) and the seven tomes of
   Phalanx and Soulmass Magic (15 to 30 SP). It installs one text file,

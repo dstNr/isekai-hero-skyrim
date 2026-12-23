@@ -1514,3 +1514,18 @@ ratings, weights, values and keywords.
 | `0xE1A` | `0xE1F` | `IsekaiFallenStarCape` | Fallen Star Cape | 10 / 2500 / 3 | 46 |
 
 Meshes: `meshes\isekai\armor\fallenstar\`.
+
+## Part T — The Rimebound armour — **done, and not in the Creation Kit**
+
+The third set (2026-12-23), again after the pattern of Part R. `0xE20`–`0xE29` stay free for
+the Abyssal set.
+
+| ARMA | ARMO | EditorID | Name | Armour / value / weight | Slot |
+|---|---|---|---|---|---|
+| `0xE2A` | `0xE2F` | `IsekaiRimeboundCuirass` | Rimebound Cuirass | 54 / 6000 / 30 | 32 |
+| `0xE2B` | `0xE30` | `IsekaiRimeboundGauntlets` | Rimebound Gauntlets | 20 / 1500 / 4 | 33 |
+| `0xE2C` | `0xE31` | `IsekaiRimeboundBoots` | Rimebound Boots | 20 / 1500 / 6 | 37 |
+| `0xE2D` | `0xE32` | `IsekaiRimeboundDiadem` | Rimebound Crown | 25 / 2500 / 2 | 42 |
+| `0xE2E` | `0xE33` | `IsekaiRimeboundCape` | Rimebound Cape | 10 / 2500 / 3 | 46 |
+
+Meshes: `meshes\isekai\armor\rimebound\`.
