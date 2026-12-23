@@ -27,6 +27,8 @@ All notable changes to Isekai Hero are documented here. The format follows
   `SKSE\Plugins\IsekaiHero\shop\mod-goods.txt`; the plugin reads every `.txt` there at
   startup and looks the items up in the load order, so there is no new master, and a mod that
   is not installed simply has no card. Name, damage and spell description come from the item.
+  Each card has its own icon: the three swords in their blue, green and red, and a tome per
+  spell with that spell on the cover.
   Radiant Bow is sold as its tome because the bow exists only while it is conjured.
   The shelf scrolls now, with the slim bar the other screens have.
 

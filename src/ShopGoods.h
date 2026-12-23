@@ -1,7 +1,7 @@
 #pragma once
 
 // One line of Data\SKSE\Plugins\IsekaiHero\shop\*.txt, the optional goods from other mods:
-//   Kingsglaive.esp | 0x0089C7 | 45 | spells_40_frame.png
+//   Kingsglaive.esp | 0x0089C7 | 45 | shop_phantom_sword.png
 // Nothing here may include CommonLibSSE: tests/shop_goods_tests.cpp runs without Skyrim.
 
 #include <algorithm>

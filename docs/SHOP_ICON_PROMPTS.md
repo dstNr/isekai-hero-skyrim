@@ -142,6 +142,27 @@ the promise holds by construction. In the asset pipeline, `tools/blender/weapons
 -- <weapon> <out> <mod folder> icon` renders shape and light, `tools/icon-from-preview.py`
 joins them into the transparent 512² icon. Render them again whenever a mesh changes.
 
+## Goods from other mods
+
+The cards of `shop/mod-goods.txt`. Generated with Higgsfield (`nano_banana_3`, transparent
+background) from a text description only: no mesh or texture of those mods went into them.
+The three swords share one model in the game and differ in the colour of their magic, so
+the icons are one picture in three colours; the tomes are one book with the spell on its cover.
+
+| File name | Card | What it shows |
+|---|---|---|
+| `shop_phantom_sword.png` | Phantom Sword | dark greatsword with a winged guard, blue energy |
+| `shop_phantasma_sword.png` | Phantasma Sword | the same sword, green energy |
+| `shop_lemures_sword.png` | Lemures Sword | the same sword, red energy |
+| `shop_tome_radiantbow.png` | Radiant Bow | burgundy and gold tome, a bow of light |
+| `shop_tome_soulmass.png` | Homing Soulmass | three soul orbs |
+| `shop_tome_glintblade.png` | Glintblade Phalanx | an arc of five crystal blades |
+| `shop_tome_carian.png` | Carian Phalanx | nine blades around a core |
+| `shop_tome_crystal.png` | Homing Crystal Soulmass | a star of crystal spikes |
+| `shop_tome_greatblade.png` | Greatblade Phalanx | three broad blades |
+| `shop_tome_affinity.png` | Affinity | black shades with a pale rim |
+| `shop_tome_orb.png` | Glintblade Orb Phalanx | a rune circle with four spheres and a blade |
+
 ## After generating
 
 1. Save them into `icons/` with exactly the file names above — through

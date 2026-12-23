@@ -512,5 +512,5 @@ Two carve-outs, both spelled out in that file. The **sound effects** are
 just keep the credit to Nathan Gibson with them. The **40 skill-tree node icons**
 (`icons/spells_*_frame.png`) come from a purchased pack under its own terms, which do not
 allow relicensing them — replace them or licence them yourself if you fork. The other
-**34 icons** (blessings, ranks, shop, UI) are AI-generated artwork made for this mod and come
+**icons** (blessings, ranks, shop, UI) are AI-generated artwork made for this mod and come
 along with the code.
