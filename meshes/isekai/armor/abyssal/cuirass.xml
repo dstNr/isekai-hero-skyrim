@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<system xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="description.xsd">
+	<bone name="NPC L Calf [LClf]"/>
+	<bone name="NPC L Foot [Lft ]"/>
+	<bone name="NPC L Thigh [LThg]"/>
+	<bone name="NPC L Toe0 [LToe]"/>
+	<bone name="NPC Pelvis [Pelv]"/>
+	<bone name="NPC R Calf [RClf]"/>
+	<bone name="NPC R Foot [Rft ]"/>
+	<bone name="NPC R Thigh [RThg]"/>
+	<bone name="NPC R Toe0 [RToe]"/>
+	<bone name="NPC Spine [Spn0]"/>
+	<bone name="NPC Spine1 [Spn1]"/>
+	<bone-default name="Tabard">
+		<mass>1</mass>
+		<inertia x="100" y="100" z="100"/>
+		<linearDamping>0.85</linearDamping>
+		<angularDamping>0.9</angularDamping>
+		<friction>0.1</friction>
+	</bone-default>
+	<bone name="Abyssal L Tabard3 00" template="Tabard"/>
+	<bone name="Abyssal L Tabard3 01" template="Tabard"/>
+	<bone name="Abyssal L Tabard3 02" template="Tabard"/>
+	<bone name="Abyssal L Tabard3 03" template="Tabard"/>
+	<bone name="Abyssal L Tabard3 04" template="Tabard"/>
+	<bone name="Abyssal L Tabard2 00" template="Tabard"/>
+	<bone name="Abyssal L Tabard2 01" template="Tabard"/>
+	<bone name="Abyssal L Tabard2 02" template="Tabard"/>
+	<bone name="Abyssal L Tabard2 03" template="Tabard"/>
+	<bone name="Abyssal L Tabard2 04" template="Tabard"/>
+	<bone name="Abyssal L Tabard1 00" template="Tabard"/>
+	<bone name="Abyssal L Tabard1 01" template="Tabard"/>
+	<bone name="Abyssal L Tabard1 02" template="Tabard"/>
+	<bone name="Abyssal L Tabard1 03" template="Tabard"/>
+	<bone name="Abyssal L Tabard1 04" template="Tabard"/>
+	<bone name="Abyssal R Tabard1 00" template="Tabard"/>
+	<bone name="Abyssal R Tabard1 01" template="Tabard"/>
+	<bone name="Abyssal R Tabard1 02" template="Tabard"/>
+	<bone name="Abyssal R Tabard1 03" template="Tabard"/>
+	<bone name="Abyssal R Tabard1 04" template="Tabard"/>
+	<bone name="Abyssal R Tabard2 00" template="Tabard"/>
+	<bone name="Abyssal R Tabard2 01" template="Tabard"/>
+	<bone name="Abyssal R Tabard2 02" template="Tabard"/>
+	<bone name="Abyssal R Tabard2 03" template="Tabard"/>
+	<bone name="Abyssal R Tabard2 04" template="Tabard"/>
+	<bone name="Abyssal R Tabard3 00" template="Tabard"/>
+	<bone name="Abyssal R Tabard3 01" template="Tabard"/>
+	<bone name="Abyssal R Tabard3 02" template="Tabard"/>
+	<bone name="Abyssal R Tabard3 03" template="Tabard"/>
+	<bone name="Abyssal R Tabard3 04" template="Tabard"/>
+	<generic-constraint-default name="TabardTop">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.01" y="-0.01" z="-0.01"/>
+		<linearUpperLimit x="0.01" y="0.01" z="0.01"/>
+		<angularLowerLimit x="-0.6" y="-0.18" z="-0.05"/>
+		<angularUpperLimit x="0.6" y="0.18" z="0.05"/>
+		<angularStiffness x="1" y="1" z="1"/>
+	</generic-constraint-default>
+	<generic-constraint-default name="TabardChain">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.01" y="-0.01" z="-0.01"/>
+		<linearUpperLimit x="0.01" y="0.01" z="0.01"/>
+		<angularLowerLimit x="-0.36" y="-0.16" z="-0.05"/>
+		<angularUpperLimit x="0.36" y="0.16" z="0.05"/>
+		<angularStiffness x="1" y="1" z="1"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Abyssal L Tabard3 00" bodyB="NPC Pelvis [Pelv]" template="TabardTop"/>
+	<generic-constraint bodyA="Abyssal L Tabard3 01" bodyB="Abyssal L Tabard3 00" template="TabardChain"/>
+	<generic-constraint bodyA="Abyssal L Tabard3 02" bodyB="Abyssal L Tabard3 01" template="TabardChain"/>
+	<generic-constraint bodyA="Abyssal L Tabard3 03" bodyB="Abyssal L Tabard3 02" template="TabardChain"/>
+	<generic-constraint bodyA="Abyssal L Tabard3 04" bodyB="Abyssal L Tabard3 03" template="TabardChain"/>
+	<generic-constraint bodyA="Abyssal L Tabard2 00" bodyB="NPC Pelvis [Pelv]" template="TabardTop"/>
+	<generic-constraint bodyA="Abyssal L Tabard2 01" bodyB="Abyssal L Tabard2 00" template="TabardChain"/>
+	<generic-constraint bodyA="Abyssal L Tabard2 02" bodyB="Abyssal L Tabard2 01" template="TabardChain"/>
+	<generic-constraint bodyA="Abyssal L Tabard2 03" bodyB="Abyssal L Tabard2 02" template="TabardChain"/>
+	<generic-constraint bodyA="Abyssal L Tabard2 04" bodyB="Abyssal L Tabard2 03" template="TabardChain"/>
+	<generic-constraint bodyA="Abyssal L Tabard1 00" bodyB="NPC Pelvis [Pelv]" template="TabardTop"/>
+	<generic-constraint bodyA="Abyssal L Tabard1 01" bodyB="Abyssal L Tabard1 00" template="TabardChain"/>
+	<generic-constraint bodyA="Abyssal L Tabard1 02" bodyB="Abyssal L Tabard1 01" template="TabardChain"/>
+	<generic-constraint bodyA="Abyssal L Tabard1 03" bodyB="Abyssal L Tabard1 02" template="TabardChain"/>
+	<generic-constraint bodyA="Abyssal L Tabard1 04" bodyB="Abyssal L Tabard1 03" template="TabardChain"/>
+	<generic-constraint bodyA="Abyssal R Tabard1 00" bodyB="NPC Pelvis [Pelv]" template="TabardTop"/>
+	<generic-constraint bodyA="Abyssal R Tabard1 01" bodyB="Abyssal R Tabard1 00" template="TabardChain"/>
+	<generic-constraint bodyA="Abyssal R Tabard1 02" bodyB="Abyssal R Tabard1 01" template="TabardChain"/>
+	<generic-constraint bodyA="Abyssal R Tabard1 03" bodyB="Abyssal R Tabard1 02" template="TabardChain"/>
+	<generic-constraint bodyA="Abyssal R Tabard1 04" bodyB="Abyssal R Tabard1 03" template="TabardChain"/>
+	<generic-constraint bodyA="Abyssal R Tabard2 00" bodyB="NPC Pelvis [Pelv]" template="TabardTop"/>
+	<generic-constraint bodyA="Abyssal R Tabard2 01" bodyB="Abyssal R Tabard2 00" template="TabardChain"/>
+	<generic-constraint bodyA="Abyssal R Tabard2 02" bodyB="Abyssal R Tabard2 01" template="TabardChain"/>
+	<generic-constraint bodyA="Abyssal R Tabard2 03" bodyB="Abyssal R Tabard2 02" template="TabardChain"/>
+	<generic-constraint bodyA="Abyssal R Tabard2 04" bodyB="Abyssal R Tabard2 03" template="TabardChain"/>
+	<generic-constraint bodyA="Abyssal R Tabard3 00" bodyB="NPC Pelvis [Pelv]" template="TabardTop"/>
+	<generic-constraint bodyA="Abyssal R Tabard3 01" bodyB="Abyssal R Tabard3 00" template="TabardChain"/>
+	<generic-constraint bodyA="Abyssal R Tabard3 02" bodyB="Abyssal R Tabard3 01" template="TabardChain"/>
+	<generic-constraint bodyA="Abyssal R Tabard3 03" bodyB="Abyssal R Tabard3 02" template="TabardChain"/>
+	<generic-constraint bodyA="Abyssal R Tabard3 04" bodyB="Abyssal R Tabard3 03" template="TabardChain"/>
+	<generic-constraint-default name="TabardSide1">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-1.73" y="-1.73" z="-1.73"/>
+		<linearUpperLimit x="1.73" y="1.73" z="1.73"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Abyssal L Tabard3 01" bodyB="Abyssal L Tabard2 01" template="TabardSide1"/>
+	<generic-constraint bodyA="Abyssal L Tabard2 01" bodyB="Abyssal L Tabard1 01" template="TabardSide1"/>
+	<generic-constraint bodyA="Abyssal L Tabard1 01" bodyB="Abyssal R Tabard1 01" template="TabardSide1"/>
+	<generic-constraint bodyA="Abyssal R Tabard1 01" bodyB="Abyssal R Tabard2 01" template="TabardSide1"/>
+	<generic-constraint bodyA="Abyssal R Tabard2 01" bodyB="Abyssal R Tabard3 01" template="TabardSide1"/>
+	<generic-constraint-default name="TabardSide2">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-1.99" y="-1.99" z="-1.99"/>
+		<linearUpperLimit x="1.99" y="1.99" z="1.99"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Abyssal L Tabard3 02" bodyB="Abyssal L Tabard2 02" template="TabardSide2"/>
+	<generic-constraint bodyA="Abyssal L Tabard2 02" bodyB="Abyssal L Tabard1 02" template="TabardSide2"/>
+	<generic-constraint bodyA="Abyssal L Tabard1 02" bodyB="Abyssal R Tabard1 02" template="TabardSide2"/>
+	<generic-constraint bodyA="Abyssal R Tabard1 02" bodyB="Abyssal R Tabard2 02" template="TabardSide2"/>
+	<generic-constraint bodyA="Abyssal R Tabard2 02" bodyB="Abyssal R Tabard3 02" template="TabardSide2"/>
+	<generic-constraint-default name="TabardSide3">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-2.31" y="-2.31" z="-2.31"/>
+		<linearUpperLimit x="2.31" y="2.31" z="2.31"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Abyssal L Tabard3 03" bodyB="Abyssal L Tabard2 03" template="TabardSide3"/>
+	<generic-constraint bodyA="Abyssal L Tabard2 03" bodyB="Abyssal L Tabard1 03" template="TabardSide3"/>
+	<generic-constraint bodyA="Abyssal L Tabard1 03" bodyB="Abyssal R Tabard1 03" template="TabardSide3"/>
+	<generic-constraint bodyA="Abyssal R Tabard1 03" bodyB="Abyssal R Tabard2 03" template="TabardSide3"/>
+	<generic-constraint bodyA="Abyssal R Tabard2 03" bodyB="Abyssal R Tabard3 03" template="TabardSide3"/>
+	<generic-constraint-default name="TabardSide4">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-2.65" y="-2.65" z="-2.65"/>
+		<linearUpperLimit x="2.65" y="2.65" z="2.65"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Abyssal L Tabard3 04" bodyB="Abyssal L Tabard2 04" template="TabardSide4"/>
+	<generic-constraint bodyA="Abyssal L Tabard2 04" bodyB="Abyssal L Tabard1 04" template="TabardSide4"/>
+	<generic-constraint bodyA="Abyssal L Tabard1 04" bodyB="Abyssal R Tabard1 04" template="TabardSide4"/>
+	<generic-constraint bodyA="Abyssal R Tabard1 04" bodyB="Abyssal R Tabard2 04" template="TabardSide4"/>
+	<generic-constraint bodyA="Abyssal R Tabard2 04" bodyB="Abyssal R Tabard3 04" template="TabardSide4"/>
+	<bone-default name="Train">
+		<mass>1</mass>
+		<inertia x="100" y="100" z="100"/>
+		<linearDamping>0.85</linearDamping>
+		<angularDamping>0.9</angularDamping>
+		<friction>0.1</friction>
+	</bone-default>
+	<bone name="Abyssal L Train2 00" template="Train"/>
+	<bone name="Abyssal L Train2 01" template="Train"/>
+	<bone name="Abyssal L Train2 02" template="Train"/>
+	<bone name="Abyssal L Train2 03" template="Train"/>
+	<bone name="Abyssal L Train2 04" template="Train"/>
+	<bone name="Abyssal L Train2 05" template="Train"/>
+	<bone name="Abyssal L Train1 00" template="Train"/>
+	<bone name="Abyssal L Train1 01" template="Train"/>
+	<bone name="Abyssal L Train1 02" template="Train"/>
+	<bone name="Abyssal L Train1 03" template="Train"/>
+	<bone name="Abyssal L Train1 04" template="Train"/>
+	<bone name="Abyssal L Train1 05" template="Train"/>
+	<bone name="Abyssal Train0 00" template="Train"/>
+	<bone name="Abyssal Train0 01" template="Train"/>
+	<bone name="Abyssal Train0 02" template="Train"/>
+	<bone name="Abyssal Train0 03" template="Train"/>
+	<bone name="Abyssal Train0 04" template="Train"/>
+	<bone name="Abyssal Train0 05" template="Train"/>
+	<bone name="Abyssal R Train1 00" template="Train"/>
+	<bone name="Abyssal R Train1 01" template="Train"/>
+	<bone name="Abyssal R Train1 02" template="Train"/>
+	<bone name="Abyssal R Train1 03" template="Train"/>
+	<bone name="Abyssal R Train1 04" template="Train"/>
+	<bone name="Abyssal R Train1 05" template="Train"/>
+	<bone name="Abyssal R Train2 00" template="Train"/>
+	<bone name="Abyssal R Train2 01" template="Train"/>
+	<bone name="Abyssal R Train2 02" template="Train"/>
+	<bone name="Abyssal R Train2 03" template="Train"/>
+	<bone name="Abyssal R Train2 04" template="Train"/>
+	<bone name="Abyssal R Train2 05" template="Train"/>
+	<generic-constraint-default name="TrainTop">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.01" y="-0.01" z="-0.01"/>
+		<linearUpperLimit x="0.01" y="0.01" z="0.01"/>
+		<angularLowerLimit x="-0.5" y="-0.18" z="-0.05"/>
+		<angularUpperLimit x="0.5" y="0.18" z="0.05"/>
+		<angularStiffness x="1" y="1" z="1"/>
+	</generic-constraint-default>
+	<generic-constraint-default name="TrainChain">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.01" y="-0.01" z="-0.01"/>
+		<linearUpperLimit x="0.01" y="0.01" z="0.01"/>
+		<angularLowerLimit x="-0.32" y="-0.16" z="-0.05"/>
+		<angularUpperLimit x="0.32" y="0.16" z="0.05"/>
+		<angularStiffness x="1" y="1" z="1"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Abyssal L Train2 00" bodyB="NPC Pelvis [Pelv]" template="TrainTop"/>
+	<generic-constraint bodyA="Abyssal L Train2 01" bodyB="Abyssal L Train2 00" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal L Train2 02" bodyB="Abyssal L Train2 01" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal L Train2 03" bodyB="Abyssal L Train2 02" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal L Train2 04" bodyB="Abyssal L Train2 03" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal L Train2 05" bodyB="Abyssal L Train2 04" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal L Train1 00" bodyB="NPC Pelvis [Pelv]" template="TrainTop"/>
+	<generic-constraint bodyA="Abyssal L Train1 01" bodyB="Abyssal L Train1 00" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal L Train1 02" bodyB="Abyssal L Train1 01" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal L Train1 03" bodyB="Abyssal L Train1 02" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal L Train1 04" bodyB="Abyssal L Train1 03" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal L Train1 05" bodyB="Abyssal L Train1 04" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal Train0 00" bodyB="NPC Pelvis [Pelv]" template="TrainTop"/>
+	<generic-constraint bodyA="Abyssal Train0 01" bodyB="Abyssal Train0 00" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal Train0 02" bodyB="Abyssal Train0 01" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal Train0 03" bodyB="Abyssal Train0 02" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal Train0 04" bodyB="Abyssal Train0 03" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal Train0 05" bodyB="Abyssal Train0 04" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal R Train1 00" bodyB="NPC Pelvis [Pelv]" template="TrainTop"/>
+	<generic-constraint bodyA="Abyssal R Train1 01" bodyB="Abyssal R Train1 00" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal R Train1 02" bodyB="Abyssal R Train1 01" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal R Train1 03" bodyB="Abyssal R Train1 02" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal R Train1 04" bodyB="Abyssal R Train1 03" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal R Train1 05" bodyB="Abyssal R Train1 04" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal R Train2 00" bodyB="NPC Pelvis [Pelv]" template="TrainTop"/>
+	<generic-constraint bodyA="Abyssal R Train2 01" bodyB="Abyssal R Train2 00" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal R Train2 02" bodyB="Abyssal R Train2 01" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal R Train2 03" bodyB="Abyssal R Train2 02" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal R Train2 04" bodyB="Abyssal R Train2 03" template="TrainChain"/>
+	<generic-constraint bodyA="Abyssal R Train2 05" bodyB="Abyssal R Train2 04" template="TrainChain"/>
+	<generic-constraint-default name="TrainSide1">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-1.33" y="-1.33" z="-1.33"/>
+		<linearUpperLimit x="1.33" y="1.33" z="1.33"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Abyssal L Train2 01" bodyB="Abyssal L Train1 01" template="TrainSide1"/>
+	<generic-constraint bodyA="Abyssal L Train1 01" bodyB="Abyssal Train0 01" template="TrainSide1"/>
+	<generic-constraint bodyA="Abyssal Train0 01" bodyB="Abyssal R Train1 01" template="TrainSide1"/>
+	<generic-constraint bodyA="Abyssal R Train1 01" bodyB="Abyssal R Train2 01" template="TrainSide1"/>
+	<generic-constraint-default name="TrainSide2">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-1.49" y="-1.49" z="-1.49"/>
+		<linearUpperLimit x="1.49" y="1.49" z="1.49"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Abyssal L Train2 02" bodyB="Abyssal L Train1 02" template="TrainSide2"/>
+	<generic-constraint bodyA="Abyssal L Train1 02" bodyB="Abyssal Train0 02" template="TrainSide2"/>
+	<generic-constraint bodyA="Abyssal Train0 02" bodyB="Abyssal R Train1 02" template="TrainSide2"/>
+	<generic-constraint bodyA="Abyssal R Train1 02" bodyB="Abyssal R Train2 02" template="TrainSide2"/>
+	<generic-constraint-default name="TrainSide3">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-1.67" y="-1.67" z="-1.67"/>
+		<linearUpperLimit x="1.67" y="1.67" z="1.67"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Abyssal L Train2 03" bodyB="Abyssal L Train1 03" template="TrainSide3"/>
+	<generic-constraint bodyA="Abyssal L Train1 03" bodyB="Abyssal Train0 03" template="TrainSide3"/>
+	<generic-constraint bodyA="Abyssal Train0 03" bodyB="Abyssal R Train1 03" template="TrainSide3"/>
+	<generic-constraint bodyA="Abyssal R Train1 03" bodyB="Abyssal R Train2 03" template="TrainSide3"/>
+	<generic-constraint-default name="TrainSide4">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-1.88" y="-1.88" z="-1.88"/>
+		<linearUpperLimit x="1.88" y="1.88" z="1.88"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Abyssal L Train2 04" bodyB="Abyssal L Train1 04" template="TrainSide4"/>
+	<generic-constraint bodyA="Abyssal L Train1 04" bodyB="Abyssal Train0 04" template="TrainSide4"/>
+	<generic-constraint bodyA="Abyssal Train0 04" bodyB="Abyssal R Train1 04" template="TrainSide4"/>
+	<generic-constraint bodyA="Abyssal R Train1 04" bodyB="Abyssal R Train2 04" template="TrainSide4"/>
+	<generic-constraint-default name="TrainSide5">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-2.1" y="-2.1" z="-2.1"/>
+		<linearUpperLimit x="2.1" y="2.1" z="2.1"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Abyssal L Train2 05" bodyB="Abyssal L Train1 05" template="TrainSide5"/>
+	<generic-constraint bodyA="Abyssal L Train1 05" bodyB="Abyssal Train0 05" template="TrainSide5"/>
+	<generic-constraint bodyA="Abyssal Train0 05" bodyB="Abyssal R Train1 05" template="TrainSide5"/>
+	<generic-constraint bodyA="Abyssal R Train1 05" bodyB="Abyssal R Train2 05" template="TrainSide5"/>
+	<per-triangle-shape name="Guard">
+		<margin>0.25</margin>
+		<penetration>1</penetration>
+		<shared>private</shared>
+		<tag>AbyssalBody</tag>
+		<can-collide-with-tag>AbyssalCloth</can-collide-with-tag>
+	</per-triangle-shape>
+	<per-vertex-shape name="TabardNet">
+		<margin>0.25</margin>
+		<shared>private</shared>
+		<tag>AbyssalCloth</tag>
+		<can-collide-with-tag>AbyssalBody</can-collide-with-tag>
+	</per-vertex-shape>
+	<per-vertex-shape name="TrainNet">
+		<margin>0.25</margin>
+		<shared>private</shared>
+		<tag>AbyssalCloth</tag>
+		<can-collide-with-tag>AbyssalBody</can-collide-with-tag>
+	</per-vertex-shape>
+</system>

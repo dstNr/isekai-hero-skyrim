@@ -1,0 +1,340 @@
+[
+  {
+    "texture": "isekai\\armor\\abyssal\\cuirassf",
+    "emissive": false,
+    "parallax": false,
+    "subsurface_foliage": false,
+    "subsurface": false,
+    "subsurface_color": [
+      1,
+      1,
+      1
+    ],
+    "specular_level": 0.04,
+    "roughness_scale": 1,
+    "subsurface_opacity": 1,
+    "displacement_scale": 1,
+    "smooth_angle": 75
+  },
+  {
+    "texture": "isekai\\armor\\abyssal\\cuirassf_ember",
+    "emissive": true,
+    "emissive_scale": 1,
+    "emissive_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "parallax": false,
+    "subsurface_foliage": false,
+    "subsurface": false,
+    "subsurface_color": [
+      1,
+      1,
+      1
+    ],
+    "specular_level": 0.04,
+    "roughness_scale": 1,
+    "subsurface_opacity": 1,
+    "displacement_scale": 1,
+    "smooth_angle": 75
+  },
+  {
+    "texture": "isekai\\armor\\abyssal\\cuirass",
+    "emissive": false,
+    "parallax": false,
+    "subsurface_foliage": false,
+    "subsurface": false,
+    "subsurface_color": [
+      1,
+      1,
+      1
+    ],
+    "specular_level": 0.04,
+    "roughness_scale": 1,
+    "subsurface_opacity": 1,
+    "displacement_scale": 1,
+    "smooth_angle": 75
+  },
+  {
+    "texture": "isekai\\armor\\abyssal\\cuirass_ember",
+    "emissive": true,
+    "emissive_scale": 1,
+    "emissive_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "parallax": false,
+    "subsurface_foliage": false,
+    "subsurface": false,
+    "subsurface_color": [
+      1,
+      1,
+      1
+    ],
+    "specular_level": 0.04,
+    "roughness_scale": 1,
+    "subsurface_opacity": 1,
+    "displacement_scale": 1,
+    "smooth_angle": 75
+  },
+  {
+    "texture": "isekai\\armor\\abyssal\\gauntletsf",
+    "emissive": false,
+    "parallax": false,
+    "subsurface_foliage": false,
+    "subsurface": false,
+    "subsurface_color": [
+      1,
+      1,
+      1
+    ],
+    "specular_level": 0.04,
+    "roughness_scale": 1,
+    "subsurface_opacity": 1,
+    "displacement_scale": 1,
+    "smooth_angle": 75
+  },
+  {
+    "texture": "isekai\\armor\\abyssal\\gauntlets",
+    "emissive": false,
+    "parallax": false,
+    "subsurface_foliage": false,
+    "subsurface": false,
+    "subsurface_color": [
+      1,
+      1,
+      1
+    ],
+    "specular_level": 0.04,
+    "roughness_scale": 1,
+    "subsurface_opacity": 1,
+    "displacement_scale": 1,
+    "smooth_angle": 75
+  },
+  {
+    "texture": "isekai\\armor\\abyssal\\bootsf",
+    "emissive": false,
+    "parallax": false,
+    "subsurface_foliage": false,
+    "subsurface": false,
+    "subsurface_color": [
+      1,
+      1,
+      1
+    ],
+    "specular_level": 0.04,
+    "roughness_scale": 1,
+    "subsurface_opacity": 1,
+    "displacement_scale": 1,
+    "smooth_angle": 75
+  },
+  {
+    "texture": "isekai\\armor\\abyssal\\bootsf_ember",
+    "emissive": true,
+    "emissive_scale": 1,
+    "emissive_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "parallax": false,
+    "subsurface_foliage": false,
+    "subsurface": false,
+    "subsurface_color": [
+      1,
+      1,
+      1
+    ],
+    "specular_level": 0.04,
+    "roughness_scale": 1,
+    "subsurface_opacity": 1,
+    "displacement_scale": 1,
+    "smooth_angle": 75
+  },
+  {
+    "texture": "isekai\\armor\\abyssal\\boots",
+    "emissive": false,
+    "parallax": false,
+    "subsurface_foliage": false,
+    "subsurface": false,
+    "subsurface_color": [
+      1,
+      1,
+      1
+    ],
+    "specular_level": 0.04,
+    "roughness_scale": 1,
+    "subsurface_opacity": 1,
+    "displacement_scale": 1,
+    "smooth_angle": 75
+  },
+  {
+    "texture": "isekai\\armor\\abyssal\\boots_ember",
+    "emissive": true,
+    "emissive_scale": 1,
+    "emissive_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "parallax": false,
+    "subsurface_foliage": false,
+    "subsurface": false,
+    "subsurface_color": [
+      1,
+      1,
+      1
+    ],
+    "specular_level": 0.04,
+    "roughness_scale": 1,
+    "subsurface_opacity": 1,
+    "displacement_scale": 1,
+    "smooth_angle": 75
+  },
+  {
+    "texture": "isekai\\armor\\abyssal\\diademf",
+    "emissive": false,
+    "parallax": false,
+    "subsurface_foliage": false,
+    "subsurface": false,
+    "subsurface_color": [
+      1,
+      1,
+      1
+    ],
+    "specular_level": 0.04,
+    "roughness_scale": 1,
+    "subsurface_opacity": 1,
+    "displacement_scale": 1,
+    "smooth_angle": 75
+  },
+  {
+    "texture": "isekai\\armor\\abyssal\\diadem",
+    "emissive": false,
+    "parallax": false,
+    "subsurface_foliage": false,
+    "subsurface": false,
+    "subsurface_color": [
+      1,
+      1,
+      1
+    ],
+    "specular_level": 0.04,
+    "roughness_scale": 1,
+    "subsurface_opacity": 1,
+    "displacement_scale": 1,
+    "smooth_angle": 75
+  },
+  {
+    "texture": "isekai\\armor\\abyssal\\capef",
+    "emissive": false,
+    "parallax": false,
+    "subsurface_foliage": false,
+    "subsurface": false,
+    "subsurface_color": [
+      1,
+      1,
+      1
+    ],
+    "specular_level": 0.04,
+    "roughness_scale": 1,
+    "subsurface_opacity": 1,
+    "displacement_scale": 1,
+    "smooth_angle": 75
+  },
+  {
+    "texture": "isekai\\armor\\abyssal\\capef_ember",
+    "emissive": true,
+    "emissive_scale": 1,
+    "emissive_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "parallax": false,
+    "subsurface_foliage": false,
+    "subsurface": false,
+    "subsurface_color": [
+      1,
+      1,
+      1
+    ],
+    "specular_level": 0.04,
+    "roughness_scale": 1,
+    "subsurface_opacity": 1,
+    "displacement_scale": 1,
+    "smooth_angle": 75
+  },
+  {
+    "texture": "isekai\\armor\\abyssal\\cape",
+    "emissive": false,
+    "parallax": false,
+    "subsurface_foliage": false,
+    "subsurface": false,
+    "subsurface_color": [
+      1,
+      1,
+      1
+    ],
+    "specular_level": 0.04,
+    "roughness_scale": 1,
+    "subsurface_opacity": 1,
+    "displacement_scale": 1,
+    "smooth_angle": 75
+  },
+  {
+    "texture": "isekai\\armor\\abyssal\\cape_ember",
+    "emissive": true,
+    "emissive_scale": 1,
+    "emissive_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "parallax": false,
+    "subsurface_foliage": false,
+    "subsurface": false,
+    "subsurface_color": [
+      1,
+      1,
+      1
+    ],
+    "specular_level": 0.04,
+    "roughness_scale": 1,
+    "subsurface_opacity": 1,
+    "displacement_scale": 1,
+    "smooth_angle": 75
+  },
+  {
+    "texture": "isekai\\armor\\abyssal\\stone_gem",
+    "emissive": true,
+    "emissive_scale": 1,
+    "emissive_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "parallax": false,
+    "subsurface_foliage": false,
+    "subsurface": false,
+    "subsurface_color": [
+      1,
+      1,
+      1
+    ],
+    "specular_level": 0.08,
+    "roughness_scale": 1,
+    "subsurface_opacity": 1,
+    "displacement_scale": 1,
+    "smooth_angle": 75
+  }
+]

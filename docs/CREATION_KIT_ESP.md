@@ -1517,8 +1517,8 @@ Meshes: `meshes\isekai\armor\fallenstar\`.
 
 ## Part T — The Rimebound armour — **done, and not in the Creation Kit**
 
-The third set (2026-12-23), again after the pattern of Part R. `0xE20`–`0xE29` stay free for
-the Abyssal set.
+The third set (2026-12-23), again after the pattern of Part R. `0xE20`–`0xE29` belong to
+the Abyssal set (Part U).
 
 | ARMA | ARMO | EditorID | Name | Armour / value / weight | Slot |
 |---|---|---|---|---|---|
@@ -1529,3 +1529,21 @@ the Abyssal set.
 | `0xE2E` | `0xE33` | `IsekaiRimeboundCape` | Rimebound Cape | 10 / 2500 / 3 | 46 |
 
 Meshes: `meshes\isekai\armor\rimebound\`.
+
+## Part U — The Abyssal armour — **done, and not in the Creation Kit**
+
+The fourth set (2026-12-23) and the only **light** one. It follows the pattern of Part R with
+three differences: the armour type is Light with the keywords `ArmorLight` and
+`ArmorMaterialLeather`; the gauntlets do not carry `PerkFistsDaedric`, which serves a heavy
+armour perk; and the cuirass ARMA leaves out slot 46, because its skirt stays visible under
+the open cape.
+
+| ARMA | ARMO | EditorID | Name | Armour / value / weight | Slot |
+|---|---|---|---|---|---|
+| `0xE20` | `0xE25` | `IsekaiAbyssalCuirass` | Abyssal Cuirass | 46 / 6000 / 8 | 32 |
+| `0xE21` | `0xE26` | `IsekaiAbyssalGauntlets` | Abyssal Gauntlets | 15 / 1500 / 2 | 33 |
+| `0xE22` | `0xE27` | `IsekaiAbyssalBoots` | Abyssal Boots | 15 / 1500 / 2 | 37 |
+| `0xE23` | `0xE28` | `IsekaiAbyssalDiadem` | Abyssal Diadem | 19 / 2500 / 1 | 42 |
+| `0xE24` | `0xE29` | `IsekaiAbyssalCape` | Abyssal Cape | 8 / 2500 / 1 | 46 |
+
+Meshes: `meshes\isekai\armor\abyssal\`.

@@ -139,6 +139,7 @@ inventing one — the card is a promise about what the player receives.
 | `shop_armor_sovereign.png` | Sovereign Armor Set |
 | `shop_armor_fallenstar.png` | Fallen Star Armor Set |
 | `shop_armor_rimebound.png` | Rimebound Armor Set |
+| `shop_armor_abyssal.png` | Abyssal Armor Set |
 
 These are not generated: they are renders of the shipped mesh with its shipped textures, so
 the promise holds by construction. In the asset pipeline, `tools/blender/weapons/preview.py

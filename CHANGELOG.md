@@ -40,6 +40,11 @@ All notable changes to Isekai Hero are documented here. The format follows
 - **The Rimebound armour, a third set** ("Rimebound Armor Set", 90 SP): the same five pieces,
   ratings and slots in chased silver, clear glacier ice, fur and midnight cloth, with an arch
   of ice at the back. Records `0xE2A`–`0xE33` (Part T of `docs/CREATION_KIT_ESP.md`).
+- **The Abyssal armour, a fourth set and the first light one** ("Abyssal Armor Set", 90 SP):
+  Cuirass (46), Gauntlets (15), Boots (15), Diadem (19) and Cape (8), 14 in weight all
+  together. Dark leather, black claw-shaped steel and cloth and crystal full of stars, for
+  women (heeled boots) and men, with the same textures, lights, moving cloth and BodySlide
+  sets as the others. Records `0xE20`–`0xE29` (Part U of `docs/CREATION_KIT_ESP.md`).
 - **Installer option "Shop goods from other mods".** Eleven more ARMAMENTS cards: the three
   swords of Kingsglaive (45 SP each), the tome of Radiant Bow (40 SP) and the seven tomes of
   Phalanx and Soulmass Magic (15 to 30 SP). It installs one text file,

@@ -290,7 +290,9 @@
     { name: "Fallen Star Armor Set",    qty: "5 pieces", cost: 90, icon: "shop_armor_fallenstar.png", shelf: "ARMAMENTS",
       fx: "Fallen Star Cuirass: armor 54\nFallen Star Gauntlets: armor 20\nFallen Star Boots: armor 20\nFallen Star Crown: armor 25\nFallen Star Cape: armor 10" },
     { name: "Rimebound Armor Set",      qty: "5 pieces", cost: 90, icon: "shop_armor_rimebound.png", shelf: "ARMAMENTS",
-      fx: "Rimebound Cuirass: armor 54\nRimebound Gauntlets: armor 20\nRimebound Boots: armor 20\nRimebound Crown: armor 25\nRimebound Cape: armor 10" }
+      fx: "Rimebound Cuirass: armor 54\nRimebound Gauntlets: armor 20\nRimebound Boots: armor 20\nRimebound Crown: armor 25\nRimebound Cape: armor 10" },
+    { name: "Abyssal Armor Set",        qty: "5 pieces", cost: 90, icon: "shop_armor_abyssal.png", shelf: "ARMAMENTS",
+      fx: "Abyssal Cuirass: armor 46\nAbyssal Gauntlets: armor 15\nAbyssal Boots: armor 15\nAbyssal Diadem: armor 19\nAbyssal Cape: armor 8" }
   ];
 
   var SHOP_SHELVES = ["MATERIALS", "WEALTH", "RESTORATIVES", "ELIXIRS", "ARMAMENTS"];
