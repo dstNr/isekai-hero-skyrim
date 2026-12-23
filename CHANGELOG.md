@@ -16,9 +16,9 @@ All notable changes to Isekai Hero are documented here. The format follows
   | Frostbound Reaver | war axe | 16 | 8 | 40 SP |
   | Ascended Stormbow | bow | 20 | 10 | 45 SP |
 
-  Four of them are new: black stone broken open over running lava, a crystal blade with a
-  slow night sky inside, clear ice around a cold heart, and silver wings with lightning
-  along the limbs. Each has plain and True PBR textures, animated stones and glow, and a
+  Four of them are new: stepped black stone broken apart over running lava, struck violet
+  glass around a slow night sky, glacier ice laid in shards around a sapphire, and silver
+  wings, each feather with its quill, with lightning along the limbs. Each has plain and True PBR textures, animated stones and glow, and a
   small Light Placer light without shadows. Records `0xE04`–`0xE0B` (Part Q of
   `docs/CREATION_KIT_ESP.md`). They cannot be improved at a grindstone, like the sword.
 - **The Sovereign armour as one card, "Sovereign Armor Set"** (90 SP): cuirass, gauntlets,
@@ -42,10 +42,10 @@ All notable changes to Isekai Hero are documented here. The format follows
 
 ### Changed
 - **The Flameforged Oathblade is a new sword, the Sovereign Oathblade.** Steel split around
-  running strands of light, a gold sun for a guard, and cut stones that glow from inside:
+  running strands of light, a layered pale-gold sun for a guard, and cut stones that glow from inside:
   their light drifts through the facets on an eight-second round, single facets spark, and
   stones and strands pulse together.
-  12,908 triangles for the metal and the grip, 2048² textures, and a second, True PBR set
+  2048² textures, and a second, True PBR set
   (`textures\pbr\isekai\weapons`, with the `PBRNifPatcher` entry PGPatcher needs). With
   Light Placer stone and strands also light what is around them. It is as long as an iron sword now;
   damage 15 instead of 20 and critical 8 instead of 10, just above Daedric.
