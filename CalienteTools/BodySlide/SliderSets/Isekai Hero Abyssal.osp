@@ -16,6 +16,8 @@
         <Shape target="GemHeart">GemHeart</Shape>
         <Shape target="GemFire">GemFire</Shape>
         <Shape target="GemGlow">GemGlow</Shape>
+        <Shape target="NebulaDrift">NebulaDrift</Shape>
+        <Shape target="NebulaStars">NebulaStars</Shape>
         <Shape target="TabardNet">TabardNet</Shape>
         <Shape target="TrainNet">TrainNet</Shape>
         <Shape target="Guard">Guard</Shape>
@@ -37,6 +39,8 @@
             <Data name="TabardClothEmbersAppleCheeks" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersAppleCheeks</Data>
             <Data name="SkinAppleCheeks" target="Skin" local="true">cuirassf.osd\SkinAppleCheeks</Data>
             <Data name="GemGlowAppleCheeks" target="GemGlow" local="true">cuirassf.osd\GemGlowAppleCheeks</Data>
+            <Data name="NebulaDriftAppleCheeks" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftAppleCheeks</Data>
+            <Data name="NebulaStarsAppleCheeks" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsAppleCheeks</Data>
             <Data name="TabardNetAppleCheeks" target="TabardNet" local="true">cuirassf.osd\TabardNetAppleCheeks</Data>
             <Data name="TrainNetAppleCheeks" target="TrainNet" local="true">cuirassf.osd\TrainNetAppleCheeks</Data>
             <Data name="GuardAppleCheeks" target="Guard" local="true">cuirassf.osd\GuardAppleCheeks</Data>
@@ -60,6 +64,8 @@
             <Data name="GemHeartArms" target="GemHeart" local="true">cuirassf.osd\GemHeartArms</Data>
             <Data name="GemFireArms" target="GemFire" local="true">cuirassf.osd\GemFireArms</Data>
             <Data name="GemGlowArms" target="GemGlow" local="true">cuirassf.osd\GemGlowArms</Data>
+            <Data name="NebulaDriftArms" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftArms</Data>
+            <Data name="NebulaStarsArms" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsArms</Data>
             <Data name="TabardNetArms" target="TabardNet" local="true">cuirassf.osd\TabardNetArms</Data>
             <Data name="TrainNetArms" target="TrainNet" local="true">cuirassf.osd\TrainNetArms</Data>
         </Slider>
@@ -75,6 +81,8 @@
             <Data name="GemHeartBack" target="GemHeart" local="true">cuirassf.osd\GemHeartBack</Data>
             <Data name="GemFireBack" target="GemFire" local="true">cuirassf.osd\GemFireBack</Data>
             <Data name="GemGlowBack" target="GemGlow" local="true">cuirassf.osd\GemGlowBack</Data>
+            <Data name="NebulaDriftBack" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftBack</Data>
+            <Data name="NebulaStarsBack" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsBack</Data>
             <Data name="TabardNetBack" target="TabardNet" local="true">cuirassf.osd\TabardNetBack</Data>
             <Data name="TrainNetBack" target="TrainNet" local="true">cuirassf.osd\TrainNetBack</Data>
             <Data name="GuardBack" target="Guard" local="true">cuirassf.osd\GuardBack</Data>
@@ -91,6 +99,8 @@
             <Data name="GemHeartBackArch" target="GemHeart" local="true">cuirassf.osd\GemHeartBackArch</Data>
             <Data name="GemFireBackArch" target="GemFire" local="true">cuirassf.osd\GemFireBackArch</Data>
             <Data name="GemGlowBackArch" target="GemGlow" local="true">cuirassf.osd\GemGlowBackArch</Data>
+            <Data name="NebulaDriftBackArch" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftBackArch</Data>
+            <Data name="NebulaStarsBackArch" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsBackArch</Data>
             <Data name="TrainNetBackArch" target="TrainNet" local="true">cuirassf.osd\TrainNetBackArch</Data>
             <Data name="GuardBackArch" target="Guard" local="true">cuirassf.osd\GuardBackArch</Data>
         </Slider>
@@ -106,6 +116,8 @@
             <Data name="GemHeartBackValley_v2" target="GemHeart" local="true">cuirassf.osd\GemHeartBackValley_v2</Data>
             <Data name="GemFireBackValley_v2" target="GemFire" local="true">cuirassf.osd\GemFireBackValley_v2</Data>
             <Data name="GemGlowBackValley_v2" target="GemGlow" local="true">cuirassf.osd\GemGlowBackValley_v2</Data>
+            <Data name="NebulaDriftBackValley_v2" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftBackValley_v2</Data>
+            <Data name="NebulaStarsBackValley_v2" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsBackValley_v2</Data>
             <Data name="GuardBackValley_v2" target="Guard" local="true">cuirassf.osd\GuardBackValley_v2</Data>
         </Slider>
         <Slider name="BackWing_v2" invert="false" small="0" big="0">
@@ -130,6 +142,8 @@
             <Data name="GemHeartBelly" target="GemHeart" local="true">cuirassf.osd\GemHeartBelly</Data>
             <Data name="GemFireBelly" target="GemFire" local="true">cuirassf.osd\GemFireBelly</Data>
             <Data name="GemGlowBelly" target="GemGlow" local="true">cuirassf.osd\GemGlowBelly</Data>
+            <Data name="NebulaDriftBelly" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftBelly</Data>
+            <Data name="NebulaStarsBelly" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsBelly</Data>
             <Data name="TabardNetBelly" target="TabardNet" local="true">cuirassf.osd\TabardNetBelly</Data>
             <Data name="GuardBelly" target="Guard" local="true">cuirassf.osd\GuardBelly</Data>
         </Slider>
@@ -145,6 +159,8 @@
             <Data name="GemHeartBellyFrontUpFat_v2" target="GemHeart" local="true">cuirassf.osd\GemHeartBellyFrontUpFat_v2</Data>
             <Data name="GemFireBellyFrontUpFat_v2" target="GemFire" local="true">cuirassf.osd\GemFireBellyFrontUpFat_v2</Data>
             <Data name="GemGlowBellyFrontUpFat_v2" target="GemGlow" local="true">cuirassf.osd\GemGlowBellyFrontUpFat_v2</Data>
+            <Data name="NebulaDriftBellyFrontUpFat_v2" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftBellyFrontUpFat_v2</Data>
+            <Data name="NebulaStarsBellyFrontUpFat_v2" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsBellyFrontUpFat_v2</Data>
             <Data name="TabardNetBellyFrontUpFat_v2" target="TabardNet" local="true">cuirassf.osd\TabardNetBellyFrontUpFat_v2</Data>
             <Data name="GuardBellyFrontUpFat_v2" target="Guard" local="true">cuirassf.osd\GuardBellyFrontUpFat_v2</Data>
         </Slider>
@@ -155,6 +171,8 @@
             <Data name="TabardClothBellyFrontDownFat_v2" target="TabardCloth" local="true">cuirassf.osd\TabardClothBellyFrontDownFat_v2</Data>
             <Data name="CuirassEmbersBellyFrontDownFat_v2" target="CuirassEmbers" local="true">cuirassf.osd\CuirassEmbersBellyFrontDownFat_v2</Data>
             <Data name="TabardClothEmbersBellyFrontDownFat_v2" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersBellyFrontDownFat_v2</Data>
+            <Data name="NebulaDriftBellyFrontDownFat_v2" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftBellyFrontDownFat_v2</Data>
+            <Data name="NebulaStarsBellyFrontDownFat_v2" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsBellyFrontDownFat_v2</Data>
             <Data name="TabardNetBellyFrontDownFat_v2" target="TabardNet" local="true">cuirassf.osd\TabardNetBellyFrontDownFat_v2</Data>
             <Data name="GuardBellyFrontDownFat_v2" target="Guard" local="true">cuirassf.osd\GuardBellyFrontDownFat_v2</Data>
         </Slider>
@@ -173,6 +191,8 @@
             <Data name="TabardClothBellySideDownFat_v2" target="TabardCloth" local="true">cuirassf.osd\TabardClothBellySideDownFat_v2</Data>
             <Data name="CuirassEmbersBellySideDownFat_v2" target="CuirassEmbers" local="true">cuirassf.osd\CuirassEmbersBellySideDownFat_v2</Data>
             <Data name="TabardClothEmbersBellySideDownFat_v2" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersBellySideDownFat_v2</Data>
+            <Data name="NebulaDriftBellySideDownFat_v2" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftBellySideDownFat_v2</Data>
+            <Data name="NebulaStarsBellySideDownFat_v2" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsBellySideDownFat_v2</Data>
             <Data name="TabardNetBellySideDownFat_v2" target="TabardNet" local="true">cuirassf.osd\TabardNetBellySideDownFat_v2</Data>
             <Data name="TrainNetBellySideDownFat_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetBellySideDownFat_v2</Data>
             <Data name="GuardBellySideDownFat_v2" target="Guard" local="true">cuirassf.osd\GuardBellySideDownFat_v2</Data>
@@ -183,6 +203,8 @@
             <Data name="CuirassClothBellyUnder_v2" target="CuirassCloth" local="true">cuirassf.osd\CuirassClothBellyUnder_v2</Data>
             <Data name="TabardClothBellyUnder_v2" target="TabardCloth" local="true">cuirassf.osd\TabardClothBellyUnder_v2</Data>
             <Data name="TabardClothEmbersBellyUnder_v2" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersBellyUnder_v2</Data>
+            <Data name="NebulaDriftBellyUnder_v2" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftBellyUnder_v2</Data>
+            <Data name="NebulaStarsBellyUnder_v2" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsBellyUnder_v2</Data>
             <Data name="TabardNetBellyUnder_v2" target="TabardNet" local="true">cuirassf.osd\TabardNetBellyUnder_v2</Data>
             <Data name="GuardBellyUnder_v2" target="Guard" local="true">cuirassf.osd\GuardBellyUnder_v2</Data>
         </Slider>
@@ -198,6 +220,8 @@
             <Data name="GemHeartBigBelly" target="GemHeart" local="true">cuirassf.osd\GemHeartBigBelly</Data>
             <Data name="GemFireBigBelly" target="GemFire" local="true">cuirassf.osd\GemFireBigBelly</Data>
             <Data name="GemGlowBigBelly" target="GemGlow" local="true">cuirassf.osd\GemGlowBigBelly</Data>
+            <Data name="NebulaDriftBigBelly" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftBigBelly</Data>
+            <Data name="NebulaStarsBigBelly" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsBigBelly</Data>
             <Data name="TabardNetBigBelly" target="TabardNet" local="true">cuirassf.osd\TabardNetBigBelly</Data>
             <Data name="GuardBigBelly" target="Guard" local="true">cuirassf.osd\GuardBigBelly</Data>
         </Slider>
@@ -209,6 +233,8 @@
             <Data name="CuirassEmbersBigButt" target="CuirassEmbers" local="true">cuirassf.osd\CuirassEmbersBigButt</Data>
             <Data name="TabardClothEmbersBigButt" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersBigButt</Data>
             <Data name="SkinBigButt" target="Skin" local="true">cuirassf.osd\SkinBigButt</Data>
+            <Data name="NebulaDriftBigButt" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftBigButt</Data>
+            <Data name="NebulaStarsBigButt" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsBigButt</Data>
             <Data name="TabardNetBigButt" target="TabardNet" local="true">cuirassf.osd\TabardNetBigButt</Data>
             <Data name="TrainNetBigButt" target="TrainNet" local="true">cuirassf.osd\TrainNetBigButt</Data>
             <Data name="GuardBigButt" target="Guard" local="true">cuirassf.osd\GuardBigButt</Data>
@@ -225,6 +251,8 @@
             <Data name="GemHeartBigTorso" target="GemHeart" local="true">cuirassf.osd\GemHeartBigTorso</Data>
             <Data name="GemFireBigTorso" target="GemFire" local="true">cuirassf.osd\GemFireBigTorso</Data>
             <Data name="GemGlowBigTorso" target="GemGlow" local="true">cuirassf.osd\GemGlowBigTorso</Data>
+            <Data name="NebulaDriftBigTorso" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftBigTorso</Data>
+            <Data name="NebulaStarsBigTorso" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsBigTorso</Data>
             <Data name="TabardNetBigTorso" target="TabardNet" local="true">cuirassf.osd\TabardNetBigTorso</Data>
             <Data name="TrainNetBigTorso" target="TrainNet" local="true">cuirassf.osd\TrainNetBigTorso</Data>
             <Data name="GuardBigTorso" target="Guard" local="true">cuirassf.osd\GuardBigTorso</Data>
@@ -373,6 +401,8 @@
             <Data name="GemHeartBreastsSmall" target="GemHeart" local="true">cuirassf.osd\GemHeartBreastsSmall</Data>
             <Data name="GemFireBreastsSmall" target="GemFire" local="true">cuirassf.osd\GemFireBreastsSmall</Data>
             <Data name="GemGlowBreastsSmall" target="GemGlow" local="true">cuirassf.osd\GemGlowBreastsSmall</Data>
+            <Data name="NebulaDriftBreastsSmall" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftBreastsSmall</Data>
+            <Data name="NebulaStarsBreastsSmall" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsBreastsSmall</Data>
             <Data name="TabardNetBreastsSmall" target="TabardNet" local="true">cuirassf.osd\TabardNetBreastsSmall</Data>
             <Data name="GuardBreastsSmall" target="Guard" local="true">cuirassf.osd\GuardBreastsSmall</Data>
         </Slider>
@@ -388,6 +418,8 @@
             <Data name="GemHeartBreastsSmall2" target="GemHeart" local="true">cuirassf.osd\GemHeartBreastsSmall2</Data>
             <Data name="GemFireBreastsSmall2" target="GemFire" local="true">cuirassf.osd\GemFireBreastsSmall2</Data>
             <Data name="GemGlowBreastsSmall2" target="GemGlow" local="true">cuirassf.osd\GemGlowBreastsSmall2</Data>
+            <Data name="NebulaDriftBreastsSmall2" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftBreastsSmall2</Data>
+            <Data name="NebulaStarsBreastsSmall2" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsBreastsSmall2</Data>
             <Data name="TabardNetBreastsSmall2" target="TabardNet" local="true">cuirassf.osd\TabardNetBreastsSmall2</Data>
             <Data name="GuardBreastsSmall2" target="Guard" local="true">cuirassf.osd\GuardBreastsSmall2</Data>
         </Slider>
@@ -456,6 +488,8 @@
             <Data name="TabardClothEmbersButt" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersButt</Data>
             <Data name="SkinButt" target="Skin" local="true">cuirassf.osd\SkinButt</Data>
             <Data name="GemGlowButt" target="GemGlow" local="true">cuirassf.osd\GemGlowButt</Data>
+            <Data name="NebulaDriftButt" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftButt</Data>
+            <Data name="NebulaStarsButt" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsButt</Data>
             <Data name="TabardNetButt" target="TabardNet" local="true">cuirassf.osd\TabardNetButt</Data>
             <Data name="TrainNetButt" target="TrainNet" local="true">cuirassf.osd\TrainNetButt</Data>
             <Data name="GuardButt" target="Guard" local="true">cuirassf.osd\GuardButt</Data>
@@ -466,6 +500,8 @@
             <Data name="TabardClothButtSaggy_v2" target="TabardCloth" local="true">cuirassf.osd\TabardClothButtSaggy_v2</Data>
             <Data name="TabardClothEmbersButtSaggy_v2" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersButtSaggy_v2</Data>
             <Data name="SkinButtSaggy_v2" target="Skin" local="true">cuirassf.osd\SkinButtSaggy_v2</Data>
+            <Data name="NebulaDriftButtSaggy_v2" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftButtSaggy_v2</Data>
+            <Data name="NebulaStarsButtSaggy_v2" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsButtSaggy_v2</Data>
             <Data name="TabardNetButtSaggy_v2" target="TabardNet" local="true">cuirassf.osd\TabardNetButtSaggy_v2</Data>
             <Data name="TrainNetButtSaggy_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetButtSaggy_v2</Data>
             <Data name="GuardButtSaggy_v2" target="Guard" local="true">cuirassf.osd\GuardButtSaggy_v2</Data>
@@ -482,6 +518,8 @@
             <Data name="GemHeartButtClassic" target="GemHeart" local="true">cuirassf.osd\GemHeartButtClassic</Data>
             <Data name="GemFireButtClassic" target="GemFire" local="true">cuirassf.osd\GemFireButtClassic</Data>
             <Data name="GemGlowButtClassic" target="GemGlow" local="true">cuirassf.osd\GemGlowButtClassic</Data>
+            <Data name="NebulaDriftButtClassic" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftButtClassic</Data>
+            <Data name="NebulaStarsButtClassic" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsButtClassic</Data>
             <Data name="TabardNetButtClassic" target="TabardNet" local="true">cuirassf.osd\TabardNetButtClassic</Data>
             <Data name="TrainNetButtClassic" target="TrainNet" local="true">cuirassf.osd\TrainNetButtClassic</Data>
             <Data name="GuardButtClassic" target="Guard" local="true">cuirassf.osd\GuardButtClassic</Data>
@@ -494,6 +532,8 @@
             <Data name="CuirassEmbersButtCrack" target="CuirassEmbers" local="true">cuirassf.osd\CuirassEmbersButtCrack</Data>
             <Data name="TabardClothEmbersButtCrack" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersButtCrack</Data>
             <Data name="SkinButtCrack" target="Skin" local="true">cuirassf.osd\SkinButtCrack</Data>
+            <Data name="NebulaDriftButtCrack" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftButtCrack</Data>
+            <Data name="NebulaStarsButtCrack" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsButtCrack</Data>
             <Data name="TrainNetButtCrack" target="TrainNet" local="true">cuirassf.osd\TrainNetButtCrack</Data>
             <Data name="GuardButtCrack" target="Guard" local="true">cuirassf.osd\GuardButtCrack</Data>
         </Slider>
@@ -509,6 +549,8 @@
             <Data name="GemHeartButtShape2" target="GemHeart" local="true">cuirassf.osd\GemHeartButtShape2</Data>
             <Data name="GemFireButtShape2" target="GemFire" local="true">cuirassf.osd\GemFireButtShape2</Data>
             <Data name="GemGlowButtShape2" target="GemGlow" local="true">cuirassf.osd\GemGlowButtShape2</Data>
+            <Data name="NebulaDriftButtShape2" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftButtShape2</Data>
+            <Data name="NebulaStarsButtShape2" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsButtShape2</Data>
             <Data name="TabardNetButtShape2" target="TabardNet" local="true">cuirassf.osd\TabardNetButtShape2</Data>
             <Data name="TrainNetButtShape2" target="TrainNet" local="true">cuirassf.osd\TrainNetButtShape2</Data>
             <Data name="GuardButtShape2" target="Guard" local="true">cuirassf.osd\GuardButtShape2</Data>
@@ -522,6 +564,8 @@
             <Data name="TabardClothEmbersButtSmall" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersButtSmall</Data>
             <Data name="SkinButtSmall" target="Skin" local="true">cuirassf.osd\SkinButtSmall</Data>
             <Data name="GemGlowButtSmall" target="GemGlow" local="true">cuirassf.osd\GemGlowButtSmall</Data>
+            <Data name="NebulaDriftButtSmall" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftButtSmall</Data>
+            <Data name="NebulaStarsButtSmall" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsButtSmall</Data>
             <Data name="TabardNetButtSmall" target="TabardNet" local="true">cuirassf.osd\TabardNetButtSmall</Data>
             <Data name="TrainNetButtSmall" target="TrainNet" local="true">cuirassf.osd\TrainNetButtSmall</Data>
             <Data name="GuardButtSmall" target="Guard" local="true">cuirassf.osd\GuardButtSmall</Data>
@@ -533,6 +577,8 @@
             <Data name="TabardClothButtDimples" target="TabardCloth" local="true">cuirassf.osd\TabardClothButtDimples</Data>
             <Data name="CuirassEmbersButtDimples" target="CuirassEmbers" local="true">cuirassf.osd\CuirassEmbersButtDimples</Data>
             <Data name="TabardClothEmbersButtDimples" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersButtDimples</Data>
+            <Data name="NebulaDriftButtDimples" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftButtDimples</Data>
+            <Data name="NebulaStarsButtDimples" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsButtDimples</Data>
             <Data name="TrainNetButtDimples" target="TrainNet" local="true">cuirassf.osd\TrainNetButtDimples</Data>
             <Data name="GuardButtDimples" target="Guard" local="true">cuirassf.osd\GuardButtDimples</Data>
         </Slider>
@@ -550,6 +596,8 @@
             <Data name="CuirassEmbersButtPressed_v2" target="CuirassEmbers" local="true">cuirassf.osd\CuirassEmbersButtPressed_v2</Data>
             <Data name="TabardClothEmbersButtPressed_v2" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersButtPressed_v2</Data>
             <Data name="SkinButtPressed_v2" target="Skin" local="true">cuirassf.osd\SkinButtPressed_v2</Data>
+            <Data name="NebulaDriftButtPressed_v2" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftButtPressed_v2</Data>
+            <Data name="NebulaStarsButtPressed_v2" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsButtPressed_v2</Data>
             <Data name="TabardNetButtPressed_v2" target="TabardNet" local="true">cuirassf.osd\TabardNetButtPressed_v2</Data>
             <Data name="TrainNetButtPressed_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetButtPressed_v2</Data>
             <Data name="GuardButtPressed_v2" target="Guard" local="true">cuirassf.osd\GuardButtPressed_v2</Data>
@@ -560,6 +608,8 @@
             <Data name="TabardClothButtNarrow_v2" target="TabardCloth" local="true">cuirassf.osd\TabardClothButtNarrow_v2</Data>
             <Data name="TabardClothEmbersButtNarrow_v2" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersButtNarrow_v2</Data>
             <Data name="SkinButtNarrow_v2" target="Skin" local="true">cuirassf.osd\SkinButtNarrow_v2</Data>
+            <Data name="NebulaDriftButtNarrow_v2" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftButtNarrow_v2</Data>
+            <Data name="NebulaStarsButtNarrow_v2" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsButtNarrow_v2</Data>
             <Data name="TabardNetButtNarrow_v2" target="TabardNet" local="true">cuirassf.osd\TabardNetButtNarrow_v2</Data>
             <Data name="TrainNetButtNarrow_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetButtNarrow_v2</Data>
             <Data name="GuardButtNarrow_v2" target="Guard" local="true">cuirassf.osd\GuardButtNarrow_v2</Data>
@@ -588,6 +638,8 @@
             <Data name="GemHeartChestDepth" target="GemHeart" local="true">cuirassf.osd\GemHeartChestDepth</Data>
             <Data name="GemFireChestDepth" target="GemFire" local="true">cuirassf.osd\GemFireChestDepth</Data>
             <Data name="GemGlowChestDepth" target="GemGlow" local="true">cuirassf.osd\GemGlowChestDepth</Data>
+            <Data name="NebulaDriftChestDepth" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftChestDepth</Data>
+            <Data name="NebulaStarsChestDepth" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsChestDepth</Data>
             <Data name="TabardNetChestDepth" target="TabardNet" local="true">cuirassf.osd\TabardNetChestDepth</Data>
             <Data name="GuardChestDepth" target="Guard" local="true">cuirassf.osd\GuardChestDepth</Data>
         </Slider>
@@ -603,6 +655,8 @@
             <Data name="GemHeartChestWidth" target="GemHeart" local="true">cuirassf.osd\GemHeartChestWidth</Data>
             <Data name="GemFireChestWidth" target="GemFire" local="true">cuirassf.osd\GemFireChestWidth</Data>
             <Data name="GemGlowChestWidth" target="GemGlow" local="true">cuirassf.osd\GemGlowChestWidth</Data>
+            <Data name="NebulaDriftChestWidth" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftChestWidth</Data>
+            <Data name="NebulaStarsChestWidth" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsChestWidth</Data>
             <Data name="TabardNetChestWidth" target="TabardNet" local="true">cuirassf.osd\TabardNetChestWidth</Data>
             <Data name="TrainNetChestWidth" target="TrainNet" local="true">cuirassf.osd\TrainNetChestWidth</Data>
             <Data name="GuardChestWidth" target="Guard" local="true">cuirassf.osd\GuardChestWidth</Data>
@@ -614,6 +668,8 @@
             <Data name="CuirassEmbersChubbyArms" target="CuirassEmbers" local="true">cuirassf.osd\CuirassEmbersChubbyArms</Data>
             <Data name="TabardClothEmbersChubbyArms" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersChubbyArms</Data>
             <Data name="SkinChubbyArms" target="Skin" local="true">cuirassf.osd\SkinChubbyArms</Data>
+            <Data name="NebulaDriftChubbyArms" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftChubbyArms</Data>
+            <Data name="NebulaStarsChubbyArms" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsChubbyArms</Data>
             <Data name="TabardNetChubbyArms" target="TabardNet" local="true">cuirassf.osd\TabardNetChubbyArms</Data>
             <Data name="TrainNetChubbyArms" target="TrainNet" local="true">cuirassf.osd\TrainNetChubbyArms</Data>
         </Slider>
@@ -629,6 +685,8 @@
             <Data name="GemHeartChubbyButt" target="GemHeart" local="true">cuirassf.osd\GemHeartChubbyButt</Data>
             <Data name="GemFireChubbyButt" target="GemFire" local="true">cuirassf.osd\GemFireChubbyButt</Data>
             <Data name="GemGlowChubbyButt" target="GemGlow" local="true">cuirassf.osd\GemGlowChubbyButt</Data>
+            <Data name="NebulaDriftChubbyButt" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftChubbyButt</Data>
+            <Data name="NebulaStarsChubbyButt" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsChubbyButt</Data>
             <Data name="TabardNetChubbyButt" target="TabardNet" local="true">cuirassf.osd\TabardNetChubbyButt</Data>
             <Data name="TrainNetChubbyButt" target="TrainNet" local="true">cuirassf.osd\TrainNetChubbyButt</Data>
             <Data name="GuardChubbyButt" target="Guard" local="true">cuirassf.osd\GuardChubbyButt</Data>
@@ -641,6 +699,8 @@
             <Data name="CuirassEmbersChubbyLegs" target="CuirassEmbers" local="true">cuirassf.osd\CuirassEmbersChubbyLegs</Data>
             <Data name="TabardClothEmbersChubbyLegs" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersChubbyLegs</Data>
             <Data name="SkinChubbyLegs" target="Skin" local="true">cuirassf.osd\SkinChubbyLegs</Data>
+            <Data name="NebulaDriftChubbyLegs" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftChubbyLegs</Data>
+            <Data name="NebulaStarsChubbyLegs" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsChubbyLegs</Data>
             <Data name="TabardNetChubbyLegs" target="TabardNet" local="true">cuirassf.osd\TabardNetChubbyLegs</Data>
             <Data name="TrainNetChubbyLegs" target="TrainNet" local="true">cuirassf.osd\TrainNetChubbyLegs</Data>
             <Data name="GuardChubbyLegs" target="Guard" local="true">cuirassf.osd\GuardChubbyLegs</Data>
@@ -657,6 +717,8 @@
             <Data name="GemHeartChubbyWaist" target="GemHeart" local="true">cuirassf.osd\GemHeartChubbyWaist</Data>
             <Data name="GemFireChubbyWaist" target="GemFire" local="true">cuirassf.osd\GemFireChubbyWaist</Data>
             <Data name="GemGlowChubbyWaist" target="GemGlow" local="true">cuirassf.osd\GemGlowChubbyWaist</Data>
+            <Data name="NebulaDriftChubbyWaist" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftChubbyWaist</Data>
+            <Data name="NebulaStarsChubbyWaist" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsChubbyWaist</Data>
             <Data name="TabardNetChubbyWaist" target="TabardNet" local="true">cuirassf.osd\TabardNetChubbyWaist</Data>
             <Data name="TrainNetChubbyWaist" target="TrainNet" local="true">cuirassf.osd\TrainNetChubbyWaist</Data>
             <Data name="GuardChubbyWaist" target="Guard" local="true">cuirassf.osd\GuardChubbyWaist</Data>
@@ -669,6 +731,8 @@
             <Data name="CuirassEmbersCrotchBack" target="CuirassEmbers" local="true">cuirassf.osd\CuirassEmbersCrotchBack</Data>
             <Data name="TabardClothEmbersCrotchBack" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersCrotchBack</Data>
             <Data name="SkinCrotchBack" target="Skin" local="true">cuirassf.osd\SkinCrotchBack</Data>
+            <Data name="NebulaDriftCrotchBack" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftCrotchBack</Data>
+            <Data name="NebulaStarsCrotchBack" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsCrotchBack</Data>
             <Data name="TabardNetCrotchBack" target="TabardNet" local="true">cuirassf.osd\TabardNetCrotchBack</Data>
             <Data name="TrainNetCrotchBack" target="TrainNet" local="true">cuirassf.osd\TrainNetCrotchBack</Data>
             <Data name="GuardCrotchBack" target="Guard" local="true">cuirassf.osd\GuardCrotchBack</Data>
@@ -694,6 +758,8 @@
             <Data name="TabardClothForearmSize" target="TabardCloth" local="true">cuirassf.osd\TabardClothForearmSize</Data>
             <Data name="TabardClothEmbersForearmSize" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersForearmSize</Data>
             <Data name="SkinForearmSize" target="Skin" local="true">cuirassf.osd\SkinForearmSize</Data>
+            <Data name="NebulaDriftForearmSize" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftForearmSize</Data>
+            <Data name="NebulaStarsForearmSize" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsForearmSize</Data>
             <Data name="TabardNetForearmSize" target="TabardNet" local="true">cuirassf.osd\TabardNetForearmSize</Data>
             <Data name="TrainNetForearmSize" target="TrainNet" local="true">cuirassf.osd\TrainNetForearmSize</Data>
         </Slider>
@@ -704,6 +770,8 @@
             <Data name="TabardClothGroin" target="TabardCloth" local="true">cuirassf.osd\TabardClothGroin</Data>
             <Data name="TabardClothEmbersGroin" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersGroin</Data>
             <Data name="SkinGroin" target="Skin" local="true">cuirassf.osd\SkinGroin</Data>
+            <Data name="NebulaDriftGroin" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftGroin</Data>
+            <Data name="NebulaStarsGroin" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsGroin</Data>
             <Data name="TabardNetGroin" target="TabardNet" local="true">cuirassf.osd\TabardNetGroin</Data>
             <Data name="GuardGroin" target="Guard" local="true">cuirassf.osd\GuardGroin</Data>
         </Slider>
@@ -715,6 +783,8 @@
             <Data name="CuirassEmbersHipBone" target="CuirassEmbers" local="true">cuirassf.osd\CuirassEmbersHipBone</Data>
             <Data name="TabardClothEmbersHipBone" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersHipBone</Data>
             <Data name="SkinHipBone" target="Skin" local="true">cuirassf.osd\SkinHipBone</Data>
+            <Data name="NebulaDriftHipBone" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftHipBone</Data>
+            <Data name="NebulaStarsHipBone" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsHipBone</Data>
             <Data name="TabardNetHipBone" target="TabardNet" local="true">cuirassf.osd\TabardNetHipBone</Data>
             <Data name="TrainNetHipBone" target="TrainNet" local="true">cuirassf.osd\TrainNetHipBone</Data>
             <Data name="GuardHipBone" target="Guard" local="true">cuirassf.osd\GuardHipBone</Data>
@@ -731,6 +801,8 @@
             <Data name="GemHeartHipForward" target="GemHeart" local="true">cuirassf.osd\GemHeartHipForward</Data>
             <Data name="GemFireHipForward" target="GemFire" local="true">cuirassf.osd\GemFireHipForward</Data>
             <Data name="GemGlowHipForward" target="GemGlow" local="true">cuirassf.osd\GemGlowHipForward</Data>
+            <Data name="NebulaDriftHipForward" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftHipForward</Data>
+            <Data name="NebulaStarsHipForward" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsHipForward</Data>
             <Data name="TabardNetHipForward" target="TabardNet" local="true">cuirassf.osd\TabardNetHipForward</Data>
             <Data name="TrainNetHipForward" target="TrainNet" local="true">cuirassf.osd\TrainNetHipForward</Data>
             <Data name="GuardHipForward" target="Guard" local="true">cuirassf.osd\GuardHipForward</Data>
@@ -744,6 +816,8 @@
             <Data name="TabardClothEmbersHips" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersHips</Data>
             <Data name="SkinHips" target="Skin" local="true">cuirassf.osd\SkinHips</Data>
             <Data name="GemGlowHips" target="GemGlow" local="true">cuirassf.osd\GemGlowHips</Data>
+            <Data name="NebulaDriftHips" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftHips</Data>
+            <Data name="NebulaStarsHips" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsHips</Data>
             <Data name="TabardNetHips" target="TabardNet" local="true">cuirassf.osd\TabardNetHips</Data>
             <Data name="TrainNetHips" target="TrainNet" local="true">cuirassf.osd\TrainNetHips</Data>
             <Data name="GuardHips" target="Guard" local="true">cuirassf.osd\GuardHips</Data>
@@ -757,6 +831,8 @@
             <Data name="TabardClothEmbersHipUpperWidth" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersHipUpperWidth</Data>
             <Data name="SkinHipUpperWidth" target="Skin" local="true">cuirassf.osd\SkinHipUpperWidth</Data>
             <Data name="GemGlowHipUpperWidth" target="GemGlow" local="true">cuirassf.osd\GemGlowHipUpperWidth</Data>
+            <Data name="NebulaDriftHipUpperWidth" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftHipUpperWidth</Data>
+            <Data name="NebulaStarsHipUpperWidth" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsHipUpperWidth</Data>
             <Data name="TabardNetHipUpperWidth" target="TabardNet" local="true">cuirassf.osd\TabardNetHipUpperWidth</Data>
             <Data name="TrainNetHipUpperWidth" target="TrainNet" local="true">cuirassf.osd\TrainNetHipUpperWidth</Data>
             <Data name="GuardHipUpperWidth" target="Guard" local="true">cuirassf.osd\GuardHipUpperWidth</Data>
@@ -769,6 +845,8 @@
             <Data name="CuirassEmbersHipCarved" target="CuirassEmbers" local="true">cuirassf.osd\CuirassEmbersHipCarved</Data>
             <Data name="TabardClothEmbersHipCarved" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersHipCarved</Data>
             <Data name="SkinHipCarved" target="Skin" local="true">cuirassf.osd\SkinHipCarved</Data>
+            <Data name="NebulaDriftHipCarved" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftHipCarved</Data>
+            <Data name="NebulaStarsHipCarved" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsHipCarved</Data>
             <Data name="TabardNetHipCarved" target="TabardNet" local="true">cuirassf.osd\TabardNetHipCarved</Data>
             <Data name="GuardHipCarved" target="Guard" local="true">cuirassf.osd\GuardHipCarved</Data>
         </Slider>
@@ -780,6 +858,8 @@
             <Data name="CuirassEmbersHipNarrow_v2" target="CuirassEmbers" local="true">cuirassf.osd\CuirassEmbersHipNarrow_v2</Data>
             <Data name="TabardClothEmbersHipNarrow_v2" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersHipNarrow_v2</Data>
             <Data name="SkinHipNarrow_v2" target="Skin" local="true">cuirassf.osd\SkinHipNarrow_v2</Data>
+            <Data name="NebulaDriftHipNarrow_v2" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftHipNarrow_v2</Data>
+            <Data name="NebulaStarsHipNarrow_v2" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsHipNarrow_v2</Data>
             <Data name="TabardNetHipNarrow_v2" target="TabardNet" local="true">cuirassf.osd\TabardNetHipNarrow_v2</Data>
             <Data name="TrainNetHipNarrow_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetHipNarrow_v2</Data>
             <Data name="GuardHipNarrow_v2" target="Guard" local="true">cuirassf.osd\GuardHipNarrow_v2</Data>
@@ -810,6 +890,8 @@
             <Data name="TabardClothLegsThin" target="TabardCloth" local="true">cuirassf.osd\TabardClothLegsThin</Data>
             <Data name="TabardClothEmbersLegsThin" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersLegsThin</Data>
             <Data name="SkinLegsThin" target="Skin" local="true">cuirassf.osd\SkinLegsThin</Data>
+            <Data name="NebulaDriftLegsThin" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftLegsThin</Data>
+            <Data name="NebulaStarsLegsThin" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsLegsThin</Data>
             <Data name="TabardNetLegsThin" target="TabardNet" local="true">cuirassf.osd\TabardNetLegsThin</Data>
             <Data name="TrainNetLegsThin" target="TrainNet" local="true">cuirassf.osd\TrainNetLegsThin</Data>
             <Data name="GuardLegsThin" target="Guard" local="true">cuirassf.osd\GuardLegsThin</Data>
@@ -826,6 +908,8 @@
             <Data name="GemHeartMuscleAbs" target="GemHeart" local="true">cuirassf.osd\GemHeartMuscleAbs</Data>
             <Data name="GemFireMuscleAbs" target="GemFire" local="true">cuirassf.osd\GemFireMuscleAbs</Data>
             <Data name="GemGlowMuscleAbs" target="GemGlow" local="true">cuirassf.osd\GemGlowMuscleAbs</Data>
+            <Data name="NebulaDriftMuscleAbs" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftMuscleAbs</Data>
+            <Data name="NebulaStarsMuscleAbs" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsMuscleAbs</Data>
             <Data name="TabardNetMuscleAbs" target="TabardNet" local="true">cuirassf.osd\TabardNetMuscleAbs</Data>
             <Data name="GuardMuscleAbs" target="Guard" local="true">cuirassf.osd\GuardMuscleAbs</Data>
         </Slider>
@@ -840,6 +924,8 @@
             <Data name="GemHeartMuscleArms" target="GemHeart" local="true">cuirassf.osd\GemHeartMuscleArms</Data>
             <Data name="GemFireMuscleArms" target="GemFire" local="true">cuirassf.osd\GemFireMuscleArms</Data>
             <Data name="GemGlowMuscleArms" target="GemGlow" local="true">cuirassf.osd\GemGlowMuscleArms</Data>
+            <Data name="NebulaDriftMuscleArms" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftMuscleArms</Data>
+            <Data name="NebulaStarsMuscleArms" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsMuscleArms</Data>
             <Data name="TabardNetMuscleArms" target="TabardNet" local="true">cuirassf.osd\TabardNetMuscleArms</Data>
             <Data name="TrainNetMuscleArms" target="TrainNet" local="true">cuirassf.osd\TrainNetMuscleArms</Data>
         </Slider>
@@ -849,6 +935,8 @@
             <Data name="TabardClothMuscleButt" target="TabardCloth" local="true">cuirassf.osd\TabardClothMuscleButt</Data>
             <Data name="TabardClothEmbersMuscleButt" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersMuscleButt</Data>
             <Data name="SkinMuscleButt" target="Skin" local="true">cuirassf.osd\SkinMuscleButt</Data>
+            <Data name="NebulaDriftMuscleButt" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftMuscleButt</Data>
+            <Data name="NebulaStarsMuscleButt" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsMuscleButt</Data>
             <Data name="TabardNetMuscleButt" target="TabardNet" local="true">cuirassf.osd\TabardNetMuscleButt</Data>
             <Data name="TrainNetMuscleButt" target="TrainNet" local="true">cuirassf.osd\TrainNetMuscleButt</Data>
             <Data name="GuardMuscleButt" target="Guard" local="true">cuirassf.osd\GuardMuscleButt</Data>
@@ -859,6 +947,8 @@
             <Data name="TabardClothMuscleLegs" target="TabardCloth" local="true">cuirassf.osd\TabardClothMuscleLegs</Data>
             <Data name="TabardClothEmbersMuscleLegs" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersMuscleLegs</Data>
             <Data name="SkinMuscleLegs" target="Skin" local="true">cuirassf.osd\SkinMuscleLegs</Data>
+            <Data name="NebulaDriftMuscleLegs" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftMuscleLegs</Data>
+            <Data name="NebulaStarsMuscleLegs" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsMuscleLegs</Data>
             <Data name="TabardNetMuscleLegs" target="TabardNet" local="true">cuirassf.osd\TabardNetMuscleLegs</Data>
             <Data name="TrainNetMuscleLegs" target="TrainNet" local="true">cuirassf.osd\TrainNetMuscleLegs</Data>
             <Data name="GuardMuscleLegs" target="Guard" local="true">cuirassf.osd\GuardMuscleLegs</Data>
@@ -884,6 +974,8 @@
             <Data name="GemHeartMuscleBack_v2" target="GemHeart" local="true">cuirassf.osd\GemHeartMuscleBack_v2</Data>
             <Data name="GemFireMuscleBack_v2" target="GemFire" local="true">cuirassf.osd\GemFireMuscleBack_v2</Data>
             <Data name="GemGlowMuscleBack_v2" target="GemGlow" local="true">cuirassf.osd\GemGlowMuscleBack_v2</Data>
+            <Data name="NebulaDriftMuscleBack_v2" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftMuscleBack_v2</Data>
+            <Data name="NebulaStarsMuscleBack_v2" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsMuscleBack_v2</Data>
             <Data name="TabardNetMuscleBack_v2" target="TabardNet" local="true">cuirassf.osd\TabardNetMuscleBack_v2</Data>
             <Data name="TrainNetMuscleBack_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetMuscleBack_v2</Data>
             <Data name="GuardMuscleBack_v2" target="Guard" local="true">cuirassf.osd\GuardMuscleBack_v2</Data>
@@ -900,6 +992,8 @@
             <Data name="GemHeartMuscleMoreAbs_v2" target="GemHeart" local="true">cuirassf.osd\GemHeartMuscleMoreAbs_v2</Data>
             <Data name="GemFireMuscleMoreAbs_v2" target="GemFire" local="true">cuirassf.osd\GemFireMuscleMoreAbs_v2</Data>
             <Data name="GemGlowMuscleMoreAbs_v2" target="GemGlow" local="true">cuirassf.osd\GemGlowMuscleMoreAbs_v2</Data>
+            <Data name="NebulaDriftMuscleMoreAbs_v2" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftMuscleMoreAbs_v2</Data>
+            <Data name="NebulaStarsMuscleMoreAbs_v2" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsMuscleMoreAbs_v2</Data>
             <Data name="TabardNetMuscleMoreAbs_v2" target="TabardNet" local="true">cuirassf.osd\TabardNetMuscleMoreAbs_v2</Data>
             <Data name="TrainNetMuscleMoreAbs_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetMuscleMoreAbs_v2</Data>
             <Data name="GuardMuscleMoreAbs_v2" target="Guard" local="true">cuirassf.osd\GuardMuscleMoreAbs_v2</Data>
@@ -915,6 +1009,8 @@
             <Data name="GemHeartMuscleMoreArms_v2" target="GemHeart" local="true">cuirassf.osd\GemHeartMuscleMoreArms_v2</Data>
             <Data name="GemFireMuscleMoreArms_v2" target="GemFire" local="true">cuirassf.osd\GemFireMuscleMoreArms_v2</Data>
             <Data name="GemGlowMuscleMoreArms_v2" target="GemGlow" local="true">cuirassf.osd\GemGlowMuscleMoreArms_v2</Data>
+            <Data name="NebulaDriftMuscleMoreArms_v2" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftMuscleMoreArms_v2</Data>
+            <Data name="NebulaStarsMuscleMoreArms_v2" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsMuscleMoreArms_v2</Data>
             <Data name="TabardNetMuscleMoreArms_v2" target="TabardNet" local="true">cuirassf.osd\TabardNetMuscleMoreArms_v2</Data>
             <Data name="TrainNetMuscleMoreArms_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetMuscleMoreArms_v2</Data>
         </Slider>
@@ -926,6 +1022,8 @@
             <Data name="CuirassEmbersMuscleMoreLegs_v2" target="CuirassEmbers" local="true">cuirassf.osd\CuirassEmbersMuscleMoreLegs_v2</Data>
             <Data name="TabardClothEmbersMuscleMoreLegs_v2" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersMuscleMoreLegs_v2</Data>
             <Data name="SkinMuscleMoreLegs_v2" target="Skin" local="true">cuirassf.osd\SkinMuscleMoreLegs_v2</Data>
+            <Data name="NebulaDriftMuscleMoreLegs_v2" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftMuscleMoreLegs_v2</Data>
+            <Data name="NebulaStarsMuscleMoreLegs_v2" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsMuscleMoreLegs_v2</Data>
             <Data name="TabardNetMuscleMoreLegs_v2" target="TabardNet" local="true">cuirassf.osd\TabardNetMuscleMoreLegs_v2</Data>
             <Data name="TrainNetMuscleMoreLegs_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetMuscleMoreLegs_v2</Data>
             <Data name="GuardMuscleMoreLegs_v2" target="Guard" local="true">cuirassf.osd\GuardMuscleMoreLegs_v2</Data>
@@ -1053,6 +1151,8 @@
             <Data name="GemHeartPregnancyBelly" target="GemHeart" local="true">cuirassf.osd\GemHeartPregnancyBelly</Data>
             <Data name="GemFirePregnancyBelly" target="GemFire" local="true">cuirassf.osd\GemFirePregnancyBelly</Data>
             <Data name="GemGlowPregnancyBelly" target="GemGlow" local="true">cuirassf.osd\GemGlowPregnancyBelly</Data>
+            <Data name="NebulaDriftPregnancyBelly" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftPregnancyBelly</Data>
+            <Data name="NebulaStarsPregnancyBelly" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsPregnancyBelly</Data>
             <Data name="TabardNetPregnancyBelly" target="TabardNet" local="true">cuirassf.osd\TabardNetPregnancyBelly</Data>
             <Data name="TrainNetPregnancyBelly" target="TrainNet" local="true">cuirassf.osd\TrainNetPregnancyBelly</Data>
             <Data name="GuardPregnancyBelly" target="Guard" local="true">cuirassf.osd\GuardPregnancyBelly</Data>
@@ -1094,6 +1194,8 @@
             <Data name="CuirassEmbersRoundAss" target="CuirassEmbers" local="true">cuirassf.osd\CuirassEmbersRoundAss</Data>
             <Data name="TabardClothEmbersRoundAss" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersRoundAss</Data>
             <Data name="SkinRoundAss" target="Skin" local="true">cuirassf.osd\SkinRoundAss</Data>
+            <Data name="NebulaDriftRoundAss" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftRoundAss</Data>
+            <Data name="NebulaStarsRoundAss" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsRoundAss</Data>
             <Data name="TabardNetRoundAss" target="TabardNet" local="true">cuirassf.osd\TabardNetRoundAss</Data>
             <Data name="TrainNetRoundAss" target="TrainNet" local="true">cuirassf.osd\TrainNetRoundAss</Data>
             <Data name="GuardRoundAss" target="Guard" local="true">cuirassf.osd\GuardRoundAss</Data>
@@ -1124,6 +1226,8 @@
             <Data name="GemHeartShoulderWidth" target="GemHeart" local="true">cuirassf.osd\GemHeartShoulderWidth</Data>
             <Data name="GemFireShoulderWidth" target="GemFire" local="true">cuirassf.osd\GemFireShoulderWidth</Data>
             <Data name="GemGlowShoulderWidth" target="GemGlow" local="true">cuirassf.osd\GemGlowShoulderWidth</Data>
+            <Data name="NebulaDriftShoulderWidth" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftShoulderWidth</Data>
+            <Data name="NebulaStarsShoulderWidth" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsShoulderWidth</Data>
             <Data name="TabardNetShoulderWidth" target="TabardNet" local="true">cuirassf.osd\TabardNetShoulderWidth</Data>
             <Data name="TrainNetShoulderWidth" target="TrainNet" local="true">cuirassf.osd\TrainNetShoulderWidth</Data>
         </Slider>
@@ -1135,6 +1239,8 @@
             <Data name="CuirassEmbersSlimThighs" target="CuirassEmbers" local="true">cuirassf.osd\CuirassEmbersSlimThighs</Data>
             <Data name="TabardClothEmbersSlimThighs" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersSlimThighs</Data>
             <Data name="SkinSlimThighs" target="Skin" local="true">cuirassf.osd\SkinSlimThighs</Data>
+            <Data name="NebulaDriftSlimThighs" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftSlimThighs</Data>
+            <Data name="NebulaStarsSlimThighs" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsSlimThighs</Data>
             <Data name="TabardNetSlimThighs" target="TabardNet" local="true">cuirassf.osd\TabardNetSlimThighs</Data>
             <Data name="TrainNetSlimThighs" target="TrainNet" local="true">cuirassf.osd\TrainNetSlimThighs</Data>
             <Data name="GuardSlimThighs" target="Guard" local="true">cuirassf.osd\GuardSlimThighs</Data>
@@ -1165,6 +1271,8 @@
             <Data name="TabardClothThighs" target="TabardCloth" local="true">cuirassf.osd\TabardClothThighs</Data>
             <Data name="TabardClothEmbersThighs" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersThighs</Data>
             <Data name="SkinThighs" target="Skin" local="true">cuirassf.osd\SkinThighs</Data>
+            <Data name="NebulaDriftThighs" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftThighs</Data>
+            <Data name="NebulaStarsThighs" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsThighs</Data>
             <Data name="TabardNetThighs" target="TabardNet" local="true">cuirassf.osd\TabardNetThighs</Data>
             <Data name="TrainNetThighs" target="TrainNet" local="true">cuirassf.osd\TrainNetThighs</Data>
             <Data name="GuardThighs" target="Guard" local="true">cuirassf.osd\GuardThighs</Data>
@@ -1175,6 +1283,8 @@
             <Data name="TabardClothThighOutsideThicc_v2" target="TabardCloth" local="true">cuirassf.osd\TabardClothThighOutsideThicc_v2</Data>
             <Data name="TabardClothEmbersThighOutsideThicc_v2" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersThighOutsideThicc_v2</Data>
             <Data name="SkinThighOutsideThicc_v2" target="Skin" local="true">cuirassf.osd\SkinThighOutsideThicc_v2</Data>
+            <Data name="NebulaDriftThighOutsideThicc_v2" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftThighOutsideThicc_v2</Data>
+            <Data name="NebulaStarsThighOutsideThicc_v2" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsThighOutsideThicc_v2</Data>
             <Data name="TabardNetThighOutsideThicc_v2" target="TabardNet" local="true">cuirassf.osd\TabardNetThighOutsideThicc_v2</Data>
             <Data name="TrainNetThighOutsideThicc_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetThighOutsideThicc_v2</Data>
             <Data name="GuardThighOutsideThicc_v2" target="Guard" local="true">cuirassf.osd\GuardThighOutsideThicc_v2</Data>
@@ -1192,6 +1302,8 @@
             <Data name="TabardClothThighFBThicc_v2" target="TabardCloth" local="true">cuirassf.osd\TabardClothThighFBThicc_v2</Data>
             <Data name="TabardClothEmbersThighFBThicc_v2" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersThighFBThicc_v2</Data>
             <Data name="SkinThighFBThicc_v2" target="Skin" local="true">cuirassf.osd\SkinThighFBThicc_v2</Data>
+            <Data name="NebulaDriftThighFBThicc_v2" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftThighFBThicc_v2</Data>
+            <Data name="NebulaStarsThighFBThicc_v2" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsThighFBThicc_v2</Data>
             <Data name="TabardNetThighFBThicc_v2" target="TabardNet" local="true">cuirassf.osd\TabardNetThighFBThicc_v2</Data>
             <Data name="GuardThighFBThicc_v2" target="Guard" local="true">cuirassf.osd\GuardThighFBThicc_v2</Data>
         </Slider>
@@ -1203,6 +1315,8 @@
             <Data name="CuirassEmbersLegSpread_v2" target="CuirassEmbers" local="true">cuirassf.osd\CuirassEmbersLegSpread_v2</Data>
             <Data name="TabardClothEmbersLegSpread_v2" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersLegSpread_v2</Data>
             <Data name="SkinLegSpread_v2" target="Skin" local="true">cuirassf.osd\SkinLegSpread_v2</Data>
+            <Data name="NebulaDriftLegSpread_v2" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftLegSpread_v2</Data>
+            <Data name="NebulaStarsLegSpread_v2" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsLegSpread_v2</Data>
             <Data name="TabardNetLegSpread_v2" target="TabardNet" local="true">cuirassf.osd\TabardNetLegSpread_v2</Data>
             <Data name="TrainNetLegSpread_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetLegSpread_v2</Data>
             <Data name="GuardLegSpread_v2" target="Guard" local="true">cuirassf.osd\GuardLegSpread_v2</Data>
@@ -1216,6 +1330,8 @@
             <Data name="TabardClothEmbersTummyTuck" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersTummyTuck</Data>
             <Data name="SkinTummyTuck" target="Skin" local="true">cuirassf.osd\SkinTummyTuck</Data>
             <Data name="GemGlowTummyTuck" target="GemGlow" local="true">cuirassf.osd\GemGlowTummyTuck</Data>
+            <Data name="NebulaDriftTummyTuck" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftTummyTuck</Data>
+            <Data name="NebulaStarsTummyTuck" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsTummyTuck</Data>
             <Data name="TabardNetTummyTuck" target="TabardNet" local="true">cuirassf.osd\TabardNetTummyTuck</Data>
             <Data name="GuardTummyTuck" target="Guard" local="true">cuirassf.osd\GuardTummyTuck</Data>
         </Slider>
@@ -1231,6 +1347,8 @@
             <Data name="GemHeartUNPHip_v2" target="GemHeart" local="true">cuirassf.osd\GemHeartUNPHip_v2</Data>
             <Data name="GemFireUNPHip_v2" target="GemFire" local="true">cuirassf.osd\GemFireUNPHip_v2</Data>
             <Data name="GemGlowUNPHip_v2" target="GemGlow" local="true">cuirassf.osd\GemGlowUNPHip_v2</Data>
+            <Data name="NebulaDriftUNPHip_v2" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftUNPHip_v2</Data>
+            <Data name="NebulaStarsUNPHip_v2" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsUNPHip_v2</Data>
             <Data name="TabardNetUNPHip_v2" target="TabardNet" local="true">cuirassf.osd\TabardNetUNPHip_v2</Data>
             <Data name="TrainNetUNPHip_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetUNPHip_v2</Data>
             <Data name="GuardUNPHip_v2" target="Guard" local="true">cuirassf.osd\GuardUNPHip_v2</Data>
@@ -1247,6 +1365,8 @@
             <Data name="GemHeartWaist" target="GemHeart" local="true">cuirassf.osd\GemHeartWaist</Data>
             <Data name="GemFireWaist" target="GemFire" local="true">cuirassf.osd\GemFireWaist</Data>
             <Data name="GemGlowWaist" target="GemGlow" local="true">cuirassf.osd\GemGlowWaist</Data>
+            <Data name="NebulaDriftWaist" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftWaist</Data>
+            <Data name="NebulaStarsWaist" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsWaist</Data>
             <Data name="TabardNetWaist" target="TabardNet" local="true">cuirassf.osd\TabardNetWaist</Data>
             <Data name="TrainNetWaist" target="TrainNet" local="true">cuirassf.osd\TrainNetWaist</Data>
             <Data name="GuardWaist" target="Guard" local="true">cuirassf.osd\GuardWaist</Data>
@@ -1263,6 +1383,8 @@
             <Data name="GemHeartWaistHeight" target="GemHeart" local="true">cuirassf.osd\GemHeartWaistHeight</Data>
             <Data name="GemFireWaistHeight" target="GemFire" local="true">cuirassf.osd\GemFireWaistHeight</Data>
             <Data name="GemGlowWaistHeight" target="GemGlow" local="true">cuirassf.osd\GemGlowWaistHeight</Data>
+            <Data name="NebulaDriftWaistHeight" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftWaistHeight</Data>
+            <Data name="NebulaStarsWaistHeight" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsWaistHeight</Data>
             <Data name="TabardNetWaistHeight" target="TabardNet" local="true">cuirassf.osd\TabardNetWaistHeight</Data>
             <Data name="TrainNetWaistHeight" target="TrainNet" local="true">cuirassf.osd\TrainNetWaistHeight</Data>
             <Data name="GuardWaistHeight" target="Guard" local="true">cuirassf.osd\GuardWaistHeight</Data>
@@ -1276,6 +1398,8 @@
             <Data name="TabardClothEmbersWideWaistLine" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersWideWaistLine</Data>
             <Data name="SkinWideWaistLine" target="Skin" local="true">cuirassf.osd\SkinWideWaistLine</Data>
             <Data name="GemGlowWideWaistLine" target="GemGlow" local="true">cuirassf.osd\GemGlowWideWaistLine</Data>
+            <Data name="NebulaDriftWideWaistLine" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftWideWaistLine</Data>
+            <Data name="NebulaStarsWideWaistLine" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsWideWaistLine</Data>
             <Data name="TabardNetWideWaistLine" target="TabardNet" local="true">cuirassf.osd\TabardNetWideWaistLine</Data>
             <Data name="TrainNetWideWaistLine" target="TrainNet" local="true">cuirassf.osd\TrainNetWideWaistLine</Data>
             <Data name="GuardWideWaistLine" target="Guard" local="true">cuirassf.osd\GuardWideWaistLine</Data>
@@ -1284,6 +1408,8 @@
             <Data name="TabardClothWristSize" target="TabardCloth" local="true">cuirassf.osd\TabardClothWristSize</Data>
             <Data name="TabardClothEmbersWristSize" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersWristSize</Data>
             <Data name="SkinWristSize" target="Skin" local="true">cuirassf.osd\SkinWristSize</Data>
+            <Data name="NebulaDriftWristSize" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftWristSize</Data>
+            <Data name="NebulaStarsWristSize" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsWristSize</Data>
             <Data name="TabardNetWristSize" target="TabardNet" local="true">cuirassf.osd\TabardNetWristSize</Data>
             <Data name="TrainNetWristSize" target="TrainNet" local="true">cuirassf.osd\TrainNetWristSize</Data>
         </Slider>
@@ -1293,6 +1419,8 @@
             <Data name="TabardCloth7BLeg_v2" target="TabardCloth" local="true">cuirassf.osd\TabardCloth7BLeg_v2</Data>
             <Data name="TabardClothEmbers7BLeg_v2" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbers7BLeg_v2</Data>
             <Data name="Skin7BLeg_v2" target="Skin" local="true">cuirassf.osd\Skin7BLeg_v2</Data>
+            <Data name="NebulaDrift7BLeg_v2" target="NebulaDrift" local="true">cuirassf.osd\NebulaDrift7BLeg_v2</Data>
+            <Data name="NebulaStars7BLeg_v2" target="NebulaStars" local="true">cuirassf.osd\NebulaStars7BLeg_v2</Data>
             <Data name="TabardNet7BLeg_v2" target="TabardNet" local="true">cuirassf.osd\TabardNet7BLeg_v2</Data>
             <Data name="TrainNet7BLeg_v2" target="TrainNet" local="true">cuirassf.osd\TrainNet7BLeg_v2</Data>
             <Data name="Guard7BLeg_v2" target="Guard" local="true">cuirassf.osd\Guard7BLeg_v2</Data>
@@ -1309,6 +1437,8 @@
             <Data name="GemHeart7B Lower" target="GemHeart" local="true">cuirassf.osd\GemHeart7B Lower</Data>
             <Data name="GemFire7B Lower" target="GemFire" local="true">cuirassf.osd\GemFire7B Lower</Data>
             <Data name="GemGlow7B Lower" target="GemGlow" local="true">cuirassf.osd\GemGlow7B Lower</Data>
+            <Data name="NebulaDrift7B Lower" target="NebulaDrift" local="true">cuirassf.osd\NebulaDrift7B Lower</Data>
+            <Data name="NebulaStars7B Lower" target="NebulaStars" local="true">cuirassf.osd\NebulaStars7B Lower</Data>
             <Data name="TabardNet7B Lower" target="TabardNet" local="true">cuirassf.osd\TabardNet7B Lower</Data>
             <Data name="TrainNet7B Lower" target="TrainNet" local="true">cuirassf.osd\TrainNet7B Lower</Data>
             <Data name="Guard7B Lower" target="Guard" local="true">cuirassf.osd\Guard7B Lower</Data>
@@ -1325,6 +1455,8 @@
             <Data name="GemHeart7B Upper" target="GemHeart" local="true">cuirassf.osd\GemHeart7B Upper</Data>
             <Data name="GemFire7B Upper" target="GemFire" local="true">cuirassf.osd\GemFire7B Upper</Data>
             <Data name="GemGlow7B Upper" target="GemGlow" local="true">cuirassf.osd\GemGlow7B Upper</Data>
+            <Data name="NebulaDrift7B Upper" target="NebulaDrift" local="true">cuirassf.osd\NebulaDrift7B Upper</Data>
+            <Data name="NebulaStars7B Upper" target="NebulaStars" local="true">cuirassf.osd\NebulaStars7B Upper</Data>
             <Data name="TabardNet7B Upper" target="TabardNet" local="true">cuirassf.osd\TabardNet7B Upper</Data>
             <Data name="TrainNet7B Upper" target="TrainNet" local="true">cuirassf.osd\TrainNet7B Upper</Data>
         </Slider>
@@ -1340,6 +1472,8 @@
             <Data name="GemHeartVanillaSSEHi" target="GemHeart" local="true">cuirassf.osd\GemHeartVanillaSSEHi</Data>
             <Data name="GemFireVanillaSSEHi" target="GemFire" local="true">cuirassf.osd\GemFireVanillaSSEHi</Data>
             <Data name="GemGlowVanillaSSEHi" target="GemGlow" local="true">cuirassf.osd\GemGlowVanillaSSEHi</Data>
+            <Data name="NebulaDriftVanillaSSEHi" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftVanillaSSEHi</Data>
+            <Data name="NebulaStarsVanillaSSEHi" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsVanillaSSEHi</Data>
             <Data name="TabardNetVanillaSSEHi" target="TabardNet" local="true">cuirassf.osd\TabardNetVanillaSSEHi</Data>
             <Data name="TrainNetVanillaSSEHi" target="TrainNet" local="true">cuirassf.osd\TrainNetVanillaSSEHi</Data>
             <Data name="GuardVanillaSSEHi" target="Guard" local="true">cuirassf.osd\GuardVanillaSSEHi</Data>
@@ -1356,6 +1490,8 @@
             <Data name="GemHeartVanillaSSELo" target="GemHeart" local="true">cuirassf.osd\GemHeartVanillaSSELo</Data>
             <Data name="GemFireVanillaSSELo" target="GemFire" local="true">cuirassf.osd\GemFireVanillaSSELo</Data>
             <Data name="GemGlowVanillaSSELo" target="GemGlow" local="true">cuirassf.osd\GemGlowVanillaSSELo</Data>
+            <Data name="NebulaDriftVanillaSSELo" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftVanillaSSELo</Data>
+            <Data name="NebulaStarsVanillaSSELo" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsVanillaSSELo</Data>
             <Data name="TabardNetVanillaSSELo" target="TabardNet" local="true">cuirassf.osd\TabardNetVanillaSSELo</Data>
             <Data name="TrainNetVanillaSSELo" target="TrainNet" local="true">cuirassf.osd\TrainNetVanillaSSELo</Data>
             <Data name="GuardVanillaSSELo" target="Guard" local="true">cuirassf.osd\GuardVanillaSSELo</Data>
@@ -1372,6 +1508,8 @@
             <Data name="GemHeartOldBaseShape" target="GemHeart" local="true">cuirassf.osd\GemHeartOldBaseShape</Data>
             <Data name="GemFireOldBaseShape" target="GemFire" local="true">cuirassf.osd\GemFireOldBaseShape</Data>
             <Data name="GemGlowOldBaseShape" target="GemGlow" local="true">cuirassf.osd\GemGlowOldBaseShape</Data>
+            <Data name="NebulaDriftOldBaseShape" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftOldBaseShape</Data>
+            <Data name="NebulaStarsOldBaseShape" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsOldBaseShape</Data>
             <Data name="TabardNetOldBaseShape" target="TabardNet" local="true">cuirassf.osd\TabardNetOldBaseShape</Data>
             <Data name="TrainNetOldBaseShape" target="TrainNet" local="true">cuirassf.osd\TrainNetOldBaseShape</Data>
             <Data name="GuardOldBaseShape" target="Guard" local="true">cuirassf.osd\GuardOldBaseShape</Data>
@@ -1435,6 +1573,8 @@
             <Data name="TabardClothAnalPosition_v2" target="TabardCloth" local="true">cuirassf.osd\TabardClothAnalPosition_v2</Data>
             <Data name="TabardClothEmbersAnalPosition_v2" target="TabardClothEmbers" local="true">cuirassf.osd\TabardClothEmbersAnalPosition_v2</Data>
             <Data name="SkinAnalPosition_v2" target="Skin" local="true">cuirassf.osd\SkinAnalPosition_v2</Data>
+            <Data name="NebulaDriftAnalPosition_v2" target="NebulaDrift" local="true">cuirassf.osd\NebulaDriftAnalPosition_v2</Data>
+            <Data name="NebulaStarsAnalPosition_v2" target="NebulaStars" local="true">cuirassf.osd\NebulaStarsAnalPosition_v2</Data>
             <Data name="TrainNetAnalPosition_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetAnalPosition_v2</Data>
             <Data name="GuardAnalPosition_v2" target="Guard" local="true">cuirassf.osd\GuardAnalPosition_v2</Data>
         </Slider>
@@ -1677,6 +1817,8 @@
         <Shape target="GemHeart">GemHeart</Shape>
         <Shape target="GemFire">GemFire</Shape>
         <Shape target="GemGlow">GemGlow</Shape>
+        <Shape target="NebulaDrift">NebulaDrift</Shape>
+        <Shape target="NebulaStars">NebulaStars</Shape>
         <Shape target="TabardNet">TabardNet</Shape>
         <Shape target="TrainNet">TrainNet</Shape>
         <Shape target="Guard">Guard</Shape>
@@ -1691,6 +1833,8 @@
             <Data name="GemHeartWeight" target="GemHeart" local="true">cuirassm.osd\GemHeartWeight</Data>
             <Data name="GemFireWeight" target="GemFire" local="true">cuirassm.osd\GemFireWeight</Data>
             <Data name="GemGlowWeight" target="GemGlow" local="true">cuirassm.osd\GemGlowWeight</Data>
+            <Data name="NebulaDriftWeight" target="NebulaDrift" local="true">cuirassm.osd\NebulaDriftWeight</Data>
+            <Data name="NebulaStarsWeight" target="NebulaStars" local="true">cuirassm.osd\NebulaStarsWeight</Data>
             <Data name="TabardNetWeight" target="TabardNet" local="true">cuirassm.osd\TabardNetWeight</Data>
             <Data name="TrainNetWeight" target="TrainNet" local="true">cuirassm.osd\TrainNetWeight</Data>
             <Data name="GuardWeight" target="Guard" local="true">cuirassm.osd\GuardWeight</Data>
@@ -1723,6 +1867,8 @@
         <Shape target="GemHeart">GemHeart</Shape>
         <Shape target="GemFire">GemFire</Shape>
         <Shape target="GemGlow">GemGlow</Shape>
+        <Shape target="NebulaDrift">NebulaDrift</Shape>
+        <Shape target="NebulaStars">NebulaStars</Shape>
         <Shape target="TabardNet">TabardNet</Shape>
         <Shape target="TrainNet">TrainNet</Shape>
         <Shape target="Guard">Guard</Shape>
@@ -1737,6 +1883,8 @@
             <Data name="GemHeartWeight 0 to 1" target="GemHeart" local="true">cuirassh.osd\GemHeartWeight 0 to 1</Data>
             <Data name="GemFireWeight 0 to 1" target="GemFire" local="true">cuirassh.osd\GemFireWeight 0 to 1</Data>
             <Data name="GemGlowWeight 0 to 1" target="GemGlow" local="true">cuirassh.osd\GemGlowWeight 0 to 1</Data>
+            <Data name="NebulaDriftWeight 0 to 1" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftWeight 0 to 1</Data>
+            <Data name="NebulaStarsWeight 0 to 1" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsWeight 0 to 1</Data>
             <Data name="TabardNetWeight 0 to 1" target="TabardNet" local="true">cuirassh.osd\TabardNetWeight 0 to 1</Data>
             <Data name="TrainNetWeight 0 to 1" target="TrainNet" local="true">cuirassh.osd\TrainNetWeight 0 to 1</Data>
             <Data name="GuardWeight 0 to 1" target="Guard" local="true">cuirassh.osd\GuardWeight 0 to 1</Data>
@@ -1752,6 +1900,8 @@
             <Data name="GemHeartChubby" target="GemHeart" local="true">cuirassh.osd\GemHeartChubby</Data>
             <Data name="GemFireChubby" target="GemFire" local="true">cuirassh.osd\GemFireChubby</Data>
             <Data name="GemGlowChubby" target="GemGlow" local="true">cuirassh.osd\GemGlowChubby</Data>
+            <Data name="NebulaDriftChubby" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftChubby</Data>
+            <Data name="NebulaStarsChubby" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsChubby</Data>
             <Data name="TabardNetChubby" target="TabardNet" local="true">cuirassh.osd\TabardNetChubby</Data>
             <Data name="TrainNetChubby" target="TrainNet" local="true">cuirassh.osd\TrainNetChubby</Data>
             <Data name="GuardChubby" target="Guard" local="true">cuirassh.osd\GuardChubby</Data>
@@ -1767,6 +1917,8 @@
             <Data name="GemHeartLean" target="GemHeart" local="true">cuirassh.osd\GemHeartLean</Data>
             <Data name="GemFireLean" target="GemFire" local="true">cuirassh.osd\GemFireLean</Data>
             <Data name="GemGlowLean" target="GemGlow" local="true">cuirassh.osd\GemGlowLean</Data>
+            <Data name="NebulaDriftLean" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftLean</Data>
+            <Data name="NebulaStarsLean" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsLean</Data>
             <Data name="TabardNetLean" target="TabardNet" local="true">cuirassh.osd\TabardNetLean</Data>
             <Data name="TrainNetLean" target="TrainNet" local="true">cuirassh.osd\TrainNetLean</Data>
             <Data name="GuardLean" target="Guard" local="true">cuirassh.osd\GuardLean</Data>
@@ -1782,6 +1934,8 @@
             <Data name="GemHeartMuscle" target="GemHeart" local="true">cuirassh.osd\GemHeartMuscle</Data>
             <Data name="GemFireMuscle" target="GemFire" local="true">cuirassh.osd\GemFireMuscle</Data>
             <Data name="GemGlowMuscle" target="GemGlow" local="true">cuirassh.osd\GemGlowMuscle</Data>
+            <Data name="NebulaDriftMuscle" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftMuscle</Data>
+            <Data name="NebulaStarsMuscle" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsMuscle</Data>
             <Data name="TabardNetMuscle" target="TabardNet" local="true">cuirassh.osd\TabardNetMuscle</Data>
             <Data name="TrainNetMuscle" target="TrainNet" local="true">cuirassh.osd\TrainNetMuscle</Data>
             <Data name="GuardMuscle" target="Guard" local="true">cuirassh.osd\GuardMuscle</Data>
@@ -1797,6 +1951,8 @@
             <Data name="GemHeartSOSlike" target="GemHeart" local="true">cuirassh.osd\GemHeartSOSlike</Data>
             <Data name="GemFireSOSlike" target="GemFire" local="true">cuirassh.osd\GemFireSOSlike</Data>
             <Data name="GemGlowSOSlike" target="GemGlow" local="true">cuirassh.osd\GemGlowSOSlike</Data>
+            <Data name="NebulaDriftSOSlike" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftSOSlike</Data>
+            <Data name="NebulaStarsSOSlike" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsSOSlike</Data>
             <Data name="TabardNetSOSlike" target="TabardNet" local="true">cuirassh.osd\TabardNetSOSlike</Data>
             <Data name="TrainNetSOSlike" target="TrainNet" local="true">cuirassh.osd\TrainNetSOSlike</Data>
             <Data name="GuardSOSlike" target="Guard" local="true">cuirassh.osd\GuardSOSlike</Data>
@@ -2010,6 +2166,8 @@
             <Data name="CuirassClothArmsBiceps" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothArmsBiceps</Data>
             <Data name="TabardClothArmsBiceps" target="TabardCloth" local="true">cuirassh.osd\TabardClothArmsBiceps</Data>
             <Data name="TabardClothEmbersArmsBiceps" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersArmsBiceps</Data>
+            <Data name="NebulaDriftArmsBiceps" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftArmsBiceps</Data>
+            <Data name="NebulaStarsArmsBiceps" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsArmsBiceps</Data>
             <Data name="TabardNetArmsBiceps" target="TabardNet" local="true">cuirassh.osd\TabardNetArmsBiceps</Data>
             <Data name="TrainNetArmsBiceps" target="TrainNet" local="true">cuirassh.osd\TrainNetArmsBiceps</Data>
         </Slider>
@@ -2032,6 +2190,8 @@
             <Data name="CuirassClothArmsFore" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothArmsFore</Data>
             <Data name="TabardClothArmsFore" target="TabardCloth" local="true">cuirassh.osd\TabardClothArmsFore</Data>
             <Data name="TabardClothEmbersArmsFore" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersArmsFore</Data>
+            <Data name="NebulaDriftArmsFore" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftArmsFore</Data>
+            <Data name="NebulaStarsArmsFore" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsArmsFore</Data>
             <Data name="TabardNetArmsFore" target="TabardNet" local="true">cuirassh.osd\TabardNetArmsFore</Data>
             <Data name="TrainNetArmsFore" target="TrainNet" local="true">cuirassh.osd\TrainNetArmsFore</Data>
         </Slider>
@@ -2067,6 +2227,8 @@
             <Data name="TabardClothTorsoBackSize" target="TabardCloth" local="true">cuirassh.osd\TabardClothTorsoBackSize</Data>
             <Data name="CuirassEmbersTorsoBackSize" target="CuirassEmbers" local="true">cuirassh.osd\CuirassEmbersTorsoBackSize</Data>
             <Data name="TabardClothEmbersTorsoBackSize" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersTorsoBackSize</Data>
+            <Data name="NebulaDriftTorsoBackSize" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftTorsoBackSize</Data>
+            <Data name="NebulaStarsTorsoBackSize" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsTorsoBackSize</Data>
             <Data name="TabardNetTorsoBackSize" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoBackSize</Data>
             <Data name="TrainNetTorsoBackSize" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoBackSize</Data>
             <Data name="GuardTorsoBackSize" target="Guard" local="true">cuirassh.osd\GuardTorsoBackSize</Data>
@@ -2084,6 +2246,8 @@
             <Data name="CuirassEmbersTorsoBackShape" target="CuirassEmbers" local="true">cuirassh.osd\CuirassEmbersTorsoBackShape</Data>
             <Data name="TabardClothEmbersTorsoBackShape" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersTorsoBackShape</Data>
             <Data name="GemGlowTorsoBackShape" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoBackShape</Data>
+            <Data name="NebulaDriftTorsoBackShape" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftTorsoBackShape</Data>
+            <Data name="NebulaStarsTorsoBackShape" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsTorsoBackShape</Data>
             <Data name="TabardNetTorsoBackShape" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoBackShape</Data>
             <Data name="TrainNetTorsoBackShape" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoBackShape</Data>
             <Data name="GuardTorsoBackShape" target="Guard" local="true">cuirassh.osd\GuardTorsoBackShape</Data>
@@ -2101,6 +2265,8 @@
             <Data name="TabardClothTorsoBackSerratusMid" target="TabardCloth" local="true">cuirassh.osd\TabardClothTorsoBackSerratusMid</Data>
             <Data name="CuirassEmbersTorsoBackSerratusMid" target="CuirassEmbers" local="true">cuirassh.osd\CuirassEmbersTorsoBackSerratusMid</Data>
             <Data name="TabardClothEmbersTorsoBackSerratusMid" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersTorsoBackSerratusMid</Data>
+            <Data name="NebulaDriftTorsoBackSerratusMid" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftTorsoBackSerratusMid</Data>
+            <Data name="NebulaStarsTorsoBackSerratusMid" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsTorsoBackSerratusMid</Data>
             <Data name="TabardNetTorsoBackSerratusMid" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoBackSerratusMid</Data>
             <Data name="TrainNetTorsoBackSerratusMid" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoBackSerratusMid</Data>
             <Data name="GuardTorsoBackSerratusMid" target="Guard" local="true">cuirassh.osd\GuardTorsoBackSerratusMid</Data>
@@ -2112,6 +2278,8 @@
             <Data name="TabardClothTorsoBackObliques" target="TabardCloth" local="true">cuirassh.osd\TabardClothTorsoBackObliques</Data>
             <Data name="CuirassEmbersTorsoBackObliques" target="CuirassEmbers" local="true">cuirassh.osd\CuirassEmbersTorsoBackObliques</Data>
             <Data name="TabardClothEmbersTorsoBackObliques" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersTorsoBackObliques</Data>
+            <Data name="NebulaDriftTorsoBackObliques" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftTorsoBackObliques</Data>
+            <Data name="NebulaStarsTorsoBackObliques" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsTorsoBackObliques</Data>
             <Data name="TabardNetTorsoBackObliques" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoBackObliques</Data>
             <Data name="TrainNetTorsoBackObliques" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoBackObliques</Data>
             <Data name="GuardTorsoBackObliques" target="Guard" local="true">cuirassh.osd\GuardTorsoBackObliques</Data>
@@ -2127,6 +2295,8 @@
             <Data name="GemHeartTorsoMass" target="GemHeart" local="true">cuirassh.osd\GemHeartTorsoMass</Data>
             <Data name="GemFireTorsoMass" target="GemFire" local="true">cuirassh.osd\GemFireTorsoMass</Data>
             <Data name="GemGlowTorsoMass" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoMass</Data>
+            <Data name="NebulaDriftTorsoMass" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftTorsoMass</Data>
+            <Data name="NebulaStarsTorsoMass" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsTorsoMass</Data>
             <Data name="TabardNetTorsoMass" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoMass</Data>
             <Data name="GuardTorsoMass" target="Guard" local="true">cuirassh.osd\GuardTorsoMass</Data>
         </Slider>
@@ -2138,6 +2308,8 @@
             <Data name="CuirassEmbersTorsoWidth" target="CuirassEmbers" local="true">cuirassh.osd\CuirassEmbersTorsoWidth</Data>
             <Data name="TabardClothEmbersTorsoWidth" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersTorsoWidth</Data>
             <Data name="GemGlowTorsoWidth" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoWidth</Data>
+            <Data name="NebulaDriftTorsoWidth" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftTorsoWidth</Data>
+            <Data name="NebulaStarsTorsoWidth" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsTorsoWidth</Data>
             <Data name="TabardNetTorsoWidth" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoWidth</Data>
             <Data name="TrainNetTorsoWidth" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoWidth</Data>
             <Data name="GuardTorsoWidth" target="Guard" local="true">cuirassh.osd\GuardTorsoWidth</Data>
@@ -2150,6 +2322,8 @@
             <Data name="CuirassEmbersTorsoLower" target="CuirassEmbers" local="true">cuirassh.osd\CuirassEmbersTorsoLower</Data>
             <Data name="TabardClothEmbersTorsoLower" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersTorsoLower</Data>
             <Data name="GemGlowTorsoLower" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoLower</Data>
+            <Data name="NebulaDriftTorsoLower" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftTorsoLower</Data>
+            <Data name="NebulaStarsTorsoLower" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsTorsoLower</Data>
             <Data name="TabardNetTorsoLower" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoLower</Data>
             <Data name="TrainNetTorsoLower" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoLower</Data>
             <Data name="GuardTorsoLower" target="Guard" local="true">cuirassh.osd\GuardTorsoLower</Data>
@@ -2165,6 +2339,8 @@
             <Data name="GemHeartTorsoWaistSize" target="GemHeart" local="true">cuirassh.osd\GemHeartTorsoWaistSize</Data>
             <Data name="GemFireTorsoWaistSize" target="GemFire" local="true">cuirassh.osd\GemFireTorsoWaistSize</Data>
             <Data name="GemGlowTorsoWaistSize" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoWaistSize</Data>
+            <Data name="NebulaDriftTorsoWaistSize" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftTorsoWaistSize</Data>
+            <Data name="NebulaStarsTorsoWaistSize" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsTorsoWaistSize</Data>
             <Data name="TabardNetTorsoWaistSize" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoWaistSize</Data>
             <Data name="TrainNetTorsoWaistSize" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoWaistSize</Data>
             <Data name="GuardTorsoWaistSize" target="Guard" local="true">cuirassh.osd\GuardTorsoWaistSize</Data>
@@ -2177,6 +2353,8 @@
             <Data name="CuirassEmbersTorsoWaistHeight" target="CuirassEmbers" local="true">cuirassh.osd\CuirassEmbersTorsoWaistHeight</Data>
             <Data name="TabardClothEmbersTorsoWaistHeight" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersTorsoWaistHeight</Data>
             <Data name="GemGlowTorsoWaistHeight" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoWaistHeight</Data>
+            <Data name="NebulaDriftTorsoWaistHeight" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftTorsoWaistHeight</Data>
+            <Data name="NebulaStarsTorsoWaistHeight" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsTorsoWaistHeight</Data>
             <Data name="TabardNetTorsoWaistHeight" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoWaistHeight</Data>
             <Data name="TrainNetTorsoWaistHeight" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoWaistHeight</Data>
             <Data name="GuardTorsoWaistHeight" target="Guard" local="true">cuirassh.osd\GuardTorsoWaistHeight</Data>
@@ -2188,6 +2366,8 @@
             <Data name="TabardClothTorsoHip" target="TabardCloth" local="true">cuirassh.osd\TabardClothTorsoHip</Data>
             <Data name="CuirassEmbersTorsoHip" target="CuirassEmbers" local="true">cuirassh.osd\CuirassEmbersTorsoHip</Data>
             <Data name="TabardClothEmbersTorsoHip" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersTorsoHip</Data>
+            <Data name="NebulaDriftTorsoHip" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftTorsoHip</Data>
+            <Data name="NebulaStarsTorsoHip" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsTorsoHip</Data>
             <Data name="TabardNetTorsoHip" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoHip</Data>
             <Data name="TrainNetTorsoHip" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoHip</Data>
             <Data name="GuardTorsoHip" target="Guard" local="true">cuirassh.osd\GuardTorsoHip</Data>
@@ -2203,6 +2383,8 @@
             <Data name="GemHeartTorsoFlatAbs" target="GemHeart" local="true">cuirassh.osd\GemHeartTorsoFlatAbs</Data>
             <Data name="GemFireTorsoFlatAbs" target="GemFire" local="true">cuirassh.osd\GemFireTorsoFlatAbs</Data>
             <Data name="GemGlowTorsoFlatAbs" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoFlatAbs</Data>
+            <Data name="NebulaDriftTorsoFlatAbs" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftTorsoFlatAbs</Data>
+            <Data name="NebulaStarsTorsoFlatAbs" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsTorsoFlatAbs</Data>
             <Data name="TabardNetTorsoFlatAbs" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoFlatAbs</Data>
             <Data name="GuardTorsoFlatAbs" target="Guard" local="true">cuirassh.osd\GuardTorsoFlatAbs</Data>
         </Slider>
@@ -2217,6 +2399,8 @@
             <Data name="GemHeartTorsoRibsDefinition" target="GemHeart" local="true">cuirassh.osd\GemHeartTorsoRibsDefinition</Data>
             <Data name="GemFireTorsoRibsDefinition" target="GemFire" local="true">cuirassh.osd\GemFireTorsoRibsDefinition</Data>
             <Data name="GemGlowTorsoRibsDefinition" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoRibsDefinition</Data>
+            <Data name="NebulaDriftTorsoRibsDefinition" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftTorsoRibsDefinition</Data>
+            <Data name="NebulaStarsTorsoRibsDefinition" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsTorsoRibsDefinition</Data>
             <Data name="GuardTorsoRibsDefinition" target="Guard" local="true">cuirassh.osd\GuardTorsoRibsDefinition</Data>
         </Slider>
         <Slider name="TorsoVLine" invert="false" small="0" big="0">
@@ -2224,6 +2408,8 @@
             <Data name="CuirassClothTorsoVLine" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothTorsoVLine</Data>
             <Data name="TabardClothTorsoVLine" target="TabardCloth" local="true">cuirassh.osd\TabardClothTorsoVLine</Data>
             <Data name="TabardClothEmbersTorsoVLine" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersTorsoVLine</Data>
+            <Data name="NebulaDriftTorsoVLine" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftTorsoVLine</Data>
+            <Data name="NebulaStarsTorsoVLine" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsTorsoVLine</Data>
             <Data name="TabardNetTorsoVLine" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoVLine</Data>
             <Data name="TrainNetTorsoVLine" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoVLine</Data>
             <Data name="GuardTorsoVLine" target="Guard" local="true">cuirassh.osd\GuardTorsoVLine</Data>
@@ -2239,6 +2425,8 @@
             <Data name="GemHeartTorsoBelly" target="GemHeart" local="true">cuirassh.osd\GemHeartTorsoBelly</Data>
             <Data name="GemFireTorsoBelly" target="GemFire" local="true">cuirassh.osd\GemFireTorsoBelly</Data>
             <Data name="GemGlowTorsoBelly" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoBelly</Data>
+            <Data name="NebulaDriftTorsoBelly" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftTorsoBelly</Data>
+            <Data name="NebulaStarsTorsoBelly" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsTorsoBelly</Data>
             <Data name="TabardNetTorsoBelly" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoBelly</Data>
             <Data name="GuardTorsoBelly" target="Guard" local="true">cuirassh.osd\GuardTorsoBelly</Data>
         </Slider>
@@ -2253,6 +2441,8 @@
             <Data name="GemHeartTorsoBellyChub" target="GemHeart" local="true">cuirassh.osd\GemHeartTorsoBellyChub</Data>
             <Data name="GemFireTorsoBellyChub" target="GemFire" local="true">cuirassh.osd\GemFireTorsoBellyChub</Data>
             <Data name="GemGlowTorsoBellyChub" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoBellyChub</Data>
+            <Data name="NebulaDriftTorsoBellyChub" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftTorsoBellyChub</Data>
+            <Data name="NebulaStarsTorsoBellyChub" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsTorsoBellyChub</Data>
             <Data name="TabardNetTorsoBellyChub" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoBellyChub</Data>
             <Data name="TrainNetTorsoBellyChub" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoBellyChub</Data>
             <Data name="GuardTorsoBellyChub" target="Guard" local="true">cuirassh.osd\GuardTorsoBellyChub</Data>
@@ -2265,6 +2455,8 @@
             <Data name="CuirassEmbersTorsoBellyLHandles" target="CuirassEmbers" local="true">cuirassh.osd\CuirassEmbersTorsoBellyLHandles</Data>
             <Data name="TabardClothEmbersTorsoBellyLHandles" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersTorsoBellyLHandles</Data>
             <Data name="GemGlowTorsoBellyLHandles" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoBellyLHandles</Data>
+            <Data name="NebulaDriftTorsoBellyLHandles" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftTorsoBellyLHandles</Data>
+            <Data name="NebulaStarsTorsoBellyLHandles" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsTorsoBellyLHandles</Data>
             <Data name="TabardNetTorsoBellyLHandles" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoBellyLHandles</Data>
             <Data name="TrainNetTorsoBellyLHandles" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoBellyLHandles</Data>
             <Data name="GuardTorsoBellyLHandles" target="Guard" local="true">cuirassh.osd\GuardTorsoBellyLHandles</Data>
@@ -2276,6 +2468,8 @@
             <Data name="TabardClothTorsoSpine" target="TabardCloth" local="true">cuirassh.osd\TabardClothTorsoSpine</Data>
             <Data name="CuirassEmbersTorsoSpine" target="CuirassEmbers" local="true">cuirassh.osd\CuirassEmbersTorsoSpine</Data>
             <Data name="TabardClothEmbersTorsoSpine" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersTorsoSpine</Data>
+            <Data name="NebulaDriftTorsoSpine" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftTorsoSpine</Data>
+            <Data name="NebulaStarsTorsoSpine" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsTorsoSpine</Data>
             <Data name="TrainNetTorsoSpine" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoSpine</Data>
             <Data name="GuardTorsoSpine" target="Guard" local="true">cuirassh.osd\GuardTorsoSpine</Data>
         </Slider>
@@ -2284,6 +2478,8 @@
             <Data name="CuirassClothButtBooty" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothButtBooty</Data>
             <Data name="TabardClothButtBooty" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtBooty</Data>
             <Data name="TabardClothEmbersButtBooty" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersButtBooty</Data>
+            <Data name="NebulaDriftButtBooty" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftButtBooty</Data>
+            <Data name="NebulaStarsButtBooty" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsButtBooty</Data>
             <Data name="TabardNetButtBooty" target="TabardNet" local="true">cuirassh.osd\TabardNetButtBooty</Data>
             <Data name="TrainNetButtBooty" target="TrainNet" local="true">cuirassh.osd\TrainNetButtBooty</Data>
             <Data name="GuardButtBooty" target="Guard" local="true">cuirassh.osd\GuardButtBooty</Data>
@@ -2293,6 +2489,8 @@
             <Data name="CuirassClothButtRoundy" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothButtRoundy</Data>
             <Data name="TabardClothButtRoundy" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtRoundy</Data>
             <Data name="TabardClothEmbersButtRoundy" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersButtRoundy</Data>
+            <Data name="NebulaDriftButtRoundy" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftButtRoundy</Data>
+            <Data name="NebulaStarsButtRoundy" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsButtRoundy</Data>
             <Data name="TabardNetButtRoundy" target="TabardNet" local="true">cuirassh.osd\TabardNetButtRoundy</Data>
             <Data name="TrainNetButtRoundy" target="TrainNet" local="true">cuirassh.osd\TrainNetButtRoundy</Data>
             <Data name="GuardButtRoundy" target="Guard" local="true">cuirassh.osd\GuardButtRoundy</Data>
@@ -2302,6 +2500,8 @@
             <Data name="CuirassClothButtSaggy" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothButtSaggy</Data>
             <Data name="TabardClothButtSaggy" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtSaggy</Data>
             <Data name="TabardClothEmbersButtSaggy" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersButtSaggy</Data>
+            <Data name="NebulaDriftButtSaggy" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftButtSaggy</Data>
+            <Data name="NebulaStarsButtSaggy" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsButtSaggy</Data>
             <Data name="TabardNetButtSaggy" target="TabardNet" local="true">cuirassh.osd\TabardNetButtSaggy</Data>
             <Data name="TrainNetButtSaggy" target="TrainNet" local="true">cuirassh.osd\TrainNetButtSaggy</Data>
             <Data name="GuardButtSaggy" target="Guard" local="true">cuirassh.osd\GuardButtSaggy</Data>
@@ -2313,6 +2513,8 @@
             <Data name="TabardClothButtCleft" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtCleft</Data>
             <Data name="CuirassEmbersButtCleft" target="CuirassEmbers" local="true">cuirassh.osd\CuirassEmbersButtCleft</Data>
             <Data name="TabardClothEmbersButtCleft" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersButtCleft</Data>
+            <Data name="NebulaDriftButtCleft" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftButtCleft</Data>
+            <Data name="NebulaStarsButtCleft" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsButtCleft</Data>
             <Data name="TabardNetButtCleft" target="TabardNet" local="true">cuirassh.osd\TabardNetButtCleft</Data>
             <Data name="TrainNetButtCleft" target="TrainNet" local="true">cuirassh.osd\TrainNetButtCleft</Data>
             <Data name="GuardButtCleft" target="Guard" local="true">cuirassh.osd\GuardButtCleft</Data>
@@ -2322,6 +2524,8 @@
             <Data name="CuirassClothButtSide" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothButtSide</Data>
             <Data name="TabardClothButtSide" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtSide</Data>
             <Data name="TabardClothEmbersButtSide" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersButtSide</Data>
+            <Data name="NebulaDriftButtSide" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftButtSide</Data>
+            <Data name="NebulaStarsButtSide" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsButtSide</Data>
             <Data name="TabardNetButtSide" target="TabardNet" local="true">cuirassh.osd\TabardNetButtSide</Data>
             <Data name="TrainNetButtSide" target="TrainNet" local="true">cuirassh.osd\TrainNetButtSide</Data>
             <Data name="GuardButtSide" target="Guard" local="true">cuirassh.osd\GuardButtSide</Data>
@@ -2333,6 +2537,8 @@
             <Data name="TabardClothButtCenterPush" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtCenterPush</Data>
             <Data name="CuirassEmbersButtCenterPush" target="CuirassEmbers" local="true">cuirassh.osd\CuirassEmbersButtCenterPush</Data>
             <Data name="TabardClothEmbersButtCenterPush" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersButtCenterPush</Data>
+            <Data name="NebulaDriftButtCenterPush" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftButtCenterPush</Data>
+            <Data name="NebulaStarsButtCenterPush" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsButtCenterPush</Data>
             <Data name="TabardNetButtCenterPush" target="TabardNet" local="true">cuirassh.osd\TabardNetButtCenterPush</Data>
             <Data name="TrainNetButtCenterPush" target="TrainNet" local="true">cuirassh.osd\TrainNetButtCenterPush</Data>
             <Data name="GuardButtCenterPush" target="Guard" local="true">cuirassh.osd\GuardButtCenterPush</Data>
@@ -2344,6 +2550,8 @@
             <Data name="TabardClothButtCurve" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtCurve</Data>
             <Data name="CuirassEmbersButtCurve" target="CuirassEmbers" local="true">cuirassh.osd\CuirassEmbersButtCurve</Data>
             <Data name="TabardClothEmbersButtCurve" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersButtCurve</Data>
+            <Data name="NebulaDriftButtCurve" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftButtCurve</Data>
+            <Data name="NebulaStarsButtCurve" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsButtCurve</Data>
             <Data name="TabardNetButtCurve" target="TabardNet" local="true">cuirassh.osd\TabardNetButtCurve</Data>
             <Data name="TrainNetButtCurve" target="TrainNet" local="true">cuirassh.osd\TrainNetButtCurve</Data>
             <Data name="GuardButtCurve" target="Guard" local="true">cuirassh.osd\GuardButtCurve</Data>
@@ -2353,6 +2561,8 @@
             <Data name="CuirassClothButtDimpleDeepen" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothButtDimpleDeepen</Data>
             <Data name="TabardClothButtDimpleDeepen" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtDimpleDeepen</Data>
             <Data name="TabardClothEmbersButtDimpleDeepen" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersButtDimpleDeepen</Data>
+            <Data name="NebulaDriftButtDimpleDeepen" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftButtDimpleDeepen</Data>
+            <Data name="NebulaStarsButtDimpleDeepen" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsButtDimpleDeepen</Data>
             <Data name="TabardNetButtDimpleDeepen" target="TabardNet" local="true">cuirassh.osd\TabardNetButtDimpleDeepen</Data>
             <Data name="TrainNetButtDimpleDeepen" target="TrainNet" local="true">cuirassh.osd\TrainNetButtDimpleDeepen</Data>
             <Data name="GuardButtDimpleDeepen" target="Guard" local="true">cuirassh.osd\GuardButtDimpleDeepen</Data>
@@ -2362,6 +2572,8 @@
             <Data name="CuirassClothButtDimpleFatten" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothButtDimpleFatten</Data>
             <Data name="TabardClothButtDimpleFatten" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtDimpleFatten</Data>
             <Data name="TabardClothEmbersButtDimpleFatten" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersButtDimpleFatten</Data>
+            <Data name="NebulaDriftButtDimpleFatten" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftButtDimpleFatten</Data>
+            <Data name="NebulaStarsButtDimpleFatten" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsButtDimpleFatten</Data>
             <Data name="TabardNetButtDimpleFatten" target="TabardNet" local="true">cuirassh.osd\TabardNetButtDimpleFatten</Data>
             <Data name="TrainNetButtDimpleFatten" target="TrainNet" local="true">cuirassh.osd\TrainNetButtDimpleFatten</Data>
             <Data name="GuardButtDimpleFatten" target="Guard" local="true">cuirassh.osd\GuardButtDimpleFatten</Data>
@@ -2371,6 +2583,8 @@
             <Data name="CuirassClothLegsSize" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothLegsSize</Data>
             <Data name="TabardClothLegsSize" target="TabardCloth" local="true">cuirassh.osd\TabardClothLegsSize</Data>
             <Data name="TabardClothEmbersLegsSize" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersLegsSize</Data>
+            <Data name="NebulaDriftLegsSize" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftLegsSize</Data>
+            <Data name="NebulaStarsLegsSize" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsLegsSize</Data>
             <Data name="TabardNetLegsSize" target="TabardNet" local="true">cuirassh.osd\TabardNetLegsSize</Data>
             <Data name="TrainNetLegsSize" target="TrainNet" local="true">cuirassh.osd\TrainNetLegsSize</Data>
             <Data name="GuardLegsSize" target="Guard" local="true">cuirassh.osd\GuardLegsSize</Data>
@@ -2380,6 +2594,8 @@
             <Data name="CuirassClothLegsThigh" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothLegsThigh</Data>
             <Data name="TabardClothLegsThigh" target="TabardCloth" local="true">cuirassh.osd\TabardClothLegsThigh</Data>
             <Data name="TabardClothEmbersLegsThigh" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersLegsThigh</Data>
+            <Data name="NebulaDriftLegsThigh" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftLegsThigh</Data>
+            <Data name="NebulaStarsLegsThigh" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsLegsThigh</Data>
             <Data name="TabardNetLegsThigh" target="TabardNet" local="true">cuirassh.osd\TabardNetLegsThigh</Data>
             <Data name="TrainNetLegsThigh" target="TrainNet" local="true">cuirassh.osd\TrainNetLegsThigh</Data>
             <Data name="GuardLegsThigh" target="Guard" local="true">cuirassh.osd\GuardLegsThigh</Data>
@@ -2389,6 +2605,8 @@
             <Data name="CuirassClothLegsThinner" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothLegsThinner</Data>
             <Data name="TabardClothLegsThinner" target="TabardCloth" local="true">cuirassh.osd\TabardClothLegsThinner</Data>
             <Data name="TabardClothEmbersLegsThinner" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersLegsThinner</Data>
+            <Data name="NebulaDriftLegsThinner" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftLegsThinner</Data>
+            <Data name="NebulaStarsLegsThinner" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsLegsThinner</Data>
             <Data name="TabardNetLegsThinner" target="TabardNet" local="true">cuirassh.osd\TabardNetLegsThinner</Data>
             <Data name="TrainNetLegsThinner" target="TrainNet" local="true">cuirassh.osd\TrainNetLegsThinner</Data>
             <Data name="GuardLegsThinner" target="Guard" local="true">cuirassh.osd\GuardLegsThinner</Data>
@@ -2398,6 +2616,8 @@
             <Data name="CuirassClothLegsChubby" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothLegsChubby</Data>
             <Data name="TabardClothLegsChubby" target="TabardCloth" local="true">cuirassh.osd\TabardClothLegsChubby</Data>
             <Data name="TabardClothEmbersLegsChubby" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersLegsChubby</Data>
+            <Data name="NebulaDriftLegsChubby" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftLegsChubby</Data>
+            <Data name="NebulaStarsLegsChubby" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsLegsChubby</Data>
             <Data name="TabardNetLegsChubby" target="TabardNet" local="true">cuirassh.osd\TabardNetLegsChubby</Data>
             <Data name="TrainNetLegsChubby" target="TrainNet" local="true">cuirassh.osd\TrainNetLegsChubby</Data>
             <Data name="GuardLegsChubby" target="Guard" local="true">cuirassh.osd\GuardLegsChubby</Data>
@@ -2407,6 +2627,8 @@
             <Data name="CuirassClothLegsGlutes" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothLegsGlutes</Data>
             <Data name="TabardClothLegsGlutes" target="TabardCloth" local="true">cuirassh.osd\TabardClothLegsGlutes</Data>
             <Data name="TabardClothEmbersLegsGlutes" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersLegsGlutes</Data>
+            <Data name="NebulaDriftLegsGlutes" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftLegsGlutes</Data>
+            <Data name="NebulaStarsLegsGlutes" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsLegsGlutes</Data>
             <Data name="TabardNetLegsGlutes" target="TabardNet" local="true">cuirassh.osd\TabardNetLegsGlutes</Data>
             <Data name="TrainNetLegsGlutes" target="TrainNet" local="true">cuirassh.osd\TrainNetLegsGlutes</Data>
             <Data name="GuardLegsGlutes" target="Guard" local="true">cuirassh.osd\GuardLegsGlutes</Data>
@@ -2416,6 +2638,8 @@
             <Data name="CuirassClothLegsFemurUpper" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothLegsFemurUpper</Data>
             <Data name="TabardClothLegsFemurUpper" target="TabardCloth" local="true">cuirassh.osd\TabardClothLegsFemurUpper</Data>
             <Data name="TabardClothEmbersLegsFemurUpper" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersLegsFemurUpper</Data>
+            <Data name="NebulaDriftLegsFemurUpper" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftLegsFemurUpper</Data>
+            <Data name="NebulaStarsLegsFemurUpper" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsLegsFemurUpper</Data>
             <Data name="TabardNetLegsFemurUpper" target="TabardNet" local="true">cuirassh.osd\TabardNetLegsFemurUpper</Data>
             <Data name="GuardLegsFemurUpper" target="Guard" local="true">cuirassh.osd\GuardLegsFemurUpper</Data>
         </Slider>
@@ -2428,6 +2652,8 @@
             <Data name="CuirassClothLegsFemurSide" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothLegsFemurSide</Data>
             <Data name="TabardClothLegsFemurSide" target="TabardCloth" local="true">cuirassh.osd\TabardClothLegsFemurSide</Data>
             <Data name="TabardClothEmbersLegsFemurSide" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersLegsFemurSide</Data>
+            <Data name="NebulaDriftLegsFemurSide" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftLegsFemurSide</Data>
+            <Data name="NebulaStarsLegsFemurSide" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsLegsFemurSide</Data>
             <Data name="TabardNetLegsFemurSide" target="TabardNet" local="true">cuirassh.osd\TabardNetLegsFemurSide</Data>
             <Data name="TrainNetLegsFemurSide" target="TrainNet" local="true">cuirassh.osd\TrainNetLegsFemurSide</Data>
             <Data name="GuardLegsFemurSide" target="Guard" local="true">cuirassh.osd\GuardLegsFemurSide</Data>
@@ -2476,6 +2702,8 @@
             <Data name="GemHeartFemmeT" target="GemHeart" local="true">cuirassh.osd\GemHeartFemmeT</Data>
             <Data name="GemFireFemmeT" target="GemFire" local="true">cuirassh.osd\GemFireFemmeT</Data>
             <Data name="GemGlowFemmeT" target="GemGlow" local="true">cuirassh.osd\GemGlowFemmeT</Data>
+            <Data name="NebulaDriftFemmeT" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftFemmeT</Data>
+            <Data name="NebulaStarsFemmeT" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsFemmeT</Data>
             <Data name="TabardNetFemmeT" target="TabardNet" local="true">cuirassh.osd\TabardNetFemmeT</Data>
             <Data name="TrainNetFemmeT" target="TrainNet" local="true">cuirassh.osd\TrainNetFemmeT</Data>
             <Data name="GuardFemmeT" target="Guard" local="true">cuirassh.osd\GuardFemmeT</Data>
@@ -2491,6 +2719,8 @@
             <Data name="GemHeartFemmeB" target="GemHeart" local="true">cuirassh.osd\GemHeartFemmeB</Data>
             <Data name="GemFireFemmeB" target="GemFire" local="true">cuirassh.osd\GemFireFemmeB</Data>
             <Data name="GemGlowFemmeB" target="GemGlow" local="true">cuirassh.osd\GemGlowFemmeB</Data>
+            <Data name="NebulaDriftFemmeB" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftFemmeB</Data>
+            <Data name="NebulaStarsFemmeB" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsFemmeB</Data>
             <Data name="TabardNetFemmeB" target="TabardNet" local="true">cuirassh.osd\TabardNetFemmeB</Data>
             <Data name="TrainNetFemmeB" target="TrainNet" local="true">cuirassh.osd\TrainNetFemmeB</Data>
             <Data name="GuardFemmeB" target="Guard" local="true">cuirassh.osd\GuardFemmeB</Data>
@@ -2502,6 +2732,8 @@
             <Data name="TabardClothTorsoHipLarge" target="TabardCloth" local="true">cuirassh.osd\TabardClothTorsoHipLarge</Data>
             <Data name="CuirassEmbersTorsoHipLarge" target="CuirassEmbers" local="true">cuirassh.osd\CuirassEmbersTorsoHipLarge</Data>
             <Data name="TabardClothEmbersTorsoHipLarge" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersTorsoHipLarge</Data>
+            <Data name="NebulaDriftTorsoHipLarge" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftTorsoHipLarge</Data>
+            <Data name="NebulaStarsTorsoHipLarge" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsTorsoHipLarge</Data>
             <Data name="TabardNetTorsoHipLarge" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoHipLarge</Data>
             <Data name="TrainNetTorsoHipLarge" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoHipLarge</Data>
             <Data name="GuardTorsoHipLarge" target="Guard" local="true">cuirassh.osd\GuardTorsoHipLarge</Data>
@@ -2511,6 +2743,8 @@
             <Data name="CuirassClothLegsThighUpperSide" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothLegsThighUpperSide</Data>
             <Data name="TabardClothLegsThighUpperSide" target="TabardCloth" local="true">cuirassh.osd\TabardClothLegsThighUpperSide</Data>
             <Data name="TabardClothEmbersLegsThighUpperSide" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersLegsThighUpperSide</Data>
+            <Data name="NebulaDriftLegsThighUpperSide" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftLegsThighUpperSide</Data>
+            <Data name="NebulaStarsLegsThighUpperSide" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsLegsThighUpperSide</Data>
             <Data name="TabardNetLegsThighUpperSide" target="TabardNet" local="true">cuirassh.osd\TabardNetLegsThighUpperSide</Data>
             <Data name="TrainNetLegsThighUpperSide" target="TrainNet" local="true">cuirassh.osd\TrainNetLegsThighUpperSide</Data>
             <Data name="GuardLegsThighUpperSide" target="Guard" local="true">cuirassh.osd\GuardLegsThighUpperSide</Data>
@@ -2526,6 +2760,8 @@
             <Data name="GemHeartTorsoShoulderInc" target="GemHeart" local="true">cuirassh.osd\GemHeartTorsoShoulderInc</Data>
             <Data name="GemFireTorsoShoulderInc" target="GemFire" local="true">cuirassh.osd\GemFireTorsoShoulderInc</Data>
             <Data name="GemGlowTorsoShoulderInc" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoShoulderInc</Data>
+            <Data name="NebulaDriftTorsoShoulderInc" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftTorsoShoulderInc</Data>
+            <Data name="NebulaStarsTorsoShoulderInc" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsTorsoShoulderInc</Data>
             <Data name="TrainNetTorsoShoulderInc" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoShoulderInc</Data>
             <Data name="GuardTorsoShoulderInc" target="Guard" local="true">cuirassh.osd\GuardTorsoShoulderInc</Data>
         </Slider>
@@ -2537,6 +2773,8 @@
             <Data name="CuirassEmbersTorsoShoulderDec" target="CuirassEmbers" local="true">cuirassh.osd\CuirassEmbersTorsoShoulderDec</Data>
             <Data name="TabardClothEmbersTorsoShoulderDec" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersTorsoShoulderDec</Data>
             <Data name="GemGlowTorsoShoulderDec" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoShoulderDec</Data>
+            <Data name="NebulaDriftTorsoShoulderDec" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftTorsoShoulderDec</Data>
+            <Data name="NebulaStarsTorsoShoulderDec" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsTorsoShoulderDec</Data>
             <Data name="TabardNetTorsoShoulderDec" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoShoulderDec</Data>
             <Data name="TrainNetTorsoShoulderDec" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoShoulderDec</Data>
             <Data name="GuardTorsoShoulderDec" target="Guard" local="true">cuirassh.osd\GuardTorsoShoulderDec</Data>
@@ -2579,6 +2817,8 @@
             <Data name="GemHeartBodyMass" target="GemHeart" local="true">cuirassh.osd\GemHeartBodyMass</Data>
             <Data name="GemFireBodyMass" target="GemFire" local="true">cuirassh.osd\GemFireBodyMass</Data>
             <Data name="GemGlowBodyMass" target="GemGlow" local="true">cuirassh.osd\GemGlowBodyMass</Data>
+            <Data name="NebulaDriftBodyMass" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftBodyMass</Data>
+            <Data name="NebulaStarsBodyMass" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsBodyMass</Data>
             <Data name="TabardNetBodyMass" target="TabardNet" local="true">cuirassh.osd\TabardNetBodyMass</Data>
             <Data name="TrainNetBodyMass" target="TrainNet" local="true">cuirassh.osd\TrainNetBodyMass</Data>
             <Data name="GuardBodyMass" target="Guard" local="true">cuirassh.osd\GuardBodyMass</Data>
@@ -2594,6 +2834,8 @@
             <Data name="GemHeartBellyPot" target="GemHeart" local="true">cuirassh.osd\GemHeartBellyPot</Data>
             <Data name="GemFireBellyPot" target="GemFire" local="true">cuirassh.osd\GemFireBellyPot</Data>
             <Data name="GemGlowBellyPot" target="GemGlow" local="true">cuirassh.osd\GemGlowBellyPot</Data>
+            <Data name="NebulaDriftBellyPot" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftBellyPot</Data>
+            <Data name="NebulaStarsBellyPot" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsBellyPot</Data>
             <Data name="TabardNetBellyPot" target="TabardNet" local="true">cuirassh.osd\TabardNetBellyPot</Data>
             <Data name="GuardBellyPot" target="Guard" local="true">cuirassh.osd\GuardBellyPot</Data>
         </Slider>
@@ -2608,6 +2850,8 @@
             <Data name="GemHeartBellySmooth" target="GemHeart" local="true">cuirassh.osd\GemHeartBellySmooth</Data>
             <Data name="GemFireBellySmooth" target="GemFire" local="true">cuirassh.osd\GemFireBellySmooth</Data>
             <Data name="GemGlowBellySmooth" target="GemGlow" local="true">cuirassh.osd\GemGlowBellySmooth</Data>
+            <Data name="NebulaDriftBellySmooth" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftBellySmooth</Data>
+            <Data name="NebulaStarsBellySmooth" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsBellySmooth</Data>
             <Data name="TabardNetBellySmooth" target="TabardNet" local="true">cuirassh.osd\TabardNetBellySmooth</Data>
             <Data name="TrainNetBellySmooth" target="TrainNet" local="true">cuirassh.osd\TrainNetBellySmooth</Data>
             <Data name="GuardBellySmooth" target="Guard" local="true">cuirassh.osd\GuardBellySmooth</Data>
@@ -2619,6 +2863,8 @@
             <Data name="TabardClothButtTailbone" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtTailbone</Data>
             <Data name="CuirassEmbersButtTailbone" target="CuirassEmbers" local="true">cuirassh.osd\CuirassEmbersButtTailbone</Data>
             <Data name="TabardClothEmbersButtTailbone" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersButtTailbone</Data>
+            <Data name="NebulaDriftButtTailbone" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftButtTailbone</Data>
+            <Data name="NebulaStarsButtTailbone" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsButtTailbone</Data>
             <Data name="TabardNetButtTailbone" target="TabardNet" local="true">cuirassh.osd\TabardNetButtTailbone</Data>
             <Data name="TrainNetButtTailbone" target="TrainNet" local="true">cuirassh.osd\TrainNetButtTailbone</Data>
             <Data name="GuardButtTailbone" target="Guard" local="true">cuirassh.osd\GuardButtTailbone</Data>
@@ -2628,6 +2874,8 @@
             <Data name="CuirassClothButtUpper" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothButtUpper</Data>
             <Data name="TabardClothButtUpper" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtUpper</Data>
             <Data name="TabardClothEmbersButtUpper" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersButtUpper</Data>
+            <Data name="NebulaDriftButtUpper" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftButtUpper</Data>
+            <Data name="NebulaStarsButtUpper" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsButtUpper</Data>
             <Data name="TabardNetButtUpper" target="TabardNet" local="true">cuirassh.osd\TabardNetButtUpper</Data>
             <Data name="TrainNetButtUpper" target="TrainNet" local="true">cuirassh.osd\TrainNetButtUpper</Data>
             <Data name="GuardButtUpper" target="Guard" local="true">cuirassh.osd\GuardButtUpper</Data>
@@ -2643,6 +2891,8 @@
             <Data name="GemHeartPregnancyBelly" target="GemHeart" local="true">cuirassh.osd\GemHeartPregnancyBelly</Data>
             <Data name="GemFirePregnancyBelly" target="GemFire" local="true">cuirassh.osd\GemFirePregnancyBelly</Data>
             <Data name="GemGlowPregnancyBelly" target="GemGlow" local="true">cuirassh.osd\GemGlowPregnancyBelly</Data>
+            <Data name="NebulaDriftPregnancyBelly" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftPregnancyBelly</Data>
+            <Data name="NebulaStarsPregnancyBelly" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsPregnancyBelly</Data>
             <Data name="TabardNetPregnancyBelly" target="TabardNet" local="true">cuirassh.osd\TabardNetPregnancyBelly</Data>
             <Data name="TrainNetPregnancyBelly" target="TrainNet" local="true">cuirassh.osd\TrainNetPregnancyBelly</Data>
             <Data name="GuardPregnancyBelly" target="Guard" local="true">cuirassh.osd\GuardPregnancyBelly</Data>
@@ -2652,6 +2902,8 @@
             <Data name="CuirassClothBubbleButt" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothBubbleButt</Data>
             <Data name="TabardClothBubbleButt" target="TabardCloth" local="true">cuirassh.osd\TabardClothBubbleButt</Data>
             <Data name="TabardClothEmbersBubbleButt" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersBubbleButt</Data>
+            <Data name="NebulaDriftBubbleButt" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftBubbleButt</Data>
+            <Data name="NebulaStarsBubbleButt" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsBubbleButt</Data>
             <Data name="TabardNetBubbleButt" target="TabardNet" local="true">cuirassh.osd\TabardNetBubbleButt</Data>
             <Data name="TrainNetBubbleButt" target="TrainNet" local="true">cuirassh.osd\TrainNetBubbleButt</Data>
             <Data name="GuardBubbleButt" target="Guard" local="true">cuirassh.osd\GuardBubbleButt</Data>
@@ -2663,6 +2915,8 @@
             <Data name="TabardClothSSBBW butt growth" target="TabardCloth" local="true">cuirassh.osd\TabardClothSSBBW butt growth</Data>
             <Data name="CuirassEmbersSSBBW butt growth" target="CuirassEmbers" local="true">cuirassh.osd\CuirassEmbersSSBBW butt growth</Data>
             <Data name="TabardClothEmbersSSBBW butt growth" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersSSBBW butt growth</Data>
+            <Data name="NebulaDriftSSBBW butt growth" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftSSBBW butt growth</Data>
+            <Data name="NebulaStarsSSBBW butt growth" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsSSBBW butt growth</Data>
             <Data name="TabardNetSSBBW butt growth" target="TabardNet" local="true">cuirassh.osd\TabardNetSSBBW butt growth</Data>
             <Data name="TrainNetSSBBW butt growth" target="TrainNet" local="true">cuirassh.osd\TrainNetSSBBW butt growth</Data>
             <Data name="GuardSSBBW butt growth" target="Guard" local="true">cuirassh.osd\GuardSSBBW butt growth</Data>
@@ -2687,6 +2941,8 @@
             <Data name="GemHeartSamuelLike" target="GemHeart" local="true">cuirassh.osd\GemHeartSamuelLike</Data>
             <Data name="GemFireSamuelLike" target="GemFire" local="true">cuirassh.osd\GemFireSamuelLike</Data>
             <Data name="GemGlowSamuelLike" target="GemGlow" local="true">cuirassh.osd\GemGlowSamuelLike</Data>
+            <Data name="NebulaDriftSamuelLike" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftSamuelLike</Data>
+            <Data name="NebulaStarsSamuelLike" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsSamuelLike</Data>
             <Data name="TabardNetSamuelLike" target="TabardNet" local="true">cuirassh.osd\TabardNetSamuelLike</Data>
             <Data name="TrainNetSamuelLike" target="TrainNet" local="true">cuirassh.osd\TrainNetSamuelLike</Data>
             <Data name="GuardSamuelLike" target="Guard" local="true">cuirassh.osd\GuardSamuelLike</Data>
@@ -2696,6 +2952,8 @@
             <Data name="CuirassClothButtLower" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothButtLower</Data>
             <Data name="TabardClothButtLower" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtLower</Data>
             <Data name="TabardClothEmbersButtLower" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersButtLower</Data>
+            <Data name="NebulaDriftButtLower" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftButtLower</Data>
+            <Data name="NebulaStarsButtLower" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsButtLower</Data>
             <Data name="TabardNetButtLower" target="TabardNet" local="true">cuirassh.osd\TabardNetButtLower</Data>
             <Data name="TrainNetButtLower" target="TrainNet" local="true">cuirassh.osd\TrainNetButtLower</Data>
             <Data name="GuardButtLower" target="Guard" local="true">cuirassh.osd\GuardButtLower</Data>
@@ -2710,6 +2968,8 @@
             <Data name="GemHeartFemmeBooba" target="GemHeart" local="true">cuirassh.osd\GemHeartFemmeBooba</Data>
             <Data name="GemFireFemmeBooba" target="GemFire" local="true">cuirassh.osd\GemFireFemmeBooba</Data>
             <Data name="GemGlowFemmeBooba" target="GemGlow" local="true">cuirassh.osd\GemGlowFemmeBooba</Data>
+            <Data name="NebulaDriftFemmeBooba" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftFemmeBooba</Data>
+            <Data name="NebulaStarsFemmeBooba" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsFemmeBooba</Data>
             <Data name="TabardNetFemmeBooba" target="TabardNet" local="true">cuirassh.osd\TabardNetFemmeBooba</Data>
             <Data name="TrainNetFemmeBooba" target="TrainNet" local="true">cuirassh.osd\TrainNetFemmeBooba</Data>
         </Slider>
@@ -2729,6 +2989,8 @@
             <Data name="TabardClothBellyButtonPush" target="TabardCloth" local="true">cuirassh.osd\TabardClothBellyButtonPush</Data>
             <Data name="CuirassEmbersBellyButtonPush" target="CuirassEmbers" local="true">cuirassh.osd\CuirassEmbersBellyButtonPush</Data>
             <Data name="TabardClothEmbersBellyButtonPush" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersBellyButtonPush</Data>
+            <Data name="NebulaDriftBellyButtonPush" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftBellyButtonPush</Data>
+            <Data name="NebulaStarsBellyButtonPush" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsBellyButtonPush</Data>
             <Data name="TabardNetBellyButtonPush" target="TabardNet" local="true">cuirassh.osd\TabardNetBellyButtonPush</Data>
             <Data name="GuardBellyButtonPush" target="Guard" local="true">cuirassh.osd\GuardBellyButtonPush</Data>
         </Slider>
@@ -2743,6 +3005,8 @@
             <Data name="GemHeartBellyRounder" target="GemHeart" local="true">cuirassh.osd\GemHeartBellyRounder</Data>
             <Data name="GemFireBellyRounder" target="GemFire" local="true">cuirassh.osd\GemFireBellyRounder</Data>
             <Data name="GemGlowBellyRounder" target="GemGlow" local="true">cuirassh.osd\GemGlowBellyRounder</Data>
+            <Data name="NebulaDriftBellyRounder" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftBellyRounder</Data>
+            <Data name="NebulaStarsBellyRounder" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsBellyRounder</Data>
             <Data name="TabardNetBellyRounder" target="TabardNet" local="true">cuirassh.osd\TabardNetBellyRounder</Data>
             <Data name="GuardBellyRounder" target="Guard" local="true">cuirassh.osd\GuardBellyRounder</Data>
         </Slider>
@@ -2781,6 +3045,8 @@
             <Data name="CuirassClothButtTighten" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothButtTighten</Data>
             <Data name="TabardClothButtTighten" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtTighten</Data>
             <Data name="TabardClothEmbersButtTighten" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersButtTighten</Data>
+            <Data name="NebulaDriftButtTighten" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftButtTighten</Data>
+            <Data name="NebulaStarsButtTighten" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsButtTighten</Data>
             <Data name="TrainNetButtTighten" target="TrainNet" local="true">cuirassh.osd\TrainNetButtTighten</Data>
             <Data name="GuardButtTighten" target="Guard" local="true">cuirassh.osd\GuardButtTighten</Data>
         </Slider>
@@ -2789,6 +3055,8 @@
             <Data name="CuirassClothLegsThighSmoothCurve" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothLegsThighSmoothCurve</Data>
             <Data name="TabardClothLegsThighSmoothCurve" target="TabardCloth" local="true">cuirassh.osd\TabardClothLegsThighSmoothCurve</Data>
             <Data name="TabardClothEmbersLegsThighSmoothCurve" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersLegsThighSmoothCurve</Data>
+            <Data name="NebulaDriftLegsThighSmoothCurve" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftLegsThighSmoothCurve</Data>
+            <Data name="NebulaStarsLegsThighSmoothCurve" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsLegsThighSmoothCurve</Data>
             <Data name="TabardNetLegsThighSmoothCurve" target="TabardNet" local="true">cuirassh.osd\TabardNetLegsThighSmoothCurve</Data>
             <Data name="TrainNetLegsThighSmoothCurve" target="TrainNet" local="true">cuirassh.osd\TrainNetLegsThighSmoothCurve</Data>
             <Data name="GuardLegsThighSmoothCurve" target="Guard" local="true">cuirassh.osd\GuardLegsThighSmoothCurve</Data>
@@ -2798,6 +3066,8 @@
             <Data name="CuirassClothButtScrapeUpper" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothButtScrapeUpper</Data>
             <Data name="TabardClothButtScrapeUpper" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtScrapeUpper</Data>
             <Data name="TabardClothEmbersButtScrapeUpper" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersButtScrapeUpper</Data>
+            <Data name="NebulaDriftButtScrapeUpper" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftButtScrapeUpper</Data>
+            <Data name="NebulaStarsButtScrapeUpper" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsButtScrapeUpper</Data>
             <Data name="TabardNetButtScrapeUpper" target="TabardNet" local="true">cuirassh.osd\TabardNetButtScrapeUpper</Data>
             <Data name="TrainNetButtScrapeUpper" target="TrainNet" local="true">cuirassh.osd\TrainNetButtScrapeUpper</Data>
             <Data name="GuardButtScrapeUpper" target="Guard" local="true">cuirassh.osd\GuardButtScrapeUpper</Data>
@@ -2818,6 +3088,8 @@
             <Data name="TabardClothTorsoHipSmooth" target="TabardCloth" local="true">cuirassh.osd\TabardClothTorsoHipSmooth</Data>
             <Data name="CuirassEmbersTorsoHipSmooth" target="CuirassEmbers" local="true">cuirassh.osd\CuirassEmbersTorsoHipSmooth</Data>
             <Data name="TabardClothEmbersTorsoHipSmooth" target="TabardClothEmbers" local="true">cuirassh.osd\TabardClothEmbersTorsoHipSmooth</Data>
+            <Data name="NebulaDriftTorsoHipSmooth" target="NebulaDrift" local="true">cuirassh.osd\NebulaDriftTorsoHipSmooth</Data>
+            <Data name="NebulaStarsTorsoHipSmooth" target="NebulaStars" local="true">cuirassh.osd\NebulaStarsTorsoHipSmooth</Data>
             <Data name="TabardNetTorsoHipSmooth" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoHipSmooth</Data>
             <Data name="TrainNetTorsoHipSmooth" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoHipSmooth</Data>
             <Data name="GuardTorsoHipSmooth" target="Guard" local="true">cuirassh.osd\GuardTorsoHipSmooth</Data>

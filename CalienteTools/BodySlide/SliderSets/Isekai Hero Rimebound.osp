@@ -16,6 +16,9 @@
         <Shape target="GemHeart">GemHeart</Shape>
         <Shape target="GemFire">GemFire</Shape>
         <Shape target="GemGlow">GemGlow</Shape>
+        <Shape target="MistBack">MistBack</Shape>
+        <Shape target="MistFront">MistFront</Shape>
+        <Shape target="Glints">Glints</Shape>
         <Shape target="TabardNet">TabardNet</Shape>
         <Shape target="TrainNet">TrainNet</Shape>
         <Shape target="Guard">Guard</Shape>
@@ -23,6 +26,9 @@
             <Data name="CuirassPlatesArmpitShape_v2" target="CuirassPlates" local="true">cuirassf.osd\CuirassPlatesArmpitShape_v2</Data>
             <Data name="CuirassFurArmpitShape_v2" target="CuirassFur" local="true">cuirassf.osd\CuirassFurArmpitShape_v2</Data>
             <Data name="SkinArmpitShape_v2" target="Skin" local="true">cuirassf.osd\SkinArmpitShape_v2</Data>
+            <Data name="MistBackArmpitShape_v2" target="MistBack" local="true">cuirassf.osd\MistBackArmpitShape_v2</Data>
+            <Data name="MistFrontArmpitShape_v2" target="MistFront" local="true">cuirassf.osd\MistFrontArmpitShape_v2</Data>
+            <Data name="GlintsArmpitShape_v2" target="Glints" local="true">cuirassf.osd\GlintsArmpitShape_v2</Data>
         </Slider>
         <Slider name="AnkleSize" invert="false" small="100" big="0" hidden="true">
             <Data name="SkinAnkleSize" target="Skin" local="true">cuirassf.osd\SkinAnkleSize</Data>
@@ -36,6 +42,8 @@
             <Data name="CuirassFurAppleCheeks" target="CuirassFur" local="true">cuirassf.osd\CuirassFurAppleCheeks</Data>
             <Data name="TabardFurAppleCheeks" target="TabardFur" local="true">cuirassf.osd\TabardFurAppleCheeks</Data>
             <Data name="SkinAppleCheeks" target="Skin" local="true">cuirassf.osd\SkinAppleCheeks</Data>
+            <Data name="MistBackAppleCheeks" target="MistBack" local="true">cuirassf.osd\MistBackAppleCheeks</Data>
+            <Data name="GlintsAppleCheeks" target="Glints" local="true">cuirassf.osd\GlintsAppleCheeks</Data>
             <Data name="TrainNetAppleCheeks" target="TrainNet" local="true">cuirassf.osd\TrainNetAppleCheeks</Data>
             <Data name="GuardAppleCheeks" target="Guard" local="true">cuirassf.osd\GuardAppleCheeks</Data>
         </Slider>
@@ -52,6 +60,9 @@
             <Data name="CuirassFurArms" target="CuirassFur" local="true">cuirassf.osd\CuirassFurArms</Data>
             <Data name="SkinArms" target="Skin" local="true">cuirassf.osd\SkinArms</Data>
             <Data name="GemGlowArms" target="GemGlow" local="true">cuirassf.osd\GemGlowArms</Data>
+            <Data name="MistBackArms" target="MistBack" local="true">cuirassf.osd\MistBackArms</Data>
+            <Data name="MistFrontArms" target="MistFront" local="true">cuirassf.osd\MistFrontArms</Data>
+            <Data name="GlintsArms" target="Glints" local="true">cuirassf.osd\GlintsArms</Data>
         </Slider>
         <Slider name="Back" invert="false" small="0" big="0">
             <Data name="CuirassPlatesBack" target="CuirassPlates" local="true">cuirassf.osd\CuirassPlatesBack</Data>
@@ -61,6 +72,9 @@
             <Data name="CuirassFurBack" target="CuirassFur" local="true">cuirassf.osd\CuirassFurBack</Data>
             <Data name="TabardFurBack" target="TabardFur" local="true">cuirassf.osd\TabardFurBack</Data>
             <Data name="SkinBack" target="Skin" local="true">cuirassf.osd\SkinBack</Data>
+            <Data name="MistBackBack" target="MistBack" local="true">cuirassf.osd\MistBackBack</Data>
+            <Data name="MistFrontBack" target="MistFront" local="true">cuirassf.osd\MistFrontBack</Data>
+            <Data name="GlintsBack" target="Glints" local="true">cuirassf.osd\GlintsBack</Data>
             <Data name="TrainNetBack" target="TrainNet" local="true">cuirassf.osd\TrainNetBack</Data>
             <Data name="GuardBack" target="Guard" local="true">cuirassf.osd\GuardBack</Data>
         </Slider>
@@ -71,6 +85,8 @@
             <Data name="TabardClothBackArch" target="TabardCloth" local="true">cuirassf.osd\TabardClothBackArch</Data>
             <Data name="TabardFurBackArch" target="TabardFur" local="true">cuirassf.osd\TabardFurBackArch</Data>
             <Data name="SkinBackArch" target="Skin" local="true">cuirassf.osd\SkinBackArch</Data>
+            <Data name="MistBackBackArch" target="MistBack" local="true">cuirassf.osd\MistBackBackArch</Data>
+            <Data name="GlintsBackArch" target="Glints" local="true">cuirassf.osd\GlintsBackArch</Data>
             <Data name="TrainNetBackArch" target="TrainNet" local="true">cuirassf.osd\TrainNetBackArch</Data>
             <Data name="GuardBackArch" target="Guard" local="true">cuirassf.osd\GuardBackArch</Data>
         </Slider>
@@ -80,6 +96,8 @@
             <Data name="CuirassClothBackValley_v2" target="CuirassCloth" local="true">cuirassf.osd\CuirassClothBackValley_v2</Data>
             <Data name="TabardClothBackValley_v2" target="TabardCloth" local="true">cuirassf.osd\TabardClothBackValley_v2</Data>
             <Data name="SkinBackValley_v2" target="Skin" local="true">cuirassf.osd\SkinBackValley_v2</Data>
+            <Data name="MistBackBackValley_v2" target="MistBack" local="true">cuirassf.osd\MistBackBackValley_v2</Data>
+            <Data name="GlintsBackValley_v2" target="Glints" local="true">cuirassf.osd\GlintsBackValley_v2</Data>
             <Data name="GuardBackValley_v2" target="Guard" local="true">cuirassf.osd\GuardBackValley_v2</Data>
         </Slider>
         <Slider name="BackWing_v2" invert="false" small="0" big="0">
@@ -87,6 +105,9 @@
             <Data name="CuirassClothBackWing_v2" target="CuirassCloth" local="true">cuirassf.osd\CuirassClothBackWing_v2</Data>
             <Data name="CuirassFurBackWing_v2" target="CuirassFur" local="true">cuirassf.osd\CuirassFurBackWing_v2</Data>
             <Data name="SkinBackWing_v2" target="Skin" local="true">cuirassf.osd\SkinBackWing_v2</Data>
+            <Data name="MistBackBackWing_v2" target="MistBack" local="true">cuirassf.osd\MistBackBackWing_v2</Data>
+            <Data name="MistFrontBackWing_v2" target="MistFront" local="true">cuirassf.osd\MistFrontBackWing_v2</Data>
+            <Data name="GlintsBackWing_v2" target="Glints" local="true">cuirassf.osd\GlintsBackWing_v2</Data>
         </Slider>
         <Slider name="Belly" invert="false" small="0" big="0">
             <Data name="CuirassPlatesBelly" target="CuirassPlates" local="true">cuirassf.osd\CuirassPlatesBelly</Data>
@@ -182,6 +203,8 @@
             <Data name="CuirassFurBigButt" target="CuirassFur" local="true">cuirassf.osd\CuirassFurBigButt</Data>
             <Data name="TabardFurBigButt" target="TabardFur" local="true">cuirassf.osd\TabardFurBigButt</Data>
             <Data name="SkinBigButt" target="Skin" local="true">cuirassf.osd\SkinBigButt</Data>
+            <Data name="MistBackBigButt" target="MistBack" local="true">cuirassf.osd\MistBackBigButt</Data>
+            <Data name="GlintsBigButt" target="Glints" local="true">cuirassf.osd\GlintsBigButt</Data>
             <Data name="TabardNetBigButt" target="TabardNet" local="true">cuirassf.osd\TabardNetBigButt</Data>
             <Data name="TrainNetBigButt" target="TrainNet" local="true">cuirassf.osd\TrainNetBigButt</Data>
             <Data name="GuardBigButt" target="Guard" local="true">cuirassf.osd\GuardBigButt</Data>
@@ -198,6 +221,9 @@
             <Data name="GemHeartBigTorso" target="GemHeart" local="true">cuirassf.osd\GemHeartBigTorso</Data>
             <Data name="GemFireBigTorso" target="GemFire" local="true">cuirassf.osd\GemFireBigTorso</Data>
             <Data name="GemGlowBigTorso" target="GemGlow" local="true">cuirassf.osd\GemGlowBigTorso</Data>
+            <Data name="MistBackBigTorso" target="MistBack" local="true">cuirassf.osd\MistBackBigTorso</Data>
+            <Data name="MistFrontBigTorso" target="MistFront" local="true">cuirassf.osd\MistFrontBigTorso</Data>
+            <Data name="GlintsBigTorso" target="Glints" local="true">cuirassf.osd\GlintsBigTorso</Data>
             <Data name="TabardNetBigTorso" target="TabardNet" local="true">cuirassf.osd\TabardNetBigTorso</Data>
             <Data name="TrainNetBigTorso" target="TrainNet" local="true">cuirassf.osd\TrainNetBigTorso</Data>
             <Data name="GuardBigTorso" target="Guard" local="true">cuirassf.osd\GuardBigTorso</Data>
@@ -277,6 +303,7 @@
             <Data name="GemHeartBreastHeight" target="GemHeart" local="true">cuirassf.osd\GemHeartBreastHeight</Data>
             <Data name="GemFireBreastHeight" target="GemFire" local="true">cuirassf.osd\GemFireBreastHeight</Data>
             <Data name="GemGlowBreastHeight" target="GemGlow" local="true">cuirassf.osd\GemGlowBreastHeight</Data>
+            <Data name="MistFrontBreastHeight" target="MistFront" local="true">cuirassf.osd\MistFrontBreastHeight</Data>
             <Data name="GuardBreastHeight" target="Guard" local="true">cuirassf.osd\GuardBreastHeight</Data>
         </Slider>
         <Slider name="BreastPerkiness" invert="false" small="0" big="0">
@@ -434,6 +461,8 @@
             <Data name="CuirassFurButt" target="CuirassFur" local="true">cuirassf.osd\CuirassFurButt</Data>
             <Data name="TabardFurButt" target="TabardFur" local="true">cuirassf.osd\TabardFurButt</Data>
             <Data name="SkinButt" target="Skin" local="true">cuirassf.osd\SkinButt</Data>
+            <Data name="MistBackButt" target="MistBack" local="true">cuirassf.osd\MistBackButt</Data>
+            <Data name="GlintsButt" target="Glints" local="true">cuirassf.osd\GlintsButt</Data>
             <Data name="TabardNetButt" target="TabardNet" local="true">cuirassf.osd\TabardNetButt</Data>
             <Data name="TrainNetButt" target="TrainNet" local="true">cuirassf.osd\TrainNetButt</Data>
             <Data name="GuardButt" target="Guard" local="true">cuirassf.osd\GuardButt</Data>
@@ -446,6 +475,8 @@
             <Data name="CuirassFurButtSaggy_v2" target="CuirassFur" local="true">cuirassf.osd\CuirassFurButtSaggy_v2</Data>
             <Data name="TabardFurButtSaggy_v2" target="TabardFur" local="true">cuirassf.osd\TabardFurButtSaggy_v2</Data>
             <Data name="SkinButtSaggy_v2" target="Skin" local="true">cuirassf.osd\SkinButtSaggy_v2</Data>
+            <Data name="MistBackButtSaggy_v2" target="MistBack" local="true">cuirassf.osd\MistBackButtSaggy_v2</Data>
+            <Data name="GlintsButtSaggy_v2" target="Glints" local="true">cuirassf.osd\GlintsButtSaggy_v2</Data>
             <Data name="TrainNetButtSaggy_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetButtSaggy_v2</Data>
             <Data name="GuardButtSaggy_v2" target="Guard" local="true">cuirassf.osd\GuardButtSaggy_v2</Data>
         </Slider>
@@ -457,6 +488,8 @@
             <Data name="CuirassFurButtClassic" target="CuirassFur" local="true">cuirassf.osd\CuirassFurButtClassic</Data>
             <Data name="TabardFurButtClassic" target="TabardFur" local="true">cuirassf.osd\TabardFurButtClassic</Data>
             <Data name="SkinButtClassic" target="Skin" local="true">cuirassf.osd\SkinButtClassic</Data>
+            <Data name="MistBackButtClassic" target="MistBack" local="true">cuirassf.osd\MistBackButtClassic</Data>
+            <Data name="GlintsButtClassic" target="Glints" local="true">cuirassf.osd\GlintsButtClassic</Data>
             <Data name="TabardNetButtClassic" target="TabardNet" local="true">cuirassf.osd\TabardNetButtClassic</Data>
             <Data name="TrainNetButtClassic" target="TrainNet" local="true">cuirassf.osd\TrainNetButtClassic</Data>
             <Data name="GuardButtClassic" target="Guard" local="true">cuirassf.osd\GuardButtClassic</Data>
@@ -468,6 +501,8 @@
             <Data name="TabardClothButtCrack" target="TabardCloth" local="true">cuirassf.osd\TabardClothButtCrack</Data>
             <Data name="TabardFurButtCrack" target="TabardFur" local="true">cuirassf.osd\TabardFurButtCrack</Data>
             <Data name="SkinButtCrack" target="Skin" local="true">cuirassf.osd\SkinButtCrack</Data>
+            <Data name="MistBackButtCrack" target="MistBack" local="true">cuirassf.osd\MistBackButtCrack</Data>
+            <Data name="GlintsButtCrack" target="Glints" local="true">cuirassf.osd\GlintsButtCrack</Data>
             <Data name="TrainNetButtCrack" target="TrainNet" local="true">cuirassf.osd\TrainNetButtCrack</Data>
             <Data name="GuardButtCrack" target="Guard" local="true">cuirassf.osd\GuardButtCrack</Data>
         </Slider>
@@ -480,6 +515,8 @@
             <Data name="TabardFurButtShape2" target="TabardFur" local="true">cuirassf.osd\TabardFurButtShape2</Data>
             <Data name="SkinButtShape2" target="Skin" local="true">cuirassf.osd\SkinButtShape2</Data>
             <Data name="GemGlowButtShape2" target="GemGlow" local="true">cuirassf.osd\GemGlowButtShape2</Data>
+            <Data name="MistBackButtShape2" target="MistBack" local="true">cuirassf.osd\MistBackButtShape2</Data>
+            <Data name="GlintsButtShape2" target="Glints" local="true">cuirassf.osd\GlintsButtShape2</Data>
             <Data name="TabardNetButtShape2" target="TabardNet" local="true">cuirassf.osd\TabardNetButtShape2</Data>
             <Data name="TrainNetButtShape2" target="TrainNet" local="true">cuirassf.osd\TrainNetButtShape2</Data>
             <Data name="GuardButtShape2" target="Guard" local="true">cuirassf.osd\GuardButtShape2</Data>
@@ -492,6 +529,8 @@
             <Data name="CuirassFurButtSmall" target="CuirassFur" local="true">cuirassf.osd\CuirassFurButtSmall</Data>
             <Data name="TabardFurButtSmall" target="TabardFur" local="true">cuirassf.osd\TabardFurButtSmall</Data>
             <Data name="SkinButtSmall" target="Skin" local="true">cuirassf.osd\SkinButtSmall</Data>
+            <Data name="MistBackButtSmall" target="MistBack" local="true">cuirassf.osd\MistBackButtSmall</Data>
+            <Data name="GlintsButtSmall" target="Glints" local="true">cuirassf.osd\GlintsButtSmall</Data>
             <Data name="TabardNetButtSmall" target="TabardNet" local="true">cuirassf.osd\TabardNetButtSmall</Data>
             <Data name="TrainNetButtSmall" target="TrainNet" local="true">cuirassf.osd\TrainNetButtSmall</Data>
             <Data name="GuardButtSmall" target="Guard" local="true">cuirassf.osd\GuardButtSmall</Data>
@@ -503,6 +542,7 @@
             <Data name="TabardClothButtDimples" target="TabardCloth" local="true">cuirassf.osd\TabardClothButtDimples</Data>
             <Data name="TabardFurButtDimples" target="TabardFur" local="true">cuirassf.osd\TabardFurButtDimples</Data>
             <Data name="SkinButtDimples" target="Skin" local="true">cuirassf.osd\SkinButtDimples</Data>
+            <Data name="MistBackButtDimples" target="MistBack" local="true">cuirassf.osd\MistBackButtDimples</Data>
             <Data name="TrainNetButtDimples" target="TrainNet" local="true">cuirassf.osd\TrainNetButtDimples</Data>
             <Data name="GuardButtDimples" target="Guard" local="true">cuirassf.osd\GuardButtDimples</Data>
         </Slider>
@@ -510,6 +550,8 @@
             <Data name="CuirassTassetsButtUnderFold" target="CuirassTassets" local="true">cuirassf.osd\CuirassTassetsButtUnderFold</Data>
             <Data name="CuirassClothButtUnderFold" target="CuirassCloth" local="true">cuirassf.osd\CuirassClothButtUnderFold</Data>
             <Data name="SkinButtUnderFold" target="Skin" local="true">cuirassf.osd\SkinButtUnderFold</Data>
+            <Data name="MistBackButtUnderFold" target="MistBack" local="true">cuirassf.osd\MistBackButtUnderFold</Data>
+            <Data name="GlintsButtUnderFold" target="Glints" local="true">cuirassf.osd\GlintsButtUnderFold</Data>
             <Data name="GuardButtUnderFold" target="Guard" local="true">cuirassf.osd\GuardButtUnderFold</Data>
         </Slider>
         <Slider name="ButtPressed_v2" invert="false" small="0" big="0">
@@ -520,6 +562,8 @@
             <Data name="CuirassFurButtPressed_v2" target="CuirassFur" local="true">cuirassf.osd\CuirassFurButtPressed_v2</Data>
             <Data name="TabardFurButtPressed_v2" target="TabardFur" local="true">cuirassf.osd\TabardFurButtPressed_v2</Data>
             <Data name="SkinButtPressed_v2" target="Skin" local="true">cuirassf.osd\SkinButtPressed_v2</Data>
+            <Data name="MistBackButtPressed_v2" target="MistBack" local="true">cuirassf.osd\MistBackButtPressed_v2</Data>
+            <Data name="GlintsButtPressed_v2" target="Glints" local="true">cuirassf.osd\GlintsButtPressed_v2</Data>
             <Data name="TrainNetButtPressed_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetButtPressed_v2</Data>
             <Data name="GuardButtPressed_v2" target="Guard" local="true">cuirassf.osd\GuardButtPressed_v2</Data>
         </Slider>
@@ -530,19 +574,27 @@
             <Data name="TabardClothButtNarrow_v2" target="TabardCloth" local="true">cuirassf.osd\TabardClothButtNarrow_v2</Data>
             <Data name="TabardFurButtNarrow_v2" target="TabardFur" local="true">cuirassf.osd\TabardFurButtNarrow_v2</Data>
             <Data name="SkinButtNarrow_v2" target="Skin" local="true">cuirassf.osd\SkinButtNarrow_v2</Data>
+            <Data name="MistBackButtNarrow_v2" target="MistBack" local="true">cuirassf.osd\MistBackButtNarrow_v2</Data>
+            <Data name="GlintsButtNarrow_v2" target="Glints" local="true">cuirassf.osd\GlintsButtNarrow_v2</Data>
             <Data name="TrainNetButtNarrow_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetButtNarrow_v2</Data>
             <Data name="GuardButtNarrow_v2" target="Guard" local="true">cuirassf.osd\GuardButtNarrow_v2</Data>
         </Slider>
         <Slider name="CalfSize" invert="false" small="0" big="0">
             <Data name="SkinCalfSize" target="Skin" local="true">cuirassf.osd\SkinCalfSize</Data>
+            <Data name="MistBackCalfSize" target="MistBack" local="true">cuirassf.osd\MistBackCalfSize</Data>
+            <Data name="GlintsCalfSize" target="Glints" local="true">cuirassf.osd\GlintsCalfSize</Data>
             <Data name="GuardCalfSize" target="Guard" local="true">cuirassf.osd\GuardCalfSize</Data>
         </Slider>
         <Slider name="CalfSmooth" invert="false" small="0" big="0">
             <Data name="SkinCalfSmooth" target="Skin" local="true">cuirassf.osd\SkinCalfSmooth</Data>
+            <Data name="MistBackCalfSmooth" target="MistBack" local="true">cuirassf.osd\MistBackCalfSmooth</Data>
+            <Data name="GlintsCalfSmooth" target="Glints" local="true">cuirassf.osd\GlintsCalfSmooth</Data>
             <Data name="GuardCalfSmooth" target="Guard" local="true">cuirassf.osd\GuardCalfSmooth</Data>
         </Slider>
         <Slider name="CalfFBThicc_v2" invert="false" small="0" big="0">
             <Data name="SkinCalfFBThicc_v2" target="Skin" local="true">cuirassf.osd\SkinCalfFBThicc_v2</Data>
+            <Data name="MistBackCalfFBThicc_v2" target="MistBack" local="true">cuirassf.osd\MistBackCalfFBThicc_v2</Data>
+            <Data name="GlintsCalfFBThicc_v2" target="Glints" local="true">cuirassf.osd\GlintsCalfFBThicc_v2</Data>
             <Data name="GuardCalfFBThicc_v2" target="Guard" local="true">cuirassf.osd\GuardCalfFBThicc_v2</Data>
         </Slider>
         <Slider name="ChestDepth" invert="false" small="0" big="0">
@@ -570,6 +622,9 @@
             <Data name="TabardFurChestWidth" target="TabardFur" local="true">cuirassf.osd\TabardFurChestWidth</Data>
             <Data name="SkinChestWidth" target="Skin" local="true">cuirassf.osd\SkinChestWidth</Data>
             <Data name="GemGlowChestWidth" target="GemGlow" local="true">cuirassf.osd\GemGlowChestWidth</Data>
+            <Data name="MistBackChestWidth" target="MistBack" local="true">cuirassf.osd\MistBackChestWidth</Data>
+            <Data name="MistFrontChestWidth" target="MistFront" local="true">cuirassf.osd\MistFrontChestWidth</Data>
+            <Data name="GlintsChestWidth" target="Glints" local="true">cuirassf.osd\GlintsChestWidth</Data>
             <Data name="TrainNetChestWidth" target="TrainNet" local="true">cuirassf.osd\TrainNetChestWidth</Data>
             <Data name="GuardChestWidth" target="Guard" local="true">cuirassf.osd\GuardChestWidth</Data>
         </Slider>
@@ -578,6 +633,9 @@
             <Data name="CuirassClothChubbyArms" target="CuirassCloth" local="true">cuirassf.osd\CuirassClothChubbyArms</Data>
             <Data name="CuirassFurChubbyArms" target="CuirassFur" local="true">cuirassf.osd\CuirassFurChubbyArms</Data>
             <Data name="SkinChubbyArms" target="Skin" local="true">cuirassf.osd\SkinChubbyArms</Data>
+            <Data name="MistBackChubbyArms" target="MistBack" local="true">cuirassf.osd\MistBackChubbyArms</Data>
+            <Data name="MistFrontChubbyArms" target="MistFront" local="true">cuirassf.osd\MistFrontChubbyArms</Data>
+            <Data name="GlintsChubbyArms" target="Glints" local="true">cuirassf.osd\GlintsChubbyArms</Data>
         </Slider>
         <Slider name="ChubbyButt" invert="false" small="0" big="0">
             <Data name="CuirassPlatesChubbyButt" target="CuirassPlates" local="true">cuirassf.osd\CuirassPlatesChubbyButt</Data>
@@ -587,6 +645,8 @@
             <Data name="CuirassFurChubbyButt" target="CuirassFur" local="true">cuirassf.osd\CuirassFurChubbyButt</Data>
             <Data name="TabardFurChubbyButt" target="TabardFur" local="true">cuirassf.osd\TabardFurChubbyButt</Data>
             <Data name="SkinChubbyButt" target="Skin" local="true">cuirassf.osd\SkinChubbyButt</Data>
+            <Data name="MistBackChubbyButt" target="MistBack" local="true">cuirassf.osd\MistBackChubbyButt</Data>
+            <Data name="GlintsChubbyButt" target="Glints" local="true">cuirassf.osd\GlintsChubbyButt</Data>
             <Data name="TabardNetChubbyButt" target="TabardNet" local="true">cuirassf.osd\TabardNetChubbyButt</Data>
             <Data name="TrainNetChubbyButt" target="TrainNet" local="true">cuirassf.osd\TrainNetChubbyButt</Data>
             <Data name="GuardChubbyButt" target="Guard" local="true">cuirassf.osd\GuardChubbyButt</Data>
@@ -599,6 +659,8 @@
             <Data name="CuirassFurChubbyLegs" target="CuirassFur" local="true">cuirassf.osd\CuirassFurChubbyLegs</Data>
             <Data name="TabardFurChubbyLegs" target="TabardFur" local="true">cuirassf.osd\TabardFurChubbyLegs</Data>
             <Data name="SkinChubbyLegs" target="Skin" local="true">cuirassf.osd\SkinChubbyLegs</Data>
+            <Data name="MistBackChubbyLegs" target="MistBack" local="true">cuirassf.osd\MistBackChubbyLegs</Data>
+            <Data name="GlintsChubbyLegs" target="Glints" local="true">cuirassf.osd\GlintsChubbyLegs</Data>
             <Data name="TabardNetChubbyLegs" target="TabardNet" local="true">cuirassf.osd\TabardNetChubbyLegs</Data>
             <Data name="TrainNetChubbyLegs" target="TrainNet" local="true">cuirassf.osd\TrainNetChubbyLegs</Data>
             <Data name="GuardChubbyLegs" target="Guard" local="true">cuirassf.osd\GuardChubbyLegs</Data>
@@ -612,6 +674,9 @@
             <Data name="TabardFurChubbyWaist" target="TabardFur" local="true">cuirassf.osd\TabardFurChubbyWaist</Data>
             <Data name="SkinChubbyWaist" target="Skin" local="true">cuirassf.osd\SkinChubbyWaist</Data>
             <Data name="GemGlowChubbyWaist" target="GemGlow" local="true">cuirassf.osd\GemGlowChubbyWaist</Data>
+            <Data name="MistBackChubbyWaist" target="MistBack" local="true">cuirassf.osd\MistBackChubbyWaist</Data>
+            <Data name="MistFrontChubbyWaist" target="MistFront" local="true">cuirassf.osd\MistFrontChubbyWaist</Data>
+            <Data name="GlintsChubbyWaist" target="Glints" local="true">cuirassf.osd\GlintsChubbyWaist</Data>
             <Data name="TabardNetChubbyWaist" target="TabardNet" local="true">cuirassf.osd\TabardNetChubbyWaist</Data>
             <Data name="TrainNetChubbyWaist" target="TrainNet" local="true">cuirassf.osd\TrainNetChubbyWaist</Data>
             <Data name="GuardChubbyWaist" target="Guard" local="true">cuirassf.osd\GuardChubbyWaist</Data>
@@ -624,6 +689,8 @@
             <Data name="CuirassFurCrotchBack" target="CuirassFur" local="true">cuirassf.osd\CuirassFurCrotchBack</Data>
             <Data name="TabardFurCrotchBack" target="TabardFur" local="true">cuirassf.osd\TabardFurCrotchBack</Data>
             <Data name="SkinCrotchBack" target="Skin" local="true">cuirassf.osd\SkinCrotchBack</Data>
+            <Data name="MistBackCrotchBack" target="MistBack" local="true">cuirassf.osd\MistBackCrotchBack</Data>
+            <Data name="GlintsCrotchBack" target="Glints" local="true">cuirassf.osd\GlintsCrotchBack</Data>
             <Data name="TabardNetCrotchBack" target="TabardNet" local="true">cuirassf.osd\TabardNetCrotchBack</Data>
             <Data name="TrainNetCrotchBack" target="TrainNet" local="true">cuirassf.osd\TrainNetCrotchBack</Data>
             <Data name="GuardCrotchBack" target="Guard" local="true">cuirassf.osd\GuardCrotchBack</Data>
@@ -649,6 +716,8 @@
             <Data name="CuirassPlatesForearmSize" target="CuirassPlates" local="true">cuirassf.osd\CuirassPlatesForearmSize</Data>
             <Data name="CuirassFurForearmSize" target="CuirassFur" local="true">cuirassf.osd\CuirassFurForearmSize</Data>
             <Data name="SkinForearmSize" target="Skin" local="true">cuirassf.osd\SkinForearmSize</Data>
+            <Data name="MistBackForearmSize" target="MistBack" local="true">cuirassf.osd\MistBackForearmSize</Data>
+            <Data name="GlintsForearmSize" target="Glints" local="true">cuirassf.osd\GlintsForearmSize</Data>
         </Slider>
         <Slider name="Groin" invert="false" small="0" big="0">
             <Data name="CuirassPlatesGroin" target="CuirassPlates" local="true">cuirassf.osd\CuirassPlatesGroin</Data>
@@ -669,6 +738,8 @@
             <Data name="CuirassFurHipBone" target="CuirassFur" local="true">cuirassf.osd\CuirassFurHipBone</Data>
             <Data name="TabardFurHipBone" target="TabardFur" local="true">cuirassf.osd\TabardFurHipBone</Data>
             <Data name="SkinHipBone" target="Skin" local="true">cuirassf.osd\SkinHipBone</Data>
+            <Data name="MistBackHipBone" target="MistBack" local="true">cuirassf.osd\MistBackHipBone</Data>
+            <Data name="GlintsHipBone" target="Glints" local="true">cuirassf.osd\GlintsHipBone</Data>
             <Data name="TabardNetHipBone" target="TabardNet" local="true">cuirassf.osd\TabardNetHipBone</Data>
             <Data name="TrainNetHipBone" target="TrainNet" local="true">cuirassf.osd\TrainNetHipBone</Data>
             <Data name="GuardHipBone" target="Guard" local="true">cuirassf.osd\GuardHipBone</Data>
@@ -685,6 +756,8 @@
             <Data name="GemHeartHipForward" target="GemHeart" local="true">cuirassf.osd\GemHeartHipForward</Data>
             <Data name="GemFireHipForward" target="GemFire" local="true">cuirassf.osd\GemFireHipForward</Data>
             <Data name="GemGlowHipForward" target="GemGlow" local="true">cuirassf.osd\GemGlowHipForward</Data>
+            <Data name="MistBackHipForward" target="MistBack" local="true">cuirassf.osd\MistBackHipForward</Data>
+            <Data name="GlintsHipForward" target="Glints" local="true">cuirassf.osd\GlintsHipForward</Data>
             <Data name="TabardNetHipForward" target="TabardNet" local="true">cuirassf.osd\TabardNetHipForward</Data>
             <Data name="TrainNetHipForward" target="TrainNet" local="true">cuirassf.osd\TrainNetHipForward</Data>
             <Data name="GuardHipForward" target="Guard" local="true">cuirassf.osd\GuardHipForward</Data>
@@ -698,6 +771,8 @@
             <Data name="TabardFurHips" target="TabardFur" local="true">cuirassf.osd\TabardFurHips</Data>
             <Data name="SkinHips" target="Skin" local="true">cuirassf.osd\SkinHips</Data>
             <Data name="GemGlowHips" target="GemGlow" local="true">cuirassf.osd\GemGlowHips</Data>
+            <Data name="MistBackHips" target="MistBack" local="true">cuirassf.osd\MistBackHips</Data>
+            <Data name="GlintsHips" target="Glints" local="true">cuirassf.osd\GlintsHips</Data>
             <Data name="TabardNetHips" target="TabardNet" local="true">cuirassf.osd\TabardNetHips</Data>
             <Data name="TrainNetHips" target="TrainNet" local="true">cuirassf.osd\TrainNetHips</Data>
             <Data name="GuardHips" target="Guard" local="true">cuirassf.osd\GuardHips</Data>
@@ -710,6 +785,8 @@
             <Data name="TabardFurHipUpperWidth" target="TabardFur" local="true">cuirassf.osd\TabardFurHipUpperWidth</Data>
             <Data name="SkinHipUpperWidth" target="Skin" local="true">cuirassf.osd\SkinHipUpperWidth</Data>
             <Data name="GemGlowHipUpperWidth" target="GemGlow" local="true">cuirassf.osd\GemGlowHipUpperWidth</Data>
+            <Data name="MistBackHipUpperWidth" target="MistBack" local="true">cuirassf.osd\MistBackHipUpperWidth</Data>
+            <Data name="GlintsHipUpperWidth" target="Glints" local="true">cuirassf.osd\GlintsHipUpperWidth</Data>
             <Data name="TabardNetHipUpperWidth" target="TabardNet" local="true">cuirassf.osd\TabardNetHipUpperWidth</Data>
             <Data name="TrainNetHipUpperWidth" target="TrainNet" local="true">cuirassf.osd\TrainNetHipUpperWidth</Data>
             <Data name="GuardHipUpperWidth" target="Guard" local="true">cuirassf.osd\GuardHipUpperWidth</Data>
@@ -734,6 +811,8 @@
             <Data name="CuirassFurHipNarrow_v2" target="CuirassFur" local="true">cuirassf.osd\CuirassFurHipNarrow_v2</Data>
             <Data name="TabardFurHipNarrow_v2" target="TabardFur" local="true">cuirassf.osd\TabardFurHipNarrow_v2</Data>
             <Data name="SkinHipNarrow_v2" target="Skin" local="true">cuirassf.osd\SkinHipNarrow_v2</Data>
+            <Data name="MistBackHipNarrow_v2" target="MistBack" local="true">cuirassf.osd\MistBackHipNarrow_v2</Data>
+            <Data name="GlintsHipNarrow_v2" target="Glints" local="true">cuirassf.osd\GlintsHipNarrow_v2</Data>
             <Data name="TabardNetHipNarrow_v2" target="TabardNet" local="true">cuirassf.osd\TabardNetHipNarrow_v2</Data>
             <Data name="TrainNetHipNarrow_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetHipNarrow_v2</Data>
             <Data name="GuardHipNarrow_v2" target="Guard" local="true">cuirassf.osd\GuardHipNarrow_v2</Data>
@@ -742,22 +821,30 @@
             <Data name="CuirassTassetsKneeHeight" target="CuirassTassets" local="true">cuirassf.osd\CuirassTassetsKneeHeight</Data>
             <Data name="CuirassFurKneeHeight" target="CuirassFur" local="true">cuirassf.osd\CuirassFurKneeHeight</Data>
             <Data name="SkinKneeHeight" target="Skin" local="true">cuirassf.osd\SkinKneeHeight</Data>
+            <Data name="MistBackKneeHeight" target="MistBack" local="true">cuirassf.osd\MistBackKneeHeight</Data>
+            <Data name="GlintsKneeHeight" target="Glints" local="true">cuirassf.osd\GlintsKneeHeight</Data>
             <Data name="GuardKneeHeight" target="Guard" local="true">cuirassf.osd\GuardKneeHeight</Data>
         </Slider>
         <Slider name="KneeShape" invert="false" small="0" big="0">
             <Data name="SkinKneeShape" target="Skin" local="true">cuirassf.osd\SkinKneeShape</Data>
+            <Data name="MistBackKneeShape" target="MistBack" local="true">cuirassf.osd\MistBackKneeShape</Data>
+            <Data name="GlintsKneeShape" target="Glints" local="true">cuirassf.osd\GlintsKneeShape</Data>
             <Data name="GuardKneeShape" target="Guard" local="true">cuirassf.osd\GuardKneeShape</Data>
         </Slider>
         <Slider name="KneeTogether_v2" invert="false" small="0" big="0">
             <Data name="CuirassTassetsKneeTogether_v2" target="CuirassTassets" local="true">cuirassf.osd\CuirassTassetsKneeTogether_v2</Data>
             <Data name="CuirassFurKneeTogether_v2" target="CuirassFur" local="true">cuirassf.osd\CuirassFurKneeTogether_v2</Data>
             <Data name="SkinKneeTogether_v2" target="Skin" local="true">cuirassf.osd\SkinKneeTogether_v2</Data>
+            <Data name="MistBackKneeTogether_v2" target="MistBack" local="true">cuirassf.osd\MistBackKneeTogether_v2</Data>
+            <Data name="GlintsKneeTogether_v2" target="Glints" local="true">cuirassf.osd\GlintsKneeTogether_v2</Data>
             <Data name="GuardKneeTogether_v2" target="Guard" local="true">cuirassf.osd\GuardKneeTogether_v2</Data>
         </Slider>
         <Slider name="LegShapeClassic" invert="false" small="0" big="0">
             <Data name="CuirassTassetsLegShapeClassic" target="CuirassTassets" local="true">cuirassf.osd\CuirassTassetsLegShapeClassic</Data>
             <Data name="CuirassFurLegShapeClassic" target="CuirassFur" local="true">cuirassf.osd\CuirassFurLegShapeClassic</Data>
             <Data name="SkinLegShapeClassic" target="Skin" local="true">cuirassf.osd\SkinLegShapeClassic</Data>
+            <Data name="MistBackLegShapeClassic" target="MistBack" local="true">cuirassf.osd\MistBackLegShapeClassic</Data>
+            <Data name="GlintsLegShapeClassic" target="Glints" local="true">cuirassf.osd\GlintsLegShapeClassic</Data>
             <Data name="GuardLegShapeClassic" target="Guard" local="true">cuirassf.osd\GuardLegShapeClassic</Data>
         </Slider>
         <Slider name="LegsThin" invert="false" small="0" big="0">
@@ -767,6 +854,8 @@
             <Data name="CuirassFurLegsThin" target="CuirassFur" local="true">cuirassf.osd\CuirassFurLegsThin</Data>
             <Data name="TabardFurLegsThin" target="TabardFur" local="true">cuirassf.osd\TabardFurLegsThin</Data>
             <Data name="SkinLegsThin" target="Skin" local="true">cuirassf.osd\SkinLegsThin</Data>
+            <Data name="MistBackLegsThin" target="MistBack" local="true">cuirassf.osd\MistBackLegsThin</Data>
+            <Data name="GlintsLegsThin" target="Glints" local="true">cuirassf.osd\GlintsLegsThin</Data>
             <Data name="TrainNetLegsThin" target="TrainNet" local="true">cuirassf.osd\TrainNetLegsThin</Data>
             <Data name="GuardLegsThin" target="Guard" local="true">cuirassf.osd\GuardLegsThin</Data>
         </Slider>
@@ -791,6 +880,9 @@
             <Data name="CuirassClothMuscleArms" target="CuirassCloth" local="true">cuirassf.osd\CuirassClothMuscleArms</Data>
             <Data name="CuirassFurMuscleArms" target="CuirassFur" local="true">cuirassf.osd\CuirassFurMuscleArms</Data>
             <Data name="SkinMuscleArms" target="Skin" local="true">cuirassf.osd\SkinMuscleArms</Data>
+            <Data name="MistBackMuscleArms" target="MistBack" local="true">cuirassf.osd\MistBackMuscleArms</Data>
+            <Data name="MistFrontMuscleArms" target="MistFront" local="true">cuirassf.osd\MistFrontMuscleArms</Data>
+            <Data name="GlintsMuscleArms" target="Glints" local="true">cuirassf.osd\GlintsMuscleArms</Data>
         </Slider>
         <Slider name="MuscleButt" invert="false" small="0" big="0">
             <Data name="CuirassPlatesMuscleButt" target="CuirassPlates" local="true">cuirassf.osd\CuirassPlatesMuscleButt</Data>
@@ -799,6 +891,8 @@
             <Data name="TabardClothMuscleButt" target="TabardCloth" local="true">cuirassf.osd\TabardClothMuscleButt</Data>
             <Data name="TabardFurMuscleButt" target="TabardFur" local="true">cuirassf.osd\TabardFurMuscleButt</Data>
             <Data name="SkinMuscleButt" target="Skin" local="true">cuirassf.osd\SkinMuscleButt</Data>
+            <Data name="MistBackMuscleButt" target="MistBack" local="true">cuirassf.osd\MistBackMuscleButt</Data>
+            <Data name="GlintsMuscleButt" target="Glints" local="true">cuirassf.osd\GlintsMuscleButt</Data>
             <Data name="TrainNetMuscleButt" target="TrainNet" local="true">cuirassf.osd\TrainNetMuscleButt</Data>
             <Data name="GuardMuscleButt" target="Guard" local="true">cuirassf.osd\GuardMuscleButt</Data>
         </Slider>
@@ -809,6 +903,8 @@
             <Data name="CuirassFurMuscleLegs" target="CuirassFur" local="true">cuirassf.osd\CuirassFurMuscleLegs</Data>
             <Data name="TabardFurMuscleLegs" target="TabardFur" local="true">cuirassf.osd\TabardFurMuscleLegs</Data>
             <Data name="SkinMuscleLegs" target="Skin" local="true">cuirassf.osd\SkinMuscleLegs</Data>
+            <Data name="MistBackMuscleLegs" target="MistBack" local="true">cuirassf.osd\MistBackMuscleLegs</Data>
+            <Data name="GlintsMuscleLegs" target="Glints" local="true">cuirassf.osd\GlintsMuscleLegs</Data>
             <Data name="TrainNetMuscleLegs" target="TrainNet" local="true">cuirassf.osd\TrainNetMuscleLegs</Data>
             <Data name="GuardMuscleLegs" target="Guard" local="true">cuirassf.osd\GuardMuscleLegs</Data>
         </Slider>
@@ -829,6 +925,9 @@
             <Data name="CuirassFurMuscleBack_v2" target="CuirassFur" local="true">cuirassf.osd\CuirassFurMuscleBack_v2</Data>
             <Data name="TabardFurMuscleBack_v2" target="TabardFur" local="true">cuirassf.osd\TabardFurMuscleBack_v2</Data>
             <Data name="SkinMuscleBack_v2" target="Skin" local="true">cuirassf.osd\SkinMuscleBack_v2</Data>
+            <Data name="MistBackMuscleBack_v2" target="MistBack" local="true">cuirassf.osd\MistBackMuscleBack_v2</Data>
+            <Data name="MistFrontMuscleBack_v2" target="MistFront" local="true">cuirassf.osd\MistFrontMuscleBack_v2</Data>
+            <Data name="GlintsMuscleBack_v2" target="Glints" local="true">cuirassf.osd\GlintsMuscleBack_v2</Data>
             <Data name="TrainNetMuscleBack_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetMuscleBack_v2</Data>
             <Data name="GuardMuscleBack_v2" target="Guard" local="true">cuirassf.osd\GuardMuscleBack_v2</Data>
         </Slider>
@@ -853,6 +952,9 @@
             <Data name="CuirassClothMuscleMoreArms_v2" target="CuirassCloth" local="true">cuirassf.osd\CuirassClothMuscleMoreArms_v2</Data>
             <Data name="CuirassFurMuscleMoreArms_v2" target="CuirassFur" local="true">cuirassf.osd\CuirassFurMuscleMoreArms_v2</Data>
             <Data name="SkinMuscleMoreArms_v2" target="Skin" local="true">cuirassf.osd\SkinMuscleMoreArms_v2</Data>
+            <Data name="MistBackMuscleMoreArms_v2" target="MistBack" local="true">cuirassf.osd\MistBackMuscleMoreArms_v2</Data>
+            <Data name="MistFrontMuscleMoreArms_v2" target="MistFront" local="true">cuirassf.osd\MistFrontMuscleMoreArms_v2</Data>
+            <Data name="GlintsMuscleMoreArms_v2" target="Glints" local="true">cuirassf.osd\GlintsMuscleMoreArms_v2</Data>
         </Slider>
         <Slider name="MuscleMoreLegs_v2" invert="false" small="0" big="0">
             <Data name="CuirassPlatesMuscleMoreLegs_v2" target="CuirassPlates" local="true">cuirassf.osd\CuirassPlatesMuscleMoreLegs_v2</Data>
@@ -862,6 +964,8 @@
             <Data name="CuirassFurMuscleMoreLegs_v2" target="CuirassFur" local="true">cuirassf.osd\CuirassFurMuscleMoreLegs_v2</Data>
             <Data name="TabardFurMuscleMoreLegs_v2" target="TabardFur" local="true">cuirassf.osd\TabardFurMuscleMoreLegs_v2</Data>
             <Data name="SkinMuscleMoreLegs_v2" target="Skin" local="true">cuirassf.osd\SkinMuscleMoreLegs_v2</Data>
+            <Data name="MistBackMuscleMoreLegs_v2" target="MistBack" local="true">cuirassf.osd\MistBackMuscleMoreLegs_v2</Data>
+            <Data name="GlintsMuscleMoreLegs_v2" target="Glints" local="true">cuirassf.osd\GlintsMuscleMoreLegs_v2</Data>
             <Data name="TabardNetMuscleMoreLegs_v2" target="TabardNet" local="true">cuirassf.osd\TabardNetMuscleMoreLegs_v2</Data>
             <Data name="TrainNetMuscleMoreLegs_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetMuscleMoreLegs_v2</Data>
             <Data name="GuardMuscleMoreLegs_v2" target="Guard" local="true">cuirassf.osd\GuardMuscleMoreLegs_v2</Data>
@@ -881,6 +985,9 @@
             <Data name="CuirassClothNeckSeam" target="CuirassCloth" local="true">cuirassf.osd\CuirassClothNeckSeam</Data>
             <Data name="CuirassFurNeckSeam" target="CuirassFur" local="true">cuirassf.osd\CuirassFurNeckSeam</Data>
             <Data name="SkinNeckSeam" target="Skin" local="true">cuirassf.osd\SkinNeckSeam</Data>
+            <Data name="MistBackNeckSeam" target="MistBack" local="true">cuirassf.osd\MistBackNeckSeam</Data>
+            <Data name="MistFrontNeckSeam" target="MistFront" local="true">cuirassf.osd\MistFrontNeckSeam</Data>
+            <Data name="GlintsNeckSeam" target="Glints" local="true">cuirassf.osd\GlintsNeckSeam</Data>
         </Slider>
         <Slider name="NipBGone" invert="false" small="0" big="0">
             <Data name="CuirassPlatesNipBGone" target="CuirassPlates" local="true">cuirassf.osd\CuirassPlatesNipBGone</Data>
@@ -1024,6 +1131,8 @@
             <Data name="CuirassFurRoundAss" target="CuirassFur" local="true">cuirassf.osd\CuirassFurRoundAss</Data>
             <Data name="TabardFurRoundAss" target="TabardFur" local="true">cuirassf.osd\TabardFurRoundAss</Data>
             <Data name="SkinRoundAss" target="Skin" local="true">cuirassf.osd\SkinRoundAss</Data>
+            <Data name="MistBackRoundAss" target="MistBack" local="true">cuirassf.osd\MistBackRoundAss</Data>
+            <Data name="GlintsRoundAss" target="Glints" local="true">cuirassf.osd\GlintsRoundAss</Data>
             <Data name="TrainNetRoundAss" target="TrainNet" local="true">cuirassf.osd\TrainNetRoundAss</Data>
             <Data name="GuardRoundAss" target="Guard" local="true">cuirassf.osd\GuardRoundAss</Data>
         </Slider>
@@ -1032,12 +1141,18 @@
             <Data name="CuirassClothShoulderSmooth" target="CuirassCloth" local="true">cuirassf.osd\CuirassClothShoulderSmooth</Data>
             <Data name="CuirassFurShoulderSmooth" target="CuirassFur" local="true">cuirassf.osd\CuirassFurShoulderSmooth</Data>
             <Data name="SkinShoulderSmooth" target="Skin" local="true">cuirassf.osd\SkinShoulderSmooth</Data>
+            <Data name="MistBackShoulderSmooth" target="MistBack" local="true">cuirassf.osd\MistBackShoulderSmooth</Data>
+            <Data name="MistFrontShoulderSmooth" target="MistFront" local="true">cuirassf.osd\MistFrontShoulderSmooth</Data>
+            <Data name="GlintsShoulderSmooth" target="Glints" local="true">cuirassf.osd\GlintsShoulderSmooth</Data>
         </Slider>
         <Slider name="ShoulderTweak" invert="false" small="0" big="0">
             <Data name="CuirassPlatesShoulderTweak" target="CuirassPlates" local="true">cuirassf.osd\CuirassPlatesShoulderTweak</Data>
             <Data name="CuirassClothShoulderTweak" target="CuirassCloth" local="true">cuirassf.osd\CuirassClothShoulderTweak</Data>
             <Data name="CuirassFurShoulderTweak" target="CuirassFur" local="true">cuirassf.osd\CuirassFurShoulderTweak</Data>
             <Data name="SkinShoulderTweak" target="Skin" local="true">cuirassf.osd\SkinShoulderTweak</Data>
+            <Data name="MistBackShoulderTweak" target="MistBack" local="true">cuirassf.osd\MistBackShoulderTweak</Data>
+            <Data name="MistFrontShoulderTweak" target="MistFront" local="true">cuirassf.osd\MistFrontShoulderTweak</Data>
+            <Data name="GlintsShoulderTweak" target="Glints" local="true">cuirassf.osd\GlintsShoulderTweak</Data>
         </Slider>
         <Slider name="ShoulderWidth" invert="false" small="0" big="0">
             <Data name="CuirassPlatesShoulderWidth" target="CuirassPlates" local="true">cuirassf.osd\CuirassPlatesShoulderWidth</Data>
@@ -1045,6 +1160,9 @@
             <Data name="CuirassFurShoulderWidth" target="CuirassFur" local="true">cuirassf.osd\CuirassFurShoulderWidth</Data>
             <Data name="SkinShoulderWidth" target="Skin" local="true">cuirassf.osd\SkinShoulderWidth</Data>
             <Data name="GemGlowShoulderWidth" target="GemGlow" local="true">cuirassf.osd\GemGlowShoulderWidth</Data>
+            <Data name="MistBackShoulderWidth" target="MistBack" local="true">cuirassf.osd\MistBackShoulderWidth</Data>
+            <Data name="MistFrontShoulderWidth" target="MistFront" local="true">cuirassf.osd\MistFrontShoulderWidth</Data>
+            <Data name="GlintsShoulderWidth" target="Glints" local="true">cuirassf.osd\GlintsShoulderWidth</Data>
         </Slider>
         <Slider name="SlimThighs" invert="false" small="0" big="0">
             <Data name="CuirassPlatesSlimThighs" target="CuirassPlates" local="true">cuirassf.osd\CuirassPlatesSlimThighs</Data>
@@ -1054,6 +1172,8 @@
             <Data name="CuirassFurSlimThighs" target="CuirassFur" local="true">cuirassf.osd\CuirassFurSlimThighs</Data>
             <Data name="TabardFurSlimThighs" target="TabardFur" local="true">cuirassf.osd\TabardFurSlimThighs</Data>
             <Data name="SkinSlimThighs" target="Skin" local="true">cuirassf.osd\SkinSlimThighs</Data>
+            <Data name="MistBackSlimThighs" target="MistBack" local="true">cuirassf.osd\MistBackSlimThighs</Data>
+            <Data name="GlintsSlimThighs" target="Glints" local="true">cuirassf.osd\GlintsSlimThighs</Data>
             <Data name="TabardNetSlimThighs" target="TabardNet" local="true">cuirassf.osd\TabardNetSlimThighs</Data>
             <Data name="TrainNetSlimThighs" target="TrainNet" local="true">cuirassf.osd\TrainNetSlimThighs</Data>
             <Data name="GuardSlimThighs" target="Guard" local="true">cuirassf.osd\GuardSlimThighs</Data>
@@ -1082,6 +1202,8 @@
             <Data name="CuirassFurThighs" target="CuirassFur" local="true">cuirassf.osd\CuirassFurThighs</Data>
             <Data name="TabardFurThighs" target="TabardFur" local="true">cuirassf.osd\TabardFurThighs</Data>
             <Data name="SkinThighs" target="Skin" local="true">cuirassf.osd\SkinThighs</Data>
+            <Data name="MistBackThighs" target="MistBack" local="true">cuirassf.osd\MistBackThighs</Data>
+            <Data name="GlintsThighs" target="Glints" local="true">cuirassf.osd\GlintsThighs</Data>
             <Data name="TabardNetThighs" target="TabardNet" local="true">cuirassf.osd\TabardNetThighs</Data>
             <Data name="TrainNetThighs" target="TrainNet" local="true">cuirassf.osd\TrainNetThighs</Data>
             <Data name="GuardThighs" target="Guard" local="true">cuirassf.osd\GuardThighs</Data>
@@ -1093,6 +1215,8 @@
             <Data name="CuirassFurThighOutsideThicc_v2" target="CuirassFur" local="true">cuirassf.osd\CuirassFurThighOutsideThicc_v2</Data>
             <Data name="TabardFurThighOutsideThicc_v2" target="TabardFur" local="true">cuirassf.osd\TabardFurThighOutsideThicc_v2</Data>
             <Data name="SkinThighOutsideThicc_v2" target="Skin" local="true">cuirassf.osd\SkinThighOutsideThicc_v2</Data>
+            <Data name="MistBackThighOutsideThicc_v2" target="MistBack" local="true">cuirassf.osd\MistBackThighOutsideThicc_v2</Data>
+            <Data name="GlintsThighOutsideThicc_v2" target="Glints" local="true">cuirassf.osd\GlintsThighOutsideThicc_v2</Data>
             <Data name="TrainNetThighOutsideThicc_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetThighOutsideThicc_v2</Data>
             <Data name="GuardThighOutsideThicc_v2" target="Guard" local="true">cuirassf.osd\GuardThighOutsideThicc_v2</Data>
         </Slider>
@@ -1101,6 +1225,8 @@
             <Data name="CuirassClothThighInsideThicc_v2" target="CuirassCloth" local="true">cuirassf.osd\CuirassClothThighInsideThicc_v2</Data>
             <Data name="CuirassFurThighInsideThicc_v2" target="CuirassFur" local="true">cuirassf.osd\CuirassFurThighInsideThicc_v2</Data>
             <Data name="SkinThighInsideThicc_v2" target="Skin" local="true">cuirassf.osd\SkinThighInsideThicc_v2</Data>
+            <Data name="MistBackThighInsideThicc_v2" target="MistBack" local="true">cuirassf.osd\MistBackThighInsideThicc_v2</Data>
+            <Data name="GlintsThighInsideThicc_v2" target="Glints" local="true">cuirassf.osd\GlintsThighInsideThicc_v2</Data>
             <Data name="GuardThighInsideThicc_v2" target="Guard" local="true">cuirassf.osd\GuardThighInsideThicc_v2</Data>
         </Slider>
         <Slider name="ThighFBThicc_v2" invert="false" small="0" big="0">
@@ -1110,6 +1236,8 @@
             <Data name="CuirassFurThighFBThicc_v2" target="CuirassFur" local="true">cuirassf.osd\CuirassFurThighFBThicc_v2</Data>
             <Data name="TabardFurThighFBThicc_v2" target="TabardFur" local="true">cuirassf.osd\TabardFurThighFBThicc_v2</Data>
             <Data name="SkinThighFBThicc_v2" target="Skin" local="true">cuirassf.osd\SkinThighFBThicc_v2</Data>
+            <Data name="MistBackThighFBThicc_v2" target="MistBack" local="true">cuirassf.osd\MistBackThighFBThicc_v2</Data>
+            <Data name="GlintsThighFBThicc_v2" target="Glints" local="true">cuirassf.osd\GlintsThighFBThicc_v2</Data>
             <Data name="TrainNetThighFBThicc_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetThighFBThicc_v2</Data>
             <Data name="GuardThighFBThicc_v2" target="Guard" local="true">cuirassf.osd\GuardThighFBThicc_v2</Data>
         </Slider>
@@ -1121,6 +1249,8 @@
             <Data name="CuirassFurLegSpread_v2" target="CuirassFur" local="true">cuirassf.osd\CuirassFurLegSpread_v2</Data>
             <Data name="TabardFurLegSpread_v2" target="TabardFur" local="true">cuirassf.osd\TabardFurLegSpread_v2</Data>
             <Data name="SkinLegSpread_v2" target="Skin" local="true">cuirassf.osd\SkinLegSpread_v2</Data>
+            <Data name="MistBackLegSpread_v2" target="MistBack" local="true">cuirassf.osd\MistBackLegSpread_v2</Data>
+            <Data name="GlintsLegSpread_v2" target="Glints" local="true">cuirassf.osd\GlintsLegSpread_v2</Data>
             <Data name="TabardNetLegSpread_v2" target="TabardNet" local="true">cuirassf.osd\TabardNetLegSpread_v2</Data>
             <Data name="TrainNetLegSpread_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetLegSpread_v2</Data>
             <Data name="GuardLegSpread_v2" target="Guard" local="true">cuirassf.osd\GuardLegSpread_v2</Data>
@@ -1147,6 +1277,8 @@
             <Data name="TabardFurUNPHip_v2" target="TabardFur" local="true">cuirassf.osd\TabardFurUNPHip_v2</Data>
             <Data name="SkinUNPHip_v2" target="Skin" local="true">cuirassf.osd\SkinUNPHip_v2</Data>
             <Data name="GemGlowUNPHip_v2" target="GemGlow" local="true">cuirassf.osd\GemGlowUNPHip_v2</Data>
+            <Data name="MistBackUNPHip_v2" target="MistBack" local="true">cuirassf.osd\MistBackUNPHip_v2</Data>
+            <Data name="GlintsUNPHip_v2" target="Glints" local="true">cuirassf.osd\GlintsUNPHip_v2</Data>
             <Data name="TabardNetUNPHip_v2" target="TabardNet" local="true">cuirassf.osd\TabardNetUNPHip_v2</Data>
             <Data name="TrainNetUNPHip_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetUNPHip_v2</Data>
             <Data name="GuardUNPHip_v2" target="Guard" local="true">cuirassf.osd\GuardUNPHip_v2</Data>
@@ -1160,6 +1292,9 @@
             <Data name="TabardFurWaist" target="TabardFur" local="true">cuirassf.osd\TabardFurWaist</Data>
             <Data name="SkinWaist" target="Skin" local="true">cuirassf.osd\SkinWaist</Data>
             <Data name="GemGlowWaist" target="GemGlow" local="true">cuirassf.osd\GemGlowWaist</Data>
+            <Data name="MistBackWaist" target="MistBack" local="true">cuirassf.osd\MistBackWaist</Data>
+            <Data name="MistFrontWaist" target="MistFront" local="true">cuirassf.osd\MistFrontWaist</Data>
+            <Data name="GlintsWaist" target="Glints" local="true">cuirassf.osd\GlintsWaist</Data>
             <Data name="TabardNetWaist" target="TabardNet" local="true">cuirassf.osd\TabardNetWaist</Data>
             <Data name="TrainNetWaist" target="TrainNet" local="true">cuirassf.osd\TrainNetWaist</Data>
             <Data name="GuardWaist" target="Guard" local="true">cuirassf.osd\GuardWaist</Data>
@@ -1176,6 +1311,8 @@
             <Data name="GemHeartWaistHeight" target="GemHeart" local="true">cuirassf.osd\GemHeartWaistHeight</Data>
             <Data name="GemFireWaistHeight" target="GemFire" local="true">cuirassf.osd\GemFireWaistHeight</Data>
             <Data name="GemGlowWaistHeight" target="GemGlow" local="true">cuirassf.osd\GemGlowWaistHeight</Data>
+            <Data name="MistBackWaistHeight" target="MistBack" local="true">cuirassf.osd\MistBackWaistHeight</Data>
+            <Data name="GlintsWaistHeight" target="Glints" local="true">cuirassf.osd\GlintsWaistHeight</Data>
             <Data name="TabardNetWaistHeight" target="TabardNet" local="true">cuirassf.osd\TabardNetWaistHeight</Data>
             <Data name="TrainNetWaistHeight" target="TrainNet" local="true">cuirassf.osd\TrainNetWaistHeight</Data>
             <Data name="GuardWaistHeight" target="Guard" local="true">cuirassf.osd\GuardWaistHeight</Data>
@@ -1200,6 +1337,8 @@
             <Data name="CuirassFur7BLeg_v2" target="CuirassFur" local="true">cuirassf.osd\CuirassFur7BLeg_v2</Data>
             <Data name="TabardFur7BLeg_v2" target="TabardFur" local="true">cuirassf.osd\TabardFur7BLeg_v2</Data>
             <Data name="Skin7BLeg_v2" target="Skin" local="true">cuirassf.osd\Skin7BLeg_v2</Data>
+            <Data name="MistBack7BLeg_v2" target="MistBack" local="true">cuirassf.osd\MistBack7BLeg_v2</Data>
+            <Data name="Glints7BLeg_v2" target="Glints" local="true">cuirassf.osd\Glints7BLeg_v2</Data>
             <Data name="TrainNet7BLeg_v2" target="TrainNet" local="true">cuirassf.osd\TrainNet7BLeg_v2</Data>
             <Data name="Guard7BLeg_v2" target="Guard" local="true">cuirassf.osd\Guard7BLeg_v2</Data>
         </Slider>
@@ -1212,6 +1351,8 @@
             <Data name="TabardFur7B Lower" target="TabardFur" local="true">cuirassf.osd\TabardFur7B Lower</Data>
             <Data name="Skin7B Lower" target="Skin" local="true">cuirassf.osd\Skin7B Lower</Data>
             <Data name="GemGlow7B Lower" target="GemGlow" local="true">cuirassf.osd\GemGlow7B Lower</Data>
+            <Data name="MistBack7B Lower" target="MistBack" local="true">cuirassf.osd\MistBack7B Lower</Data>
+            <Data name="Glints7B Lower" target="Glints" local="true">cuirassf.osd\Glints7B Lower</Data>
             <Data name="TabardNet7B Lower" target="TabardNet" local="true">cuirassf.osd\TabardNet7B Lower</Data>
             <Data name="TrainNet7B Lower" target="TrainNet" local="true">cuirassf.osd\TrainNet7B Lower</Data>
             <Data name="Guard7B Lower" target="Guard" local="true">cuirassf.osd\Guard7B Lower</Data>
@@ -1225,6 +1366,9 @@
             <Data name="GemHeart7B Upper" target="GemHeart" local="true">cuirassf.osd\GemHeart7B Upper</Data>
             <Data name="GemFire7B Upper" target="GemFire" local="true">cuirassf.osd\GemFire7B Upper</Data>
             <Data name="GemGlow7B Upper" target="GemGlow" local="true">cuirassf.osd\GemGlow7B Upper</Data>
+            <Data name="MistBack7B Upper" target="MistBack" local="true">cuirassf.osd\MistBack7B Upper</Data>
+            <Data name="MistFront7B Upper" target="MistFront" local="true">cuirassf.osd\MistFront7B Upper</Data>
+            <Data name="Glints7B Upper" target="Glints" local="true">cuirassf.osd\Glints7B Upper</Data>
         </Slider>
         <Slider name="VanillaSSEHi" invert="false" small="0" big="0">
             <Data name="CuirassPlatesVanillaSSEHi" target="CuirassPlates" local="true">cuirassf.osd\CuirassPlatesVanillaSSEHi</Data>
@@ -1238,6 +1382,9 @@
             <Data name="GemHeartVanillaSSEHi" target="GemHeart" local="true">cuirassf.osd\GemHeartVanillaSSEHi</Data>
             <Data name="GemFireVanillaSSEHi" target="GemFire" local="true">cuirassf.osd\GemFireVanillaSSEHi</Data>
             <Data name="GemGlowVanillaSSEHi" target="GemGlow" local="true">cuirassf.osd\GemGlowVanillaSSEHi</Data>
+            <Data name="MistBackVanillaSSEHi" target="MistBack" local="true">cuirassf.osd\MistBackVanillaSSEHi</Data>
+            <Data name="MistFrontVanillaSSEHi" target="MistFront" local="true">cuirassf.osd\MistFrontVanillaSSEHi</Data>
+            <Data name="GlintsVanillaSSEHi" target="Glints" local="true">cuirassf.osd\GlintsVanillaSSEHi</Data>
             <Data name="TabardNetVanillaSSEHi" target="TabardNet" local="true">cuirassf.osd\TabardNetVanillaSSEHi</Data>
             <Data name="TrainNetVanillaSSEHi" target="TrainNet" local="true">cuirassf.osd\TrainNetVanillaSSEHi</Data>
             <Data name="GuardVanillaSSEHi" target="Guard" local="true">cuirassf.osd\GuardVanillaSSEHi</Data>
@@ -1254,6 +1401,9 @@
             <Data name="GemHeartVanillaSSELo" target="GemHeart" local="true">cuirassf.osd\GemHeartVanillaSSELo</Data>
             <Data name="GemFireVanillaSSELo" target="GemFire" local="true">cuirassf.osd\GemFireVanillaSSELo</Data>
             <Data name="GemGlowVanillaSSELo" target="GemGlow" local="true">cuirassf.osd\GemGlowVanillaSSELo</Data>
+            <Data name="MistBackVanillaSSELo" target="MistBack" local="true">cuirassf.osd\MistBackVanillaSSELo</Data>
+            <Data name="MistFrontVanillaSSELo" target="MistFront" local="true">cuirassf.osd\MistFrontVanillaSSELo</Data>
+            <Data name="GlintsVanillaSSELo" target="Glints" local="true">cuirassf.osd\GlintsVanillaSSELo</Data>
             <Data name="TabardNetVanillaSSELo" target="TabardNet" local="true">cuirassf.osd\TabardNetVanillaSSELo</Data>
             <Data name="TrainNetVanillaSSELo" target="TrainNet" local="true">cuirassf.osd\TrainNetVanillaSSELo</Data>
             <Data name="GuardVanillaSSELo" target="Guard" local="true">cuirassf.osd\GuardVanillaSSELo</Data>
@@ -1270,6 +1420,8 @@
             <Data name="GemHeartOldBaseShape" target="GemHeart" local="true">cuirassf.osd\GemHeartOldBaseShape</Data>
             <Data name="GemFireOldBaseShape" target="GemFire" local="true">cuirassf.osd\GemFireOldBaseShape</Data>
             <Data name="GemGlowOldBaseShape" target="GemGlow" local="true">cuirassf.osd\GemGlowOldBaseShape</Data>
+            <Data name="MistBackOldBaseShape" target="MistBack" local="true">cuirassf.osd\MistBackOldBaseShape</Data>
+            <Data name="GlintsOldBaseShape" target="Glints" local="true">cuirassf.osd\GlintsOldBaseShape</Data>
             <Data name="TabardNetOldBaseShape" target="TabardNet" local="true">cuirassf.osd\TabardNetOldBaseShape</Data>
             <Data name="TrainNetOldBaseShape" target="TrainNet" local="true">cuirassf.osd\TrainNetOldBaseShape</Data>
             <Data name="GuardOldBaseShape" target="Guard" local="true">cuirassf.osd\GuardOldBaseShape</Data>
@@ -1527,6 +1679,9 @@
         <Shape target="GemHeart">GemHeart</Shape>
         <Shape target="GemFire">GemFire</Shape>
         <Shape target="GemGlow">GemGlow</Shape>
+        <Shape target="MistBack">MistBack</Shape>
+        <Shape target="MistFront">MistFront</Shape>
+        <Shape target="Glints">Glints</Shape>
         <Shape target="TabardNet">TabardNet</Shape>
         <Shape target="TrainNet">TrainNet</Shape>
         <Shape target="Guard">Guard</Shape>
@@ -1542,6 +1697,9 @@
             <Data name="GemHeartWeight" target="GemHeart" local="true">cuirassm.osd\GemHeartWeight</Data>
             <Data name="GemFireWeight" target="GemFire" local="true">cuirassm.osd\GemFireWeight</Data>
             <Data name="GemGlowWeight" target="GemGlow" local="true">cuirassm.osd\GemGlowWeight</Data>
+            <Data name="MistBackWeight" target="MistBack" local="true">cuirassm.osd\MistBackWeight</Data>
+            <Data name="MistFrontWeight" target="MistFront" local="true">cuirassm.osd\MistFrontWeight</Data>
+            <Data name="GlintsWeight" target="Glints" local="true">cuirassm.osd\GlintsWeight</Data>
             <Data name="TabardNetWeight" target="TabardNet" local="true">cuirassm.osd\TabardNetWeight</Data>
             <Data name="TrainNetWeight" target="TrainNet" local="true">cuirassm.osd\TrainNetWeight</Data>
             <Data name="GuardWeight" target="Guard" local="true">cuirassm.osd\GuardWeight</Data>
@@ -1577,6 +1735,9 @@
         <Shape target="GemHeart">GemHeart</Shape>
         <Shape target="GemFire">GemFire</Shape>
         <Shape target="GemGlow">GemGlow</Shape>
+        <Shape target="MistBack">MistBack</Shape>
+        <Shape target="MistFront">MistFront</Shape>
+        <Shape target="Glints">Glints</Shape>
         <Shape target="TabardNet">TabardNet</Shape>
         <Shape target="TrainNet">TrainNet</Shape>
         <Shape target="Guard">Guard</Shape>
@@ -1592,6 +1753,9 @@
             <Data name="GemHeartWeight 0 to 1" target="GemHeart" local="true">cuirassh.osd\GemHeartWeight 0 to 1</Data>
             <Data name="GemFireWeight 0 to 1" target="GemFire" local="true">cuirassh.osd\GemFireWeight 0 to 1</Data>
             <Data name="GemGlowWeight 0 to 1" target="GemGlow" local="true">cuirassh.osd\GemGlowWeight 0 to 1</Data>
+            <Data name="MistBackWeight 0 to 1" target="MistBack" local="true">cuirassh.osd\MistBackWeight 0 to 1</Data>
+            <Data name="MistFrontWeight 0 to 1" target="MistFront" local="true">cuirassh.osd\MistFrontWeight 0 to 1</Data>
+            <Data name="GlintsWeight 0 to 1" target="Glints" local="true">cuirassh.osd\GlintsWeight 0 to 1</Data>
             <Data name="TabardNetWeight 0 to 1" target="TabardNet" local="true">cuirassh.osd\TabardNetWeight 0 to 1</Data>
             <Data name="TrainNetWeight 0 to 1" target="TrainNet" local="true">cuirassh.osd\TrainNetWeight 0 to 1</Data>
             <Data name="GuardWeight 0 to 1" target="Guard" local="true">cuirassh.osd\GuardWeight 0 to 1</Data>
@@ -1608,6 +1772,9 @@
             <Data name="GemHeartChubby" target="GemHeart" local="true">cuirassh.osd\GemHeartChubby</Data>
             <Data name="GemFireChubby" target="GemFire" local="true">cuirassh.osd\GemFireChubby</Data>
             <Data name="GemGlowChubby" target="GemGlow" local="true">cuirassh.osd\GemGlowChubby</Data>
+            <Data name="MistBackChubby" target="MistBack" local="true">cuirassh.osd\MistBackChubby</Data>
+            <Data name="MistFrontChubby" target="MistFront" local="true">cuirassh.osd\MistFrontChubby</Data>
+            <Data name="GlintsChubby" target="Glints" local="true">cuirassh.osd\GlintsChubby</Data>
             <Data name="TabardNetChubby" target="TabardNet" local="true">cuirassh.osd\TabardNetChubby</Data>
             <Data name="TrainNetChubby" target="TrainNet" local="true">cuirassh.osd\TrainNetChubby</Data>
             <Data name="GuardChubby" target="Guard" local="true">cuirassh.osd\GuardChubby</Data>
@@ -1624,6 +1791,9 @@
             <Data name="GemHeartLean" target="GemHeart" local="true">cuirassh.osd\GemHeartLean</Data>
             <Data name="GemFireLean" target="GemFire" local="true">cuirassh.osd\GemFireLean</Data>
             <Data name="GemGlowLean" target="GemGlow" local="true">cuirassh.osd\GemGlowLean</Data>
+            <Data name="MistBackLean" target="MistBack" local="true">cuirassh.osd\MistBackLean</Data>
+            <Data name="MistFrontLean" target="MistFront" local="true">cuirassh.osd\MistFrontLean</Data>
+            <Data name="GlintsLean" target="Glints" local="true">cuirassh.osd\GlintsLean</Data>
             <Data name="TabardNetLean" target="TabardNet" local="true">cuirassh.osd\TabardNetLean</Data>
             <Data name="TrainNetLean" target="TrainNet" local="true">cuirassh.osd\TrainNetLean</Data>
             <Data name="GuardLean" target="Guard" local="true">cuirassh.osd\GuardLean</Data>
@@ -1640,6 +1810,9 @@
             <Data name="GemHeartMuscle" target="GemHeart" local="true">cuirassh.osd\GemHeartMuscle</Data>
             <Data name="GemFireMuscle" target="GemFire" local="true">cuirassh.osd\GemFireMuscle</Data>
             <Data name="GemGlowMuscle" target="GemGlow" local="true">cuirassh.osd\GemGlowMuscle</Data>
+            <Data name="MistBackMuscle" target="MistBack" local="true">cuirassh.osd\MistBackMuscle</Data>
+            <Data name="MistFrontMuscle" target="MistFront" local="true">cuirassh.osd\MistFrontMuscle</Data>
+            <Data name="GlintsMuscle" target="Glints" local="true">cuirassh.osd\GlintsMuscle</Data>
             <Data name="TabardNetMuscle" target="TabardNet" local="true">cuirassh.osd\TabardNetMuscle</Data>
             <Data name="TrainNetMuscle" target="TrainNet" local="true">cuirassh.osd\TrainNetMuscle</Data>
             <Data name="GuardMuscle" target="Guard" local="true">cuirassh.osd\GuardMuscle</Data>
@@ -1656,6 +1829,9 @@
             <Data name="GemHeartSOSlike" target="GemHeart" local="true">cuirassh.osd\GemHeartSOSlike</Data>
             <Data name="GemFireSOSlike" target="GemFire" local="true">cuirassh.osd\GemFireSOSlike</Data>
             <Data name="GemGlowSOSlike" target="GemGlow" local="true">cuirassh.osd\GemGlowSOSlike</Data>
+            <Data name="MistBackSOSlike" target="MistBack" local="true">cuirassh.osd\MistBackSOSlike</Data>
+            <Data name="MistFrontSOSlike" target="MistFront" local="true">cuirassh.osd\MistFrontSOSlike</Data>
+            <Data name="GlintsSOSlike" target="Glints" local="true">cuirassh.osd\GlintsSOSlike</Data>
             <Data name="TabardNetSOSlike" target="TabardNet" local="true">cuirassh.osd\TabardNetSOSlike</Data>
             <Data name="TrainNetSOSlike" target="TrainNet" local="true">cuirassh.osd\TrainNetSOSlike</Data>
             <Data name="GuardSOSlike" target="Guard" local="true">cuirassh.osd\GuardSOSlike</Data>
@@ -1832,12 +2008,18 @@
             <Data name="CuirassPlates2ArmsTraps" target="CuirassPlates2" local="true">cuirassh.osd\CuirassPlates2ArmsTraps</Data>
             <Data name="CuirassClothArmsTraps" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothArmsTraps</Data>
             <Data name="CuirassFurArmsTraps" target="CuirassFur" local="true">cuirassh.osd\CuirassFurArmsTraps</Data>
+            <Data name="MistBackArmsTraps" target="MistBack" local="true">cuirassh.osd\MistBackArmsTraps</Data>
+            <Data name="MistFrontArmsTraps" target="MistFront" local="true">cuirassh.osd\MistFrontArmsTraps</Data>
+            <Data name="GlintsArmsTraps" target="Glints" local="true">cuirassh.osd\GlintsArmsTraps</Data>
         </Slider>
         <Slider name="ArmsTrapsMeat" invert="false" small="0" big="0">
             <Data name="CuirassPlatesArmsTrapsMeat" target="CuirassPlates" local="true">cuirassh.osd\CuirassPlatesArmsTrapsMeat</Data>
             <Data name="CuirassPlates2ArmsTrapsMeat" target="CuirassPlates2" local="true">cuirassh.osd\CuirassPlates2ArmsTrapsMeat</Data>
             <Data name="CuirassClothArmsTrapsMeat" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothArmsTrapsMeat</Data>
             <Data name="CuirassFurArmsTrapsMeat" target="CuirassFur" local="true">cuirassh.osd\CuirassFurArmsTrapsMeat</Data>
+            <Data name="MistBackArmsTrapsMeat" target="MistBack" local="true">cuirassh.osd\MistBackArmsTrapsMeat</Data>
+            <Data name="MistFrontArmsTrapsMeat" target="MistFront" local="true">cuirassh.osd\MistFrontArmsTrapsMeat</Data>
+            <Data name="GlintsArmsTrapsMeat" target="Glints" local="true">cuirassh.osd\GlintsArmsTrapsMeat</Data>
         </Slider>
         <Slider name="ArmsTrapsPush" invert="false" small="0" big="0">
             <Data name="CuirassPlatesArmsTrapsPush" target="CuirassPlates" local="true">cuirassh.osd\CuirassPlatesArmsTrapsPush</Data>
@@ -1850,6 +2032,9 @@
             <Data name="CuirassPlates2ArmsTrapsValleys" target="CuirassPlates2" local="true">cuirassh.osd\CuirassPlates2ArmsTrapsValleys</Data>
             <Data name="CuirassClothArmsTrapsValleys" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothArmsTrapsValleys</Data>
             <Data name="CuirassFurArmsTrapsValleys" target="CuirassFur" local="true">cuirassh.osd\CuirassFurArmsTrapsValleys</Data>
+            <Data name="MistBackArmsTrapsValleys" target="MistBack" local="true">cuirassh.osd\MistBackArmsTrapsValleys</Data>
+            <Data name="MistFrontArmsTrapsValleys" target="MistFront" local="true">cuirassh.osd\MistFrontArmsTrapsValleys</Data>
+            <Data name="GlintsArmsTrapsValleys" target="Glints" local="true">cuirassh.osd\GlintsArmsTrapsValleys</Data>
         </Slider>
         <Slider name="ArmsClavicleCurve" invert="false" small="0" big="0">
             <Data name="CuirassPlatesArmsClavicleCurve" target="CuirassPlates" local="true">cuirassh.osd\CuirassPlatesArmsClavicleCurve</Data>
@@ -1864,30 +2049,45 @@
             <Data name="CuirassClothArmsShoulders" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothArmsShoulders</Data>
             <Data name="CuirassFurArmsShoulders" target="CuirassFur" local="true">cuirassh.osd\CuirassFurArmsShoulders</Data>
             <Data name="GemGlowArmsShoulders" target="GemGlow" local="true">cuirassh.osd\GemGlowArmsShoulders</Data>
+            <Data name="MistBackArmsShoulders" target="MistBack" local="true">cuirassh.osd\MistBackArmsShoulders</Data>
+            <Data name="MistFrontArmsShoulders" target="MistFront" local="true">cuirassh.osd\MistFrontArmsShoulders</Data>
+            <Data name="GlintsArmsShoulders" target="Glints" local="true">cuirassh.osd\GlintsArmsShoulders</Data>
         </Slider>
         <Slider name="ArmsDelts" invert="false" small="0" big="0">
             <Data name="CuirassPlatesArmsDelts" target="CuirassPlates" local="true">cuirassh.osd\CuirassPlatesArmsDelts</Data>
             <Data name="CuirassPlates2ArmsDelts" target="CuirassPlates2" local="true">cuirassh.osd\CuirassPlates2ArmsDelts</Data>
             <Data name="CuirassClothArmsDelts" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothArmsDelts</Data>
             <Data name="CuirassFurArmsDelts" target="CuirassFur" local="true">cuirassh.osd\CuirassFurArmsDelts</Data>
+            <Data name="MistBackArmsDelts" target="MistBack" local="true">cuirassh.osd\MistBackArmsDelts</Data>
+            <Data name="MistFrontArmsDelts" target="MistFront" local="true">cuirassh.osd\MistFrontArmsDelts</Data>
+            <Data name="GlintsArmsDelts" target="Glints" local="true">cuirassh.osd\GlintsArmsDelts</Data>
         </Slider>
         <Slider name="ArmsDeltsBack" invert="false" small="0" big="0">
             <Data name="CuirassPlatesArmsDeltsBack" target="CuirassPlates" local="true">cuirassh.osd\CuirassPlatesArmsDeltsBack</Data>
             <Data name="CuirassPlates2ArmsDeltsBack" target="CuirassPlates2" local="true">cuirassh.osd\CuirassPlates2ArmsDeltsBack</Data>
             <Data name="CuirassClothArmsDeltsBack" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothArmsDeltsBack</Data>
             <Data name="CuirassFurArmsDeltsBack" target="CuirassFur" local="true">cuirassh.osd\CuirassFurArmsDeltsBack</Data>
+            <Data name="MistBackArmsDeltsBack" target="MistBack" local="true">cuirassh.osd\MistBackArmsDeltsBack</Data>
+            <Data name="MistFrontArmsDeltsBack" target="MistFront" local="true">cuirassh.osd\MistFrontArmsDeltsBack</Data>
+            <Data name="GlintsArmsDeltsBack" target="Glints" local="true">cuirassh.osd\GlintsArmsDeltsBack</Data>
         </Slider>
         <Slider name="ArmsDeltsUpper" invert="false" small="0" big="0">
             <Data name="CuirassPlatesArmsDeltsUpper" target="CuirassPlates" local="true">cuirassh.osd\CuirassPlatesArmsDeltsUpper</Data>
             <Data name="CuirassPlates2ArmsDeltsUpper" target="CuirassPlates2" local="true">cuirassh.osd\CuirassPlates2ArmsDeltsUpper</Data>
             <Data name="CuirassClothArmsDeltsUpper" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothArmsDeltsUpper</Data>
             <Data name="CuirassFurArmsDeltsUpper" target="CuirassFur" local="true">cuirassh.osd\CuirassFurArmsDeltsUpper</Data>
+            <Data name="MistBackArmsDeltsUpper" target="MistBack" local="true">cuirassh.osd\MistBackArmsDeltsUpper</Data>
+            <Data name="MistFrontArmsDeltsUpper" target="MistFront" local="true">cuirassh.osd\MistFrontArmsDeltsUpper</Data>
+            <Data name="GlintsArmsDeltsUpper" target="Glints" local="true">cuirassh.osd\GlintsArmsDeltsUpper</Data>
         </Slider>
         <Slider name="ArmsDeltsLower" invert="false" small="0" big="0">
             <Data name="CuirassPlatesArmsDeltsLower" target="CuirassPlates" local="true">cuirassh.osd\CuirassPlatesArmsDeltsLower</Data>
             <Data name="CuirassPlates2ArmsDeltsLower" target="CuirassPlates2" local="true">cuirassh.osd\CuirassPlates2ArmsDeltsLower</Data>
             <Data name="CuirassClothArmsDeltsLower" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothArmsDeltsLower</Data>
             <Data name="CuirassFurArmsDeltsLower" target="CuirassFur" local="true">cuirassh.osd\CuirassFurArmsDeltsLower</Data>
+            <Data name="MistBackArmsDeltsLower" target="MistBack" local="true">cuirassh.osd\MistBackArmsDeltsLower</Data>
+            <Data name="MistFrontArmsDeltsLower" target="MistFront" local="true">cuirassh.osd\MistFrontArmsDeltsLower</Data>
+            <Data name="GlintsArmsDeltsLower" target="Glints" local="true">cuirassh.osd\GlintsArmsDeltsLower</Data>
         </Slider>
         <Slider name="ArmsBiceps" invert="false" small="0" big="100">
             <Data name="CuirassPlatesArmsBiceps" target="CuirassPlates" local="true">cuirassh.osd\CuirassPlatesArmsBiceps</Data>
@@ -1896,12 +2096,18 @@
             <Data name="CuirassClothArmsBiceps" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothArmsBiceps</Data>
             <Data name="CuirassFurArmsBiceps" target="CuirassFur" local="true">cuirassh.osd\CuirassFurArmsBiceps</Data>
             <Data name="TabardFurArmsBiceps" target="TabardFur" local="true">cuirassh.osd\TabardFurArmsBiceps</Data>
+            <Data name="MistBackArmsBiceps" target="MistBack" local="true">cuirassh.osd\MistBackArmsBiceps</Data>
+            <Data name="MistFrontArmsBiceps" target="MistFront" local="true">cuirassh.osd\MistFrontArmsBiceps</Data>
+            <Data name="GlintsArmsBiceps" target="Glints" local="true">cuirassh.osd\GlintsArmsBiceps</Data>
         </Slider>
         <Slider name="ArmsBicepsBack" invert="false" small="0" big="0">
             <Data name="CuirassPlatesArmsBicepsBack" target="CuirassPlates" local="true">cuirassh.osd\CuirassPlatesArmsBicepsBack</Data>
             <Data name="CuirassPlates2ArmsBicepsBack" target="CuirassPlates2" local="true">cuirassh.osd\CuirassPlates2ArmsBicepsBack</Data>
             <Data name="CuirassClothArmsBicepsBack" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothArmsBicepsBack</Data>
             <Data name="CuirassFurArmsBicepsBack" target="CuirassFur" local="true">cuirassh.osd\CuirassFurArmsBicepsBack</Data>
+            <Data name="MistBackArmsBicepsBack" target="MistBack" local="true">cuirassh.osd\MistBackArmsBicepsBack</Data>
+            <Data name="MistFrontArmsBicepsBack" target="MistFront" local="true">cuirassh.osd\MistFrontArmsBicepsBack</Data>
+            <Data name="GlintsArmsBicepsBack" target="Glints" local="true">cuirassh.osd\GlintsArmsBicepsBack</Data>
         </Slider>
         <Slider name="ArmsSide" invert="false" small="0" big="0">
             <Data name="CuirassPlatesArmsSide" target="CuirassPlates" local="true">cuirassh.osd\CuirassPlatesArmsSide</Data>
@@ -1909,6 +2115,9 @@
             <Data name="CuirassTassetsArmsSide" target="CuirassTassets" local="true">cuirassh.osd\CuirassTassetsArmsSide</Data>
             <Data name="CuirassClothArmsSide" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothArmsSide</Data>
             <Data name="CuirassFurArmsSide" target="CuirassFur" local="true">cuirassh.osd\CuirassFurArmsSide</Data>
+            <Data name="MistBackArmsSide" target="MistBack" local="true">cuirassh.osd\MistBackArmsSide</Data>
+            <Data name="MistFrontArmsSide" target="MistFront" local="true">cuirassh.osd\MistFrontArmsSide</Data>
+            <Data name="GlintsArmsSide" target="Glints" local="true">cuirassh.osd\GlintsArmsSide</Data>
         </Slider>
         <Slider name="ArmsBrachio" invert="false" small="0" big="0">
             <Data name="CuirassPlatesArmsBrachio" target="CuirassPlates" local="true">cuirassh.osd\CuirassPlatesArmsBrachio</Data>
@@ -1925,6 +2134,8 @@
             <Data name="TabardClothArmsFore" target="TabardCloth" local="true">cuirassh.osd\TabardClothArmsFore</Data>
             <Data name="CuirassFurArmsFore" target="CuirassFur" local="true">cuirassh.osd\CuirassFurArmsFore</Data>
             <Data name="TabardFurArmsFore" target="TabardFur" local="true">cuirassh.osd\TabardFurArmsFore</Data>
+            <Data name="MistBackArmsFore" target="MistBack" local="true">cuirassh.osd\MistBackArmsFore</Data>
+            <Data name="GlintsArmsFore" target="Glints" local="true">cuirassh.osd\GlintsArmsFore</Data>
             <Data name="TabardNetArmsFore" target="TabardNet" local="true">cuirassh.osd\TabardNetArmsFore</Data>
             <Data name="TrainNetArmsFore" target="TrainNet" local="true">cuirassh.osd\TrainNetArmsFore</Data>
         </Slider>
@@ -1962,6 +2173,9 @@
             <Data name="CuirassClothTorsoBackSize" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothTorsoBackSize</Data>
             <Data name="TabardClothTorsoBackSize" target="TabardCloth" local="true">cuirassh.osd\TabardClothTorsoBackSize</Data>
             <Data name="TabardFurTorsoBackSize" target="TabardFur" local="true">cuirassh.osd\TabardFurTorsoBackSize</Data>
+            <Data name="MistBackTorsoBackSize" target="MistBack" local="true">cuirassh.osd\MistBackTorsoBackSize</Data>
+            <Data name="MistFrontTorsoBackSize" target="MistFront" local="true">cuirassh.osd\MistFrontTorsoBackSize</Data>
+            <Data name="GlintsTorsoBackSize" target="Glints" local="true">cuirassh.osd\GlintsTorsoBackSize</Data>
             <Data name="TabardNetTorsoBackSize" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoBackSize</Data>
             <Data name="TrainNetTorsoBackSize" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoBackSize</Data>
             <Data name="GuardTorsoBackSize" target="Guard" local="true">cuirassh.osd\GuardTorsoBackSize</Data>
@@ -1972,6 +2186,9 @@
             <Data name="CuirassTassetsTorsoBackSlope" target="CuirassTassets" local="true">cuirassh.osd\CuirassTassetsTorsoBackSlope</Data>
             <Data name="CuirassClothTorsoBackSlope" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothTorsoBackSlope</Data>
             <Data name="CuirassFurTorsoBackSlope" target="CuirassFur" local="true">cuirassh.osd\CuirassFurTorsoBackSlope</Data>
+            <Data name="MistBackTorsoBackSlope" target="MistBack" local="true">cuirassh.osd\MistBackTorsoBackSlope</Data>
+            <Data name="MistFrontTorsoBackSlope" target="MistFront" local="true">cuirassh.osd\MistFrontTorsoBackSlope</Data>
+            <Data name="GlintsTorsoBackSlope" target="Glints" local="true">cuirassh.osd\GlintsTorsoBackSlope</Data>
         </Slider>
         <Slider name="TorsoBackShape" invert="false" small="0" big="0">
             <Data name="CuirassPlatesTorsoBackShape" target="CuirassPlates" local="true">cuirassh.osd\CuirassPlatesTorsoBackShape</Data>
@@ -1982,6 +2199,9 @@
             <Data name="CuirassFurTorsoBackShape" target="CuirassFur" local="true">cuirassh.osd\CuirassFurTorsoBackShape</Data>
             <Data name="TabardFurTorsoBackShape" target="TabardFur" local="true">cuirassh.osd\TabardFurTorsoBackShape</Data>
             <Data name="GemGlowTorsoBackShape" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoBackShape</Data>
+            <Data name="MistBackTorsoBackShape" target="MistBack" local="true">cuirassh.osd\MistBackTorsoBackShape</Data>
+            <Data name="MistFrontTorsoBackShape" target="MistFront" local="true">cuirassh.osd\MistFrontTorsoBackShape</Data>
+            <Data name="GlintsTorsoBackShape" target="Glints" local="true">cuirassh.osd\GlintsTorsoBackShape</Data>
             <Data name="TabardNetTorsoBackShape" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoBackShape</Data>
             <Data name="TrainNetTorsoBackShape" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoBackShape</Data>
             <Data name="GuardTorsoBackShape" target="Guard" local="true">cuirassh.osd\GuardTorsoBackShape</Data>
@@ -1992,6 +2212,9 @@
             <Data name="CuirassTassetsTorsoBackCenter" target="CuirassTassets" local="true">cuirassh.osd\CuirassTassetsTorsoBackCenter</Data>
             <Data name="CuirassClothTorsoBackCenter" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothTorsoBackCenter</Data>
             <Data name="CuirassFurTorsoBackCenter" target="CuirassFur" local="true">cuirassh.osd\CuirassFurTorsoBackCenter</Data>
+            <Data name="MistBackTorsoBackCenter" target="MistBack" local="true">cuirassh.osd\MistBackTorsoBackCenter</Data>
+            <Data name="MistFrontTorsoBackCenter" target="MistFront" local="true">cuirassh.osd\MistFrontTorsoBackCenter</Data>
+            <Data name="GlintsTorsoBackCenter" target="Glints" local="true">cuirassh.osd\GlintsTorsoBackCenter</Data>
         </Slider>
         <Slider name="TorsoBackSerratusMid" invert="false" small="0" big="0">
             <Data name="CuirassPlatesTorsoBackSerratusMid" target="CuirassPlates" local="true">cuirassh.osd\CuirassPlatesTorsoBackSerratusMid</Data>
@@ -1999,6 +2222,8 @@
             <Data name="CuirassTassetsTorsoBackSerratusMid" target="CuirassTassets" local="true">cuirassh.osd\CuirassTassetsTorsoBackSerratusMid</Data>
             <Data name="CuirassClothTorsoBackSerratusMid" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothTorsoBackSerratusMid</Data>
             <Data name="TabardClothTorsoBackSerratusMid" target="TabardCloth" local="true">cuirassh.osd\TabardClothTorsoBackSerratusMid</Data>
+            <Data name="MistBackTorsoBackSerratusMid" target="MistBack" local="true">cuirassh.osd\MistBackTorsoBackSerratusMid</Data>
+            <Data name="GlintsTorsoBackSerratusMid" target="Glints" local="true">cuirassh.osd\GlintsTorsoBackSerratusMid</Data>
             <Data name="TabardNetTorsoBackSerratusMid" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoBackSerratusMid</Data>
             <Data name="TrainNetTorsoBackSerratusMid" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoBackSerratusMid</Data>
             <Data name="GuardTorsoBackSerratusMid" target="Guard" local="true">cuirassh.osd\GuardTorsoBackSerratusMid</Data>
@@ -2010,6 +2235,8 @@
             <Data name="CuirassClothTorsoBackObliques" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothTorsoBackObliques</Data>
             <Data name="TabardClothTorsoBackObliques" target="TabardCloth" local="true">cuirassh.osd\TabardClothTorsoBackObliques</Data>
             <Data name="TabardFurTorsoBackObliques" target="TabardFur" local="true">cuirassh.osd\TabardFurTorsoBackObliques</Data>
+            <Data name="MistBackTorsoBackObliques" target="MistBack" local="true">cuirassh.osd\MistBackTorsoBackObliques</Data>
+            <Data name="GlintsTorsoBackObliques" target="Glints" local="true">cuirassh.osd\GlintsTorsoBackObliques</Data>
             <Data name="TabardNetTorsoBackObliques" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoBackObliques</Data>
             <Data name="TrainNetTorsoBackObliques" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoBackObliques</Data>
             <Data name="GuardTorsoBackObliques" target="Guard" local="true">cuirassh.osd\GuardTorsoBackObliques</Data>
@@ -2026,6 +2253,9 @@
             <Data name="GemHeartTorsoMass" target="GemHeart" local="true">cuirassh.osd\GemHeartTorsoMass</Data>
             <Data name="GemFireTorsoMass" target="GemFire" local="true">cuirassh.osd\GemFireTorsoMass</Data>
             <Data name="GemGlowTorsoMass" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoMass</Data>
+            <Data name="MistBackTorsoMass" target="MistBack" local="true">cuirassh.osd\MistBackTorsoMass</Data>
+            <Data name="MistFrontTorsoMass" target="MistFront" local="true">cuirassh.osd\MistFrontTorsoMass</Data>
+            <Data name="GlintsTorsoMass" target="Glints" local="true">cuirassh.osd\GlintsTorsoMass</Data>
             <Data name="TabardNetTorsoMass" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoMass</Data>
             <Data name="TrainNetTorsoMass" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoMass</Data>
             <Data name="GuardTorsoMass" target="Guard" local="true">cuirassh.osd\GuardTorsoMass</Data>
@@ -2039,6 +2269,8 @@
             <Data name="CuirassFurTorsoWidth" target="CuirassFur" local="true">cuirassh.osd\CuirassFurTorsoWidth</Data>
             <Data name="TabardFurTorsoWidth" target="TabardFur" local="true">cuirassh.osd\TabardFurTorsoWidth</Data>
             <Data name="GemGlowTorsoWidth" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoWidth</Data>
+            <Data name="MistBackTorsoWidth" target="MistBack" local="true">cuirassh.osd\MistBackTorsoWidth</Data>
+            <Data name="GlintsTorsoWidth" target="Glints" local="true">cuirassh.osd\GlintsTorsoWidth</Data>
             <Data name="TabardNetTorsoWidth" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoWidth</Data>
             <Data name="TrainNetTorsoWidth" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoWidth</Data>
             <Data name="GuardTorsoWidth" target="Guard" local="true">cuirassh.osd\GuardTorsoWidth</Data>
@@ -2052,6 +2284,8 @@
             <Data name="CuirassFurTorsoLower" target="CuirassFur" local="true">cuirassh.osd\CuirassFurTorsoLower</Data>
             <Data name="TabardFurTorsoLower" target="TabardFur" local="true">cuirassh.osd\TabardFurTorsoLower</Data>
             <Data name="GemGlowTorsoLower" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoLower</Data>
+            <Data name="MistBackTorsoLower" target="MistBack" local="true">cuirassh.osd\MistBackTorsoLower</Data>
+            <Data name="GlintsTorsoLower" target="Glints" local="true">cuirassh.osd\GlintsTorsoLower</Data>
             <Data name="TabardNetTorsoLower" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoLower</Data>
             <Data name="TrainNetTorsoLower" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoLower</Data>
             <Data name="GuardTorsoLower" target="Guard" local="true">cuirassh.osd\GuardTorsoLower</Data>
@@ -2068,6 +2302,9 @@
             <Data name="GemHeartTorsoWaistSize" target="GemHeart" local="true">cuirassh.osd\GemHeartTorsoWaistSize</Data>
             <Data name="GemFireTorsoWaistSize" target="GemFire" local="true">cuirassh.osd\GemFireTorsoWaistSize</Data>
             <Data name="GemGlowTorsoWaistSize" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoWaistSize</Data>
+            <Data name="MistBackTorsoWaistSize" target="MistBack" local="true">cuirassh.osd\MistBackTorsoWaistSize</Data>
+            <Data name="MistFrontTorsoWaistSize" target="MistFront" local="true">cuirassh.osd\MistFrontTorsoWaistSize</Data>
+            <Data name="GlintsTorsoWaistSize" target="Glints" local="true">cuirassh.osd\GlintsTorsoWaistSize</Data>
             <Data name="TabardNetTorsoWaistSize" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoWaistSize</Data>
             <Data name="TrainNetTorsoWaistSize" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoWaistSize</Data>
             <Data name="GuardTorsoWaistSize" target="Guard" local="true">cuirassh.osd\GuardTorsoWaistSize</Data>
@@ -2083,6 +2320,8 @@
             <Data name="GemHeartTorsoWaistHeight" target="GemHeart" local="true">cuirassh.osd\GemHeartTorsoWaistHeight</Data>
             <Data name="GemFireTorsoWaistHeight" target="GemFire" local="true">cuirassh.osd\GemFireTorsoWaistHeight</Data>
             <Data name="GemGlowTorsoWaistHeight" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoWaistHeight</Data>
+            <Data name="MistBackTorsoWaistHeight" target="MistBack" local="true">cuirassh.osd\MistBackTorsoWaistHeight</Data>
+            <Data name="GlintsTorsoWaistHeight" target="Glints" local="true">cuirassh.osd\GlintsTorsoWaistHeight</Data>
             <Data name="TabardNetTorsoWaistHeight" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoWaistHeight</Data>
             <Data name="TrainNetTorsoWaistHeight" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoWaistHeight</Data>
             <Data name="GuardTorsoWaistHeight" target="Guard" local="true">cuirassh.osd\GuardTorsoWaistHeight</Data>
@@ -2095,6 +2334,8 @@
             <Data name="TabardClothTorsoHip" target="TabardCloth" local="true">cuirassh.osd\TabardClothTorsoHip</Data>
             <Data name="CuirassFurTorsoHip" target="CuirassFur" local="true">cuirassh.osd\CuirassFurTorsoHip</Data>
             <Data name="TabardFurTorsoHip" target="TabardFur" local="true">cuirassh.osd\TabardFurTorsoHip</Data>
+            <Data name="MistBackTorsoHip" target="MistBack" local="true">cuirassh.osd\MistBackTorsoHip</Data>
+            <Data name="GlintsTorsoHip" target="Glints" local="true">cuirassh.osd\GlintsTorsoHip</Data>
             <Data name="TabardNetTorsoHip" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoHip</Data>
             <Data name="TrainNetTorsoHip" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoHip</Data>
             <Data name="GuardTorsoHip" target="Guard" local="true">cuirassh.osd\GuardTorsoHip</Data>
@@ -2160,6 +2401,8 @@
             <Data name="GemHeartTorsoBellyChub" target="GemHeart" local="true">cuirassh.osd\GemHeartTorsoBellyChub</Data>
             <Data name="GemFireTorsoBellyChub" target="GemFire" local="true">cuirassh.osd\GemFireTorsoBellyChub</Data>
             <Data name="GemGlowTorsoBellyChub" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoBellyChub</Data>
+            <Data name="MistBackTorsoBellyChub" target="MistBack" local="true">cuirassh.osd\MistBackTorsoBellyChub</Data>
+            <Data name="GlintsTorsoBellyChub" target="Glints" local="true">cuirassh.osd\GlintsTorsoBellyChub</Data>
             <Data name="TabardNetTorsoBellyChub" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoBellyChub</Data>
             <Data name="TrainNetTorsoBellyChub" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoBellyChub</Data>
             <Data name="GuardTorsoBellyChub" target="Guard" local="true">cuirassh.osd\GuardTorsoBellyChub</Data>
@@ -2173,6 +2416,8 @@
             <Data name="CuirassFurTorsoBellyLHandles" target="CuirassFur" local="true">cuirassh.osd\CuirassFurTorsoBellyLHandles</Data>
             <Data name="TabardFurTorsoBellyLHandles" target="TabardFur" local="true">cuirassh.osd\TabardFurTorsoBellyLHandles</Data>
             <Data name="GemGlowTorsoBellyLHandles" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoBellyLHandles</Data>
+            <Data name="MistBackTorsoBellyLHandles" target="MistBack" local="true">cuirassh.osd\MistBackTorsoBellyLHandles</Data>
+            <Data name="GlintsTorsoBellyLHandles" target="Glints" local="true">cuirassh.osd\GlintsTorsoBellyLHandles</Data>
             <Data name="TabardNetTorsoBellyLHandles" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoBellyLHandles</Data>
             <Data name="TrainNetTorsoBellyLHandles" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoBellyLHandles</Data>
             <Data name="GuardTorsoBellyLHandles" target="Guard" local="true">cuirassh.osd\GuardTorsoBellyLHandles</Data>
@@ -2184,6 +2429,8 @@
             <Data name="CuirassClothTorsoSpine" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothTorsoSpine</Data>
             <Data name="TabardClothTorsoSpine" target="TabardCloth" local="true">cuirassh.osd\TabardClothTorsoSpine</Data>
             <Data name="TabardFurTorsoSpine" target="TabardFur" local="true">cuirassh.osd\TabardFurTorsoSpine</Data>
+            <Data name="MistBackTorsoSpine" target="MistBack" local="true">cuirassh.osd\MistBackTorsoSpine</Data>
+            <Data name="GlintsTorsoSpine" target="Glints" local="true">cuirassh.osd\GlintsTorsoSpine</Data>
             <Data name="TrainNetTorsoSpine" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoSpine</Data>
             <Data name="GuardTorsoSpine" target="Guard" local="true">cuirassh.osd\GuardTorsoSpine</Data>
         </Slider>
@@ -2194,6 +2441,8 @@
             <Data name="TabardClothButtBooty" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtBooty</Data>
             <Data name="CuirassFurButtBooty" target="CuirassFur" local="true">cuirassh.osd\CuirassFurButtBooty</Data>
             <Data name="TabardFurButtBooty" target="TabardFur" local="true">cuirassh.osd\TabardFurButtBooty</Data>
+            <Data name="MistBackButtBooty" target="MistBack" local="true">cuirassh.osd\MistBackButtBooty</Data>
+            <Data name="GlintsButtBooty" target="Glints" local="true">cuirassh.osd\GlintsButtBooty</Data>
             <Data name="TabardNetButtBooty" target="TabardNet" local="true">cuirassh.osd\TabardNetButtBooty</Data>
             <Data name="TrainNetButtBooty" target="TrainNet" local="true">cuirassh.osd\TrainNetButtBooty</Data>
             <Data name="GuardButtBooty" target="Guard" local="true">cuirassh.osd\GuardButtBooty</Data>
@@ -2204,6 +2453,8 @@
             <Data name="CuirassClothButtRoundy" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothButtRoundy</Data>
             <Data name="TabardClothButtRoundy" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtRoundy</Data>
             <Data name="TabardFurButtRoundy" target="TabardFur" local="true">cuirassh.osd\TabardFurButtRoundy</Data>
+            <Data name="MistBackButtRoundy" target="MistBack" local="true">cuirassh.osd\MistBackButtRoundy</Data>
+            <Data name="GlintsButtRoundy" target="Glints" local="true">cuirassh.osd\GlintsButtRoundy</Data>
             <Data name="TabardNetButtRoundy" target="TabardNet" local="true">cuirassh.osd\TabardNetButtRoundy</Data>
             <Data name="TrainNetButtRoundy" target="TrainNet" local="true">cuirassh.osd\TrainNetButtRoundy</Data>
             <Data name="GuardButtRoundy" target="Guard" local="true">cuirassh.osd\GuardButtRoundy</Data>
@@ -2214,6 +2465,8 @@
             <Data name="TabardClothButtSaggy" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtSaggy</Data>
             <Data name="CuirassFurButtSaggy" target="CuirassFur" local="true">cuirassh.osd\CuirassFurButtSaggy</Data>
             <Data name="TabardFurButtSaggy" target="TabardFur" local="true">cuirassh.osd\TabardFurButtSaggy</Data>
+            <Data name="MistBackButtSaggy" target="MistBack" local="true">cuirassh.osd\MistBackButtSaggy</Data>
+            <Data name="GlintsButtSaggy" target="Glints" local="true">cuirassh.osd\GlintsButtSaggy</Data>
             <Data name="TrainNetButtSaggy" target="TrainNet" local="true">cuirassh.osd\TrainNetButtSaggy</Data>
             <Data name="GuardButtSaggy" target="Guard" local="true">cuirassh.osd\GuardButtSaggy</Data>
         </Slider>
@@ -2225,6 +2478,8 @@
             <Data name="TabardClothButtCleft" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtCleft</Data>
             <Data name="CuirassFurButtCleft" target="CuirassFur" local="true">cuirassh.osd\CuirassFurButtCleft</Data>
             <Data name="TabardFurButtCleft" target="TabardFur" local="true">cuirassh.osd\TabardFurButtCleft</Data>
+            <Data name="MistBackButtCleft" target="MistBack" local="true">cuirassh.osd\MistBackButtCleft</Data>
+            <Data name="GlintsButtCleft" target="Glints" local="true">cuirassh.osd\GlintsButtCleft</Data>
             <Data name="TabardNetButtCleft" target="TabardNet" local="true">cuirassh.osd\TabardNetButtCleft</Data>
             <Data name="TrainNetButtCleft" target="TrainNet" local="true">cuirassh.osd\TrainNetButtCleft</Data>
             <Data name="GuardButtCleft" target="Guard" local="true">cuirassh.osd\GuardButtCleft</Data>
@@ -2236,6 +2491,8 @@
             <Data name="TabardClothButtSide" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtSide</Data>
             <Data name="CuirassFurButtSide" target="CuirassFur" local="true">cuirassh.osd\CuirassFurButtSide</Data>
             <Data name="TabardFurButtSide" target="TabardFur" local="true">cuirassh.osd\TabardFurButtSide</Data>
+            <Data name="MistBackButtSide" target="MistBack" local="true">cuirassh.osd\MistBackButtSide</Data>
+            <Data name="GlintsButtSide" target="Glints" local="true">cuirassh.osd\GlintsButtSide</Data>
             <Data name="TabardNetButtSide" target="TabardNet" local="true">cuirassh.osd\TabardNetButtSide</Data>
             <Data name="TrainNetButtSide" target="TrainNet" local="true">cuirassh.osd\TrainNetButtSide</Data>
             <Data name="GuardButtSide" target="Guard" local="true">cuirassh.osd\GuardButtSide</Data>
@@ -2247,6 +2504,8 @@
             <Data name="CuirassClothButtCenterPush" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothButtCenterPush</Data>
             <Data name="TabardClothButtCenterPush" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtCenterPush</Data>
             <Data name="TabardFurButtCenterPush" target="TabardFur" local="true">cuirassh.osd\TabardFurButtCenterPush</Data>
+            <Data name="MistBackButtCenterPush" target="MistBack" local="true">cuirassh.osd\MistBackButtCenterPush</Data>
+            <Data name="GlintsButtCenterPush" target="Glints" local="true">cuirassh.osd\GlintsButtCenterPush</Data>
             <Data name="TrainNetButtCenterPush" target="TrainNet" local="true">cuirassh.osd\TrainNetButtCenterPush</Data>
             <Data name="GuardButtCenterPush" target="Guard" local="true">cuirassh.osd\GuardButtCenterPush</Data>
         </Slider>
@@ -2257,6 +2516,8 @@
             <Data name="TabardClothButtCurve" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtCurve</Data>
             <Data name="CuirassFurButtCurve" target="CuirassFur" local="true">cuirassh.osd\CuirassFurButtCurve</Data>
             <Data name="TabardFurButtCurve" target="TabardFur" local="true">cuirassh.osd\TabardFurButtCurve</Data>
+            <Data name="MistBackButtCurve" target="MistBack" local="true">cuirassh.osd\MistBackButtCurve</Data>
+            <Data name="GlintsButtCurve" target="Glints" local="true">cuirassh.osd\GlintsButtCurve</Data>
             <Data name="TabardNetButtCurve" target="TabardNet" local="true">cuirassh.osd\TabardNetButtCurve</Data>
             <Data name="TrainNetButtCurve" target="TrainNet" local="true">cuirassh.osd\TrainNetButtCurve</Data>
             <Data name="GuardButtCurve" target="Guard" local="true">cuirassh.osd\GuardButtCurve</Data>
@@ -2267,6 +2528,8 @@
             <Data name="TabardClothButtDimpleDeepen" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtDimpleDeepen</Data>
             <Data name="CuirassFurButtDimpleDeepen" target="CuirassFur" local="true">cuirassh.osd\CuirassFurButtDimpleDeepen</Data>
             <Data name="TabardFurButtDimpleDeepen" target="TabardFur" local="true">cuirassh.osd\TabardFurButtDimpleDeepen</Data>
+            <Data name="MistBackButtDimpleDeepen" target="MistBack" local="true">cuirassh.osd\MistBackButtDimpleDeepen</Data>
+            <Data name="GlintsButtDimpleDeepen" target="Glints" local="true">cuirassh.osd\GlintsButtDimpleDeepen</Data>
             <Data name="TabardNetButtDimpleDeepen" target="TabardNet" local="true">cuirassh.osd\TabardNetButtDimpleDeepen</Data>
             <Data name="TrainNetButtDimpleDeepen" target="TrainNet" local="true">cuirassh.osd\TrainNetButtDimpleDeepen</Data>
             <Data name="GuardButtDimpleDeepen" target="Guard" local="true">cuirassh.osd\GuardButtDimpleDeepen</Data>
@@ -2277,6 +2540,8 @@
             <Data name="CuirassClothButtDimpleFatten" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothButtDimpleFatten</Data>
             <Data name="TabardClothButtDimpleFatten" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtDimpleFatten</Data>
             <Data name="TabardFurButtDimpleFatten" target="TabardFur" local="true">cuirassh.osd\TabardFurButtDimpleFatten</Data>
+            <Data name="MistBackButtDimpleFatten" target="MistBack" local="true">cuirassh.osd\MistBackButtDimpleFatten</Data>
+            <Data name="GlintsButtDimpleFatten" target="Glints" local="true">cuirassh.osd\GlintsButtDimpleFatten</Data>
             <Data name="TabardNetButtDimpleFatten" target="TabardNet" local="true">cuirassh.osd\TabardNetButtDimpleFatten</Data>
             <Data name="TrainNetButtDimpleFatten" target="TrainNet" local="true">cuirassh.osd\TrainNetButtDimpleFatten</Data>
             <Data name="GuardButtDimpleFatten" target="Guard" local="true">cuirassh.osd\GuardButtDimpleFatten</Data>
@@ -2287,6 +2552,8 @@
             <Data name="TabardClothLegsSize" target="TabardCloth" local="true">cuirassh.osd\TabardClothLegsSize</Data>
             <Data name="CuirassFurLegsSize" target="CuirassFur" local="true">cuirassh.osd\CuirassFurLegsSize</Data>
             <Data name="TabardFurLegsSize" target="TabardFur" local="true">cuirassh.osd\TabardFurLegsSize</Data>
+            <Data name="MistBackLegsSize" target="MistBack" local="true">cuirassh.osd\MistBackLegsSize</Data>
+            <Data name="GlintsLegsSize" target="Glints" local="true">cuirassh.osd\GlintsLegsSize</Data>
             <Data name="TabardNetLegsSize" target="TabardNet" local="true">cuirassh.osd\TabardNetLegsSize</Data>
             <Data name="TrainNetLegsSize" target="TrainNet" local="true">cuirassh.osd\TrainNetLegsSize</Data>
             <Data name="GuardLegsSize" target="Guard" local="true">cuirassh.osd\GuardLegsSize</Data>
@@ -2298,6 +2565,8 @@
             <Data name="TabardClothLegsThigh" target="TabardCloth" local="true">cuirassh.osd\TabardClothLegsThigh</Data>
             <Data name="CuirassFurLegsThigh" target="CuirassFur" local="true">cuirassh.osd\CuirassFurLegsThigh</Data>
             <Data name="TabardFurLegsThigh" target="TabardFur" local="true">cuirassh.osd\TabardFurLegsThigh</Data>
+            <Data name="MistBackLegsThigh" target="MistBack" local="true">cuirassh.osd\MistBackLegsThigh</Data>
+            <Data name="GlintsLegsThigh" target="Glints" local="true">cuirassh.osd\GlintsLegsThigh</Data>
             <Data name="TabardNetLegsThigh" target="TabardNet" local="true">cuirassh.osd\TabardNetLegsThigh</Data>
             <Data name="TrainNetLegsThigh" target="TrainNet" local="true">cuirassh.osd\TrainNetLegsThigh</Data>
             <Data name="GuardLegsThigh" target="Guard" local="true">cuirassh.osd\GuardLegsThigh</Data>
@@ -2308,6 +2577,8 @@
             <Data name="TabardClothLegsThinner" target="TabardCloth" local="true">cuirassh.osd\TabardClothLegsThinner</Data>
             <Data name="CuirassFurLegsThinner" target="CuirassFur" local="true">cuirassh.osd\CuirassFurLegsThinner</Data>
             <Data name="TabardFurLegsThinner" target="TabardFur" local="true">cuirassh.osd\TabardFurLegsThinner</Data>
+            <Data name="MistBackLegsThinner" target="MistBack" local="true">cuirassh.osd\MistBackLegsThinner</Data>
+            <Data name="GlintsLegsThinner" target="Glints" local="true">cuirassh.osd\GlintsLegsThinner</Data>
             <Data name="TabardNetLegsThinner" target="TabardNet" local="true">cuirassh.osd\TabardNetLegsThinner</Data>
             <Data name="TrainNetLegsThinner" target="TrainNet" local="true">cuirassh.osd\TrainNetLegsThinner</Data>
             <Data name="GuardLegsThinner" target="Guard" local="true">cuirassh.osd\GuardLegsThinner</Data>
@@ -2318,6 +2589,8 @@
             <Data name="TabardClothLegsChubby" target="TabardCloth" local="true">cuirassh.osd\TabardClothLegsChubby</Data>
             <Data name="CuirassFurLegsChubby" target="CuirassFur" local="true">cuirassh.osd\CuirassFurLegsChubby</Data>
             <Data name="TabardFurLegsChubby" target="TabardFur" local="true">cuirassh.osd\TabardFurLegsChubby</Data>
+            <Data name="MistBackLegsChubby" target="MistBack" local="true">cuirassh.osd\MistBackLegsChubby</Data>
+            <Data name="GlintsLegsChubby" target="Glints" local="true">cuirassh.osd\GlintsLegsChubby</Data>
             <Data name="TabardNetLegsChubby" target="TabardNet" local="true">cuirassh.osd\TabardNetLegsChubby</Data>
             <Data name="TrainNetLegsChubby" target="TrainNet" local="true">cuirassh.osd\TrainNetLegsChubby</Data>
             <Data name="GuardLegsChubby" target="Guard" local="true">cuirassh.osd\GuardLegsChubby</Data>
@@ -2328,6 +2601,8 @@
             <Data name="TabardClothLegsGlutes" target="TabardCloth" local="true">cuirassh.osd\TabardClothLegsGlutes</Data>
             <Data name="CuirassFurLegsGlutes" target="CuirassFur" local="true">cuirassh.osd\CuirassFurLegsGlutes</Data>
             <Data name="TabardFurLegsGlutes" target="TabardFur" local="true">cuirassh.osd\TabardFurLegsGlutes</Data>
+            <Data name="MistBackLegsGlutes" target="MistBack" local="true">cuirassh.osd\MistBackLegsGlutes</Data>
+            <Data name="GlintsLegsGlutes" target="Glints" local="true">cuirassh.osd\GlintsLegsGlutes</Data>
             <Data name="TabardNetLegsGlutes" target="TabardNet" local="true">cuirassh.osd\TabardNetLegsGlutes</Data>
             <Data name="TrainNetLegsGlutes" target="TrainNet" local="true">cuirassh.osd\TrainNetLegsGlutes</Data>
             <Data name="GuardLegsGlutes" target="Guard" local="true">cuirassh.osd\GuardLegsGlutes</Data>
@@ -2345,6 +2620,8 @@
             <Data name="CuirassTassetsLegsFemurLower" target="CuirassTassets" local="true">cuirassh.osd\CuirassTassetsLegsFemurLower</Data>
             <Data name="CuirassClothLegsFemurLower" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothLegsFemurLower</Data>
             <Data name="CuirassFurLegsFemurLower" target="CuirassFur" local="true">cuirassh.osd\CuirassFurLegsFemurLower</Data>
+            <Data name="MistBackLegsFemurLower" target="MistBack" local="true">cuirassh.osd\MistBackLegsFemurLower</Data>
+            <Data name="GlintsLegsFemurLower" target="Glints" local="true">cuirassh.osd\GlintsLegsFemurLower</Data>
             <Data name="GuardLegsFemurLower" target="Guard" local="true">cuirassh.osd\GuardLegsFemurLower</Data>
         </Slider>
         <Slider name="LegsFemurSide" invert="false" small="0" big="0">
@@ -2353,6 +2630,8 @@
             <Data name="TabardClothLegsFemurSide" target="TabardCloth" local="true">cuirassh.osd\TabardClothLegsFemurSide</Data>
             <Data name="CuirassFurLegsFemurSide" target="CuirassFur" local="true">cuirassh.osd\CuirassFurLegsFemurSide</Data>
             <Data name="TabardFurLegsFemurSide" target="TabardFur" local="true">cuirassh.osd\TabardFurLegsFemurSide</Data>
+            <Data name="MistBackLegsFemurSide" target="MistBack" local="true">cuirassh.osd\MistBackLegsFemurSide</Data>
+            <Data name="GlintsLegsFemurSide" target="Glints" local="true">cuirassh.osd\GlintsLegsFemurSide</Data>
             <Data name="TabardNetLegsFemurSide" target="TabardNet" local="true">cuirassh.osd\TabardNetLegsFemurSide</Data>
             <Data name="TrainNetLegsFemurSide" target="TrainNet" local="true">cuirassh.osd\TrainNetLegsFemurSide</Data>
             <Data name="GuardLegsFemurSide" target="Guard" local="true">cuirassh.osd\GuardLegsFemurSide</Data>
@@ -2361,31 +2640,45 @@
             <Data name="CuirassTassetsLegsFemurBack" target="CuirassTassets" local="true">cuirassh.osd\CuirassTassetsLegsFemurBack</Data>
             <Data name="CuirassClothLegsFemurBack" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothLegsFemurBack</Data>
             <Data name="CuirassFurLegsFemurBack" target="CuirassFur" local="true">cuirassh.osd\CuirassFurLegsFemurBack</Data>
+            <Data name="MistBackLegsFemurBack" target="MistBack" local="true">cuirassh.osd\MistBackLegsFemurBack</Data>
+            <Data name="GlintsLegsFemurBack" target="Glints" local="true">cuirassh.osd\GlintsLegsFemurBack</Data>
             <Data name="GuardLegsFemurBack" target="Guard" local="true">cuirassh.osd\GuardLegsFemurBack</Data>
         </Slider>
         <Slider name="LegsKneePit" invert="false" small="0" big="0">
             <Data name="CuirassClothLegsKneePit" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothLegsKneePit</Data>
             <Data name="CuirassFurLegsKneePit" target="CuirassFur" local="true">cuirassh.osd\CuirassFurLegsKneePit</Data>
+            <Data name="MistBackLegsKneePit" target="MistBack" local="true">cuirassh.osd\MistBackLegsKneePit</Data>
+            <Data name="GlintsLegsKneePit" target="Glints" local="true">cuirassh.osd\GlintsLegsKneePit</Data>
             <Data name="GuardLegsKneePit" target="Guard" local="true">cuirassh.osd\GuardLegsKneePit</Data>
         </Slider>
         <Slider name="LegsCalfSize" invert="false" small="0" big="0">
             <Data name="CuirassClothLegsCalfSize" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothLegsCalfSize</Data>
+            <Data name="MistBackLegsCalfSize" target="MistBack" local="true">cuirassh.osd\MistBackLegsCalfSize</Data>
+            <Data name="GlintsLegsCalfSize" target="Glints" local="true">cuirassh.osd\GlintsLegsCalfSize</Data>
             <Data name="GuardLegsCalfSize" target="Guard" local="true">cuirassh.osd\GuardLegsCalfSize</Data>
         </Slider>
         <Slider name="LegsCalfWidth" invert="false" small="0" big="0">
             <Data name="CuirassClothLegsCalfWidth" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothLegsCalfWidth</Data>
+            <Data name="MistBackLegsCalfWidth" target="MistBack" local="true">cuirassh.osd\MistBackLegsCalfWidth</Data>
+            <Data name="GlintsLegsCalfWidth" target="Glints" local="true">cuirassh.osd\GlintsLegsCalfWidth</Data>
             <Data name="GuardLegsCalfWidth" target="Guard" local="true">cuirassh.osd\GuardLegsCalfWidth</Data>
         </Slider>
         <Slider name="LegsCalfUpper" invert="false" small="0" big="0">
             <Data name="CuirassClothLegsCalfUpper" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothLegsCalfUpper</Data>
+            <Data name="MistBackLegsCalfUpper" target="MistBack" local="true">cuirassh.osd\MistBackLegsCalfUpper</Data>
+            <Data name="GlintsLegsCalfUpper" target="Glints" local="true">cuirassh.osd\GlintsLegsCalfUpper</Data>
             <Data name="GuardLegsCalfUpper" target="Guard" local="true">cuirassh.osd\GuardLegsCalfUpper</Data>
         </Slider>
         <Slider name="LegsCalfLower" invert="false" small="0" big="0">
             <Data name="CuirassClothLegsCalfLower" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothLegsCalfLower</Data>
+            <Data name="MistBackLegsCalfLower" target="MistBack" local="true">cuirassh.osd\MistBackLegsCalfLower</Data>
+            <Data name="GlintsLegsCalfLower" target="Glints" local="true">cuirassh.osd\GlintsLegsCalfLower</Data>
             <Data name="GuardLegsCalfLower" target="Guard" local="true">cuirassh.osd\GuardLegsCalfLower</Data>
         </Slider>
         <Slider name="LegsCalfFlatten" invert="false" small="0" big="0">
             <Data name="CuirassClothLegsCalfFlatten" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothLegsCalfFlatten</Data>
+            <Data name="MistBackLegsCalfFlatten" target="MistBack" local="true">cuirassh.osd\MistBackLegsCalfFlatten</Data>
+            <Data name="GlintsLegsCalfFlatten" target="Glints" local="true">cuirassh.osd\GlintsLegsCalfFlatten</Data>
             <Data name="GuardLegsCalfFlatten" target="Guard" local="true">cuirassh.osd\GuardLegsCalfFlatten</Data>
         </Slider>
         <Slider name="LegsShinCrease" invert="false" small="0" big="0">
@@ -2404,6 +2697,9 @@
             <Data name="GemHeartFemmeT" target="GemHeart" local="true">cuirassh.osd\GemHeartFemmeT</Data>
             <Data name="GemFireFemmeT" target="GemFire" local="true">cuirassh.osd\GemFireFemmeT</Data>
             <Data name="GemGlowFemmeT" target="GemGlow" local="true">cuirassh.osd\GemGlowFemmeT</Data>
+            <Data name="MistBackFemmeT" target="MistBack" local="true">cuirassh.osd\MistBackFemmeT</Data>
+            <Data name="MistFrontFemmeT" target="MistFront" local="true">cuirassh.osd\MistFrontFemmeT</Data>
+            <Data name="GlintsFemmeT" target="Glints" local="true">cuirassh.osd\GlintsFemmeT</Data>
             <Data name="TabardNetFemmeT" target="TabardNet" local="true">cuirassh.osd\TabardNetFemmeT</Data>
             <Data name="TrainNetFemmeT" target="TrainNet" local="true">cuirassh.osd\TrainNetFemmeT</Data>
             <Data name="GuardFemmeT" target="Guard" local="true">cuirassh.osd\GuardFemmeT</Data>
@@ -2420,6 +2716,9 @@
             <Data name="GemHeartFemmeB" target="GemHeart" local="true">cuirassh.osd\GemHeartFemmeB</Data>
             <Data name="GemFireFemmeB" target="GemFire" local="true">cuirassh.osd\GemFireFemmeB</Data>
             <Data name="GemGlowFemmeB" target="GemGlow" local="true">cuirassh.osd\GemGlowFemmeB</Data>
+            <Data name="MistBackFemmeB" target="MistBack" local="true">cuirassh.osd\MistBackFemmeB</Data>
+            <Data name="MistFrontFemmeB" target="MistFront" local="true">cuirassh.osd\MistFrontFemmeB</Data>
+            <Data name="GlintsFemmeB" target="Glints" local="true">cuirassh.osd\GlintsFemmeB</Data>
             <Data name="TabardNetFemmeB" target="TabardNet" local="true">cuirassh.osd\TabardNetFemmeB</Data>
             <Data name="TrainNetFemmeB" target="TrainNet" local="true">cuirassh.osd\TrainNetFemmeB</Data>
             <Data name="GuardFemmeB" target="Guard" local="true">cuirassh.osd\GuardFemmeB</Data>
@@ -2432,6 +2731,8 @@
             <Data name="CuirassFurTorsoHipLarge" target="CuirassFur" local="true">cuirassh.osd\CuirassFurTorsoHipLarge</Data>
             <Data name="TabardFurTorsoHipLarge" target="TabardFur" local="true">cuirassh.osd\TabardFurTorsoHipLarge</Data>
             <Data name="GemGlowTorsoHipLarge" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoHipLarge</Data>
+            <Data name="MistBackTorsoHipLarge" target="MistBack" local="true">cuirassh.osd\MistBackTorsoHipLarge</Data>
+            <Data name="GlintsTorsoHipLarge" target="Glints" local="true">cuirassh.osd\GlintsTorsoHipLarge</Data>
             <Data name="TabardNetTorsoHipLarge" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoHipLarge</Data>
             <Data name="TrainNetTorsoHipLarge" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoHipLarge</Data>
             <Data name="GuardTorsoHipLarge" target="Guard" local="true">cuirassh.osd\GuardTorsoHipLarge</Data>
@@ -2443,6 +2744,8 @@
             <Data name="TabardClothLegsThighUpperSide" target="TabardCloth" local="true">cuirassh.osd\TabardClothLegsThighUpperSide</Data>
             <Data name="CuirassFurLegsThighUpperSide" target="CuirassFur" local="true">cuirassh.osd\CuirassFurLegsThighUpperSide</Data>
             <Data name="TabardFurLegsThighUpperSide" target="TabardFur" local="true">cuirassh.osd\TabardFurLegsThighUpperSide</Data>
+            <Data name="MistBackLegsThighUpperSide" target="MistBack" local="true">cuirassh.osd\MistBackLegsThighUpperSide</Data>
+            <Data name="GlintsLegsThighUpperSide" target="Glints" local="true">cuirassh.osd\GlintsLegsThighUpperSide</Data>
             <Data name="TabardNetLegsThighUpperSide" target="TabardNet" local="true">cuirassh.osd\TabardNetLegsThighUpperSide</Data>
             <Data name="TrainNetLegsThighUpperSide" target="TrainNet" local="true">cuirassh.osd\TrainNetLegsThighUpperSide</Data>
             <Data name="GuardLegsThighUpperSide" target="Guard" local="true">cuirassh.osd\GuardLegsThighUpperSide</Data>
@@ -2458,6 +2761,9 @@
             <Data name="GemHeartTorsoShoulderInc" target="GemHeart" local="true">cuirassh.osd\GemHeartTorsoShoulderInc</Data>
             <Data name="GemFireTorsoShoulderInc" target="GemFire" local="true">cuirassh.osd\GemFireTorsoShoulderInc</Data>
             <Data name="GemGlowTorsoShoulderInc" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoShoulderInc</Data>
+            <Data name="MistBackTorsoShoulderInc" target="MistBack" local="true">cuirassh.osd\MistBackTorsoShoulderInc</Data>
+            <Data name="MistFrontTorsoShoulderInc" target="MistFront" local="true">cuirassh.osd\MistFrontTorsoShoulderInc</Data>
+            <Data name="GlintsTorsoShoulderInc" target="Glints" local="true">cuirassh.osd\GlintsTorsoShoulderInc</Data>
             <Data name="GuardTorsoShoulderInc" target="Guard" local="true">cuirassh.osd\GuardTorsoShoulderInc</Data>
         </Slider>
         <Slider name="TorsoShoulderDec" invert="false" small="0" big="0">
@@ -2469,6 +2775,9 @@
             <Data name="CuirassFurTorsoShoulderDec" target="CuirassFur" local="true">cuirassh.osd\CuirassFurTorsoShoulderDec</Data>
             <Data name="TabardFurTorsoShoulderDec" target="TabardFur" local="true">cuirassh.osd\TabardFurTorsoShoulderDec</Data>
             <Data name="GemGlowTorsoShoulderDec" target="GemGlow" local="true">cuirassh.osd\GemGlowTorsoShoulderDec</Data>
+            <Data name="MistBackTorsoShoulderDec" target="MistBack" local="true">cuirassh.osd\MistBackTorsoShoulderDec</Data>
+            <Data name="MistFrontTorsoShoulderDec" target="MistFront" local="true">cuirassh.osd\MistFrontTorsoShoulderDec</Data>
+            <Data name="GlintsTorsoShoulderDec" target="Glints" local="true">cuirassh.osd\GlintsTorsoShoulderDec</Data>
             <Data name="TabardNetTorsoShoulderDec" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoShoulderDec</Data>
             <Data name="TrainNetTorsoShoulderDec" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoShoulderDec</Data>
             <Data name="GuardTorsoShoulderDec" target="Guard" local="true">cuirassh.osd\GuardTorsoShoulderDec</Data>
@@ -2482,6 +2791,9 @@
             <Data name="CuirassPlates2ArmsDeltsShape" target="CuirassPlates2" local="true">cuirassh.osd\CuirassPlates2ArmsDeltsShape</Data>
             <Data name="CuirassClothArmsDeltsShape" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothArmsDeltsShape</Data>
             <Data name="CuirassFurArmsDeltsShape" target="CuirassFur" local="true">cuirassh.osd\CuirassFurArmsDeltsShape</Data>
+            <Data name="MistBackArmsDeltsShape" target="MistBack" local="true">cuirassh.osd\MistBackArmsDeltsShape</Data>
+            <Data name="MistFrontArmsDeltsShape" target="MistFront" local="true">cuirassh.osd\MistFrontArmsDeltsShape</Data>
+            <Data name="GlintsArmsDeltsShape" target="Glints" local="true">cuirassh.osd\GlintsArmsDeltsShape</Data>
         </Slider>
         <Slider name="PecsMinor" invert="false" small="0" big="0">
             <Data name="CuirassPlatesPecsMinor" target="CuirassPlates" local="true">cuirassh.osd\CuirassPlatesPecsMinor</Data>
@@ -2516,6 +2828,9 @@
             <Data name="GemHeartBodyMass" target="GemHeart" local="true">cuirassh.osd\GemHeartBodyMass</Data>
             <Data name="GemFireBodyMass" target="GemFire" local="true">cuirassh.osd\GemFireBodyMass</Data>
             <Data name="GemGlowBodyMass" target="GemGlow" local="true">cuirassh.osd\GemGlowBodyMass</Data>
+            <Data name="MistBackBodyMass" target="MistBack" local="true">cuirassh.osd\MistBackBodyMass</Data>
+            <Data name="MistFrontBodyMass" target="MistFront" local="true">cuirassh.osd\MistFrontBodyMass</Data>
+            <Data name="GlintsBodyMass" target="Glints" local="true">cuirassh.osd\GlintsBodyMass</Data>
             <Data name="TabardNetBodyMass" target="TabardNet" local="true">cuirassh.osd\TabardNetBodyMass</Data>
             <Data name="TrainNetBodyMass" target="TrainNet" local="true">cuirassh.osd\TrainNetBodyMass</Data>
             <Data name="GuardBodyMass" target="Guard" local="true">cuirassh.osd\GuardBodyMass</Data>
@@ -2557,6 +2872,8 @@
             <Data name="CuirassClothButtTailbone" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothButtTailbone</Data>
             <Data name="TabardClothButtTailbone" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtTailbone</Data>
             <Data name="TabardFurButtTailbone" target="TabardFur" local="true">cuirassh.osd\TabardFurButtTailbone</Data>
+            <Data name="MistBackButtTailbone" target="MistBack" local="true">cuirassh.osd\MistBackButtTailbone</Data>
+            <Data name="GlintsButtTailbone" target="Glints" local="true">cuirassh.osd\GlintsButtTailbone</Data>
             <Data name="TrainNetButtTailbone" target="TrainNet" local="true">cuirassh.osd\TrainNetButtTailbone</Data>
             <Data name="GuardButtTailbone" target="Guard" local="true">cuirassh.osd\GuardButtTailbone</Data>
         </Slider>
@@ -2566,6 +2883,8 @@
             <Data name="CuirassClothButtUpper" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothButtUpper</Data>
             <Data name="TabardClothButtUpper" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtUpper</Data>
             <Data name="TabardFurButtUpper" target="TabardFur" local="true">cuirassh.osd\TabardFurButtUpper</Data>
+            <Data name="MistBackButtUpper" target="MistBack" local="true">cuirassh.osd\MistBackButtUpper</Data>
+            <Data name="GlintsButtUpper" target="Glints" local="true">cuirassh.osd\GlintsButtUpper</Data>
             <Data name="TabardNetButtUpper" target="TabardNet" local="true">cuirassh.osd\TabardNetButtUpper</Data>
             <Data name="TrainNetButtUpper" target="TrainNet" local="true">cuirassh.osd\TrainNetButtUpper</Data>
             <Data name="GuardButtUpper" target="Guard" local="true">cuirassh.osd\GuardButtUpper</Data>
@@ -2592,6 +2911,8 @@
             <Data name="TabardClothBubbleButt" target="TabardCloth" local="true">cuirassh.osd\TabardClothBubbleButt</Data>
             <Data name="CuirassFurBubbleButt" target="CuirassFur" local="true">cuirassh.osd\CuirassFurBubbleButt</Data>
             <Data name="TabardFurBubbleButt" target="TabardFur" local="true">cuirassh.osd\TabardFurBubbleButt</Data>
+            <Data name="MistBackBubbleButt" target="MistBack" local="true">cuirassh.osd\MistBackBubbleButt</Data>
+            <Data name="GlintsBubbleButt" target="Glints" local="true">cuirassh.osd\GlintsBubbleButt</Data>
             <Data name="TabardNetBubbleButt" target="TabardNet" local="true">cuirassh.osd\TabardNetBubbleButt</Data>
             <Data name="TrainNetBubbleButt" target="TrainNet" local="true">cuirassh.osd\TrainNetBubbleButt</Data>
             <Data name="GuardBubbleButt" target="Guard" local="true">cuirassh.osd\GuardBubbleButt</Data>
@@ -2604,6 +2925,8 @@
             <Data name="TabardClothSSBBW butt growth" target="TabardCloth" local="true">cuirassh.osd\TabardClothSSBBW butt growth</Data>
             <Data name="CuirassFurSSBBW butt growth" target="CuirassFur" local="true">cuirassh.osd\CuirassFurSSBBW butt growth</Data>
             <Data name="TabardFurSSBBW butt growth" target="TabardFur" local="true">cuirassh.osd\TabardFurSSBBW butt growth</Data>
+            <Data name="MistBackSSBBW butt growth" target="MistBack" local="true">cuirassh.osd\MistBackSSBBW butt growth</Data>
+            <Data name="GlintsSSBBW butt growth" target="Glints" local="true">cuirassh.osd\GlintsSSBBW butt growth</Data>
             <Data name="TabardNetSSBBW butt growth" target="TabardNet" local="true">cuirassh.osd\TabardNetSSBBW butt growth</Data>
             <Data name="TrainNetSSBBW butt growth" target="TrainNet" local="true">cuirassh.osd\TrainNetSSBBW butt growth</Data>
             <Data name="GuardSSBBW butt growth" target="Guard" local="true">cuirassh.osd\GuardSSBBW butt growth</Data>
@@ -2631,6 +2954,9 @@
             <Data name="GemHeartSamuelLike" target="GemHeart" local="true">cuirassh.osd\GemHeartSamuelLike</Data>
             <Data name="GemFireSamuelLike" target="GemFire" local="true">cuirassh.osd\GemFireSamuelLike</Data>
             <Data name="GemGlowSamuelLike" target="GemGlow" local="true">cuirassh.osd\GemGlowSamuelLike</Data>
+            <Data name="MistBackSamuelLike" target="MistBack" local="true">cuirassh.osd\MistBackSamuelLike</Data>
+            <Data name="MistFrontSamuelLike" target="MistFront" local="true">cuirassh.osd\MistFrontSamuelLike</Data>
+            <Data name="GlintsSamuelLike" target="Glints" local="true">cuirassh.osd\GlintsSamuelLike</Data>
             <Data name="TabardNetSamuelLike" target="TabardNet" local="true">cuirassh.osd\TabardNetSamuelLike</Data>
             <Data name="TrainNetSamuelLike" target="TrainNet" local="true">cuirassh.osd\TrainNetSamuelLike</Data>
             <Data name="GuardSamuelLike" target="Guard" local="true">cuirassh.osd\GuardSamuelLike</Data>
@@ -2641,6 +2967,8 @@
             <Data name="TabardClothButtLower" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtLower</Data>
             <Data name="CuirassFurButtLower" target="CuirassFur" local="true">cuirassh.osd\CuirassFurButtLower</Data>
             <Data name="TabardFurButtLower" target="TabardFur" local="true">cuirassh.osd\TabardFurButtLower</Data>
+            <Data name="MistBackButtLower" target="MistBack" local="true">cuirassh.osd\MistBackButtLower</Data>
+            <Data name="GlintsButtLower" target="Glints" local="true">cuirassh.osd\GlintsButtLower</Data>
             <Data name="TabardNetButtLower" target="TabardNet" local="true">cuirassh.osd\TabardNetButtLower</Data>
             <Data name="TrainNetButtLower" target="TrainNet" local="true">cuirassh.osd\TrainNetButtLower</Data>
             <Data name="GuardButtLower" target="Guard" local="true">cuirassh.osd\GuardButtLower</Data>
@@ -2656,6 +2984,9 @@
             <Data name="GemHeartFemmeBooba" target="GemHeart" local="true">cuirassh.osd\GemHeartFemmeBooba</Data>
             <Data name="GemFireFemmeBooba" target="GemFire" local="true">cuirassh.osd\GemFireFemmeBooba</Data>
             <Data name="GemGlowFemmeBooba" target="GemGlow" local="true">cuirassh.osd\GemGlowFemmeBooba</Data>
+            <Data name="MistBackFemmeBooba" target="MistBack" local="true">cuirassh.osd\MistBackFemmeBooba</Data>
+            <Data name="MistFrontFemmeBooba" target="MistFront" local="true">cuirassh.osd\MistFrontFemmeBooba</Data>
+            <Data name="GlintsFemmeBooba" target="Glints" local="true">cuirassh.osd\GlintsFemmeBooba</Data>
         </Slider>
         <Slider name="FemmeBoobaBig" invert="false" small="0" big="0">
             <Data name="CuirassPlatesFemmeBoobaBig" target="CuirassPlates" local="true">cuirassh.osd\CuirassPlatesFemmeBoobaBig</Data>
@@ -2698,10 +3029,15 @@
             <Data name="CuirassTassetsTorsoBackDefinition" target="CuirassTassets" local="true">cuirassh.osd\CuirassTassetsTorsoBackDefinition</Data>
             <Data name="CuirassClothTorsoBackDefinition" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothTorsoBackDefinition</Data>
             <Data name="CuirassFurTorsoBackDefinition" target="CuirassFur" local="true">cuirassh.osd\CuirassFurTorsoBackDefinition</Data>
+            <Data name="MistBackTorsoBackDefinition" target="MistBack" local="true">cuirassh.osd\MistBackTorsoBackDefinition</Data>
+            <Data name="MistFrontTorsoBackDefinition" target="MistFront" local="true">cuirassh.osd\MistFrontTorsoBackDefinition</Data>
+            <Data name="GlintsTorsoBackDefinition" target="Glints" local="true">cuirassh.osd\GlintsTorsoBackDefinition</Data>
         </Slider>
         <Slider name="LegsThighInnerSide" invert="false" small="0" big="0">
             <Data name="CuirassClothLegsThighInnerSide" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothLegsThighInnerSide</Data>
             <Data name="CuirassFurLegsThighInnerSide" target="CuirassFur" local="true">cuirassh.osd\CuirassFurLegsThighInnerSide</Data>
+            <Data name="MistBackLegsThighInnerSide" target="MistBack" local="true">cuirassh.osd\MistBackLegsThighInnerSide</Data>
+            <Data name="GlintsLegsThighInnerSide" target="Glints" local="true">cuirassh.osd\GlintsLegsThighInnerSide</Data>
             <Data name="GuardLegsThighInnerSide" target="Guard" local="true">cuirassh.osd\GuardLegsThighInnerSide</Data>
         </Slider>
         <Slider name="LegsKneeInner" invert="false" small="0" big="0">
@@ -2711,19 +3047,27 @@
         <Slider name="LegsKneeOuter" invert="false" small="0" big="0">
             <Data name="CuirassClothLegsKneeOuter" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothLegsKneeOuter</Data>
             <Data name="CuirassFurLegsKneeOuter" target="CuirassFur" local="true">cuirassh.osd\CuirassFurLegsKneeOuter</Data>
+            <Data name="MistBackLegsKneeOuter" target="MistBack" local="true">cuirassh.osd\MistBackLegsKneeOuter</Data>
+            <Data name="GlintsLegsKneeOuter" target="Glints" local="true">cuirassh.osd\GlintsLegsKneeOuter</Data>
             <Data name="GuardLegsKneeOuter" target="Guard" local="true">cuirassh.osd\GuardLegsKneeOuter</Data>
         </Slider>
         <Slider name="LegsThighIn" invert="false" small="0" big="0">
             <Data name="CuirassClothLegsThighIn" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothLegsThighIn</Data>
             <Data name="CuirassFurLegsThighIn" target="CuirassFur" local="true">cuirassh.osd\CuirassFurLegsThighIn</Data>
+            <Data name="MistBackLegsThighIn" target="MistBack" local="true">cuirassh.osd\MistBackLegsThighIn</Data>
+            <Data name="GlintsLegsThighIn" target="Glints" local="true">cuirassh.osd\GlintsLegsThighIn</Data>
             <Data name="GuardLegsThighIn" target="Guard" local="true">cuirassh.osd\GuardLegsThighIn</Data>
         </Slider>
         <Slider name="LegsCalfSideIn" invert="false" small="0" big="0">
             <Data name="CuirassClothLegsCalfSideIn" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothLegsCalfSideIn</Data>
+            <Data name="MistBackLegsCalfSideIn" target="MistBack" local="true">cuirassh.osd\MistBackLegsCalfSideIn</Data>
+            <Data name="GlintsLegsCalfSideIn" target="Glints" local="true">cuirassh.osd\GlintsLegsCalfSideIn</Data>
             <Data name="GuardLegsCalfSideIn" target="Guard" local="true">cuirassh.osd\GuardLegsCalfSideIn</Data>
         </Slider>
         <Slider name="LegsCalfOut" invert="false" small="0" big="0">
             <Data name="CuirassClothLegsCalfOut" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothLegsCalfOut</Data>
+            <Data name="MistBackLegsCalfOut" target="MistBack" local="true">cuirassh.osd\MistBackLegsCalfOut</Data>
+            <Data name="GlintsLegsCalfOut" target="Glints" local="true">cuirassh.osd\GlintsLegsCalfOut</Data>
             <Data name="GuardLegsCalfOut" target="Guard" local="true">cuirassh.osd\GuardLegsCalfOut</Data>
         </Slider>
         <Slider name="ButtTighten" invert="false" small="0" big="0">
@@ -2731,6 +3075,8 @@
             <Data name="CuirassClothButtTighten" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothButtTighten</Data>
             <Data name="TabardClothButtTighten" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtTighten</Data>
             <Data name="TabardFurButtTighten" target="TabardFur" local="true">cuirassh.osd\TabardFurButtTighten</Data>
+            <Data name="MistBackButtTighten" target="MistBack" local="true">cuirassh.osd\MistBackButtTighten</Data>
+            <Data name="GlintsButtTighten" target="Glints" local="true">cuirassh.osd\GlintsButtTighten</Data>
             <Data name="TrainNetButtTighten" target="TrainNet" local="true">cuirassh.osd\TrainNetButtTighten</Data>
             <Data name="GuardButtTighten" target="Guard" local="true">cuirassh.osd\GuardButtTighten</Data>
         </Slider>
@@ -2741,6 +3087,8 @@
             <Data name="TabardClothLegsThighSmoothCurve" target="TabardCloth" local="true">cuirassh.osd\TabardClothLegsThighSmoothCurve</Data>
             <Data name="CuirassFurLegsThighSmoothCurve" target="CuirassFur" local="true">cuirassh.osd\CuirassFurLegsThighSmoothCurve</Data>
             <Data name="TabardFurLegsThighSmoothCurve" target="TabardFur" local="true">cuirassh.osd\TabardFurLegsThighSmoothCurve</Data>
+            <Data name="MistBackLegsThighSmoothCurve" target="MistBack" local="true">cuirassh.osd\MistBackLegsThighSmoothCurve</Data>
+            <Data name="GlintsLegsThighSmoothCurve" target="Glints" local="true">cuirassh.osd\GlintsLegsThighSmoothCurve</Data>
             <Data name="TabardNetLegsThighSmoothCurve" target="TabardNet" local="true">cuirassh.osd\TabardNetLegsThighSmoothCurve</Data>
             <Data name="TrainNetLegsThighSmoothCurve" target="TrainNet" local="true">cuirassh.osd\TrainNetLegsThighSmoothCurve</Data>
             <Data name="GuardLegsThighSmoothCurve" target="Guard" local="true">cuirassh.osd\GuardLegsThighSmoothCurve</Data>
@@ -2751,6 +3099,8 @@
             <Data name="CuirassClothButtScrapeUpper" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothButtScrapeUpper</Data>
             <Data name="TabardClothButtScrapeUpper" target="TabardCloth" local="true">cuirassh.osd\TabardClothButtScrapeUpper</Data>
             <Data name="TabardFurButtScrapeUpper" target="TabardFur" local="true">cuirassh.osd\TabardFurButtScrapeUpper</Data>
+            <Data name="MistBackButtScrapeUpper" target="MistBack" local="true">cuirassh.osd\MistBackButtScrapeUpper</Data>
+            <Data name="GlintsButtScrapeUpper" target="Glints" local="true">cuirassh.osd\GlintsButtScrapeUpper</Data>
             <Data name="TabardNetButtScrapeUpper" target="TabardNet" local="true">cuirassh.osd\TabardNetButtScrapeUpper</Data>
             <Data name="TrainNetButtScrapeUpper" target="TrainNet" local="true">cuirassh.osd\TrainNetButtScrapeUpper</Data>
             <Data name="GuardButtScrapeUpper" target="Guard" local="true">cuirassh.osd\GuardButtScrapeUpper</Data>
@@ -2772,6 +3122,8 @@
             <Data name="TabardClothTorsoHipSmooth" target="TabardCloth" local="true">cuirassh.osd\TabardClothTorsoHipSmooth</Data>
             <Data name="CuirassFurTorsoHipSmooth" target="CuirassFur" local="true">cuirassh.osd\CuirassFurTorsoHipSmooth</Data>
             <Data name="TabardFurTorsoHipSmooth" target="TabardFur" local="true">cuirassh.osd\TabardFurTorsoHipSmooth</Data>
+            <Data name="MistBackTorsoHipSmooth" target="MistBack" local="true">cuirassh.osd\MistBackTorsoHipSmooth</Data>
+            <Data name="GlintsTorsoHipSmooth" target="Glints" local="true">cuirassh.osd\GlintsTorsoHipSmooth</Data>
             <Data name="TabardNetTorsoHipSmooth" target="TabardNet" local="true">cuirassh.osd\TabardNetTorsoHipSmooth</Data>
             <Data name="TrainNetTorsoHipSmooth" target="TrainNet" local="true">cuirassh.osd\TrainNetTorsoHipSmooth</Data>
             <Data name="GuardTorsoHipSmooth" target="Guard" local="true">cuirassh.osd\GuardTorsoHipSmooth</Data>

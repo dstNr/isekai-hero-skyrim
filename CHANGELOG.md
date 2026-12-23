@@ -48,6 +48,10 @@ All notable changes to Isekai Hero are documented here. The format follows
 - The chest light of all four armours is tied to the cuirass record instead of its mesh, so it
   stays when a body converter such as UBE gives the armour meshes of its own. It needs Light
   Placer 4.0 or newer.
+- **Each armour has a moving light of its own**, as part of the cuirass: a gleam that runs over
+  the sun disc (Sovereign), rising embers round halo and shoulders (Fallen Star), frost mist
+  that falls through the ice arch and over the cape (Rimebound) and star fog that drifts
+  through the skirt (Abyssal). They need no other mod and follow body, cloth and BodySlide.
 - **Installer option "Shop goods from other mods".** Eleven more ARMAMENTS cards: the three
   swords of Kingsglaive (45 SP each), the tome of Radiant Bow (40 SP) and the seven tomes of
   Phalanx and Soulmass Magic (15 to 30 SP). It installs one text file,
