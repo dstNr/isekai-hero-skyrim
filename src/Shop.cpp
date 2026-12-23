@@ -172,6 +172,11 @@ namespace Isekai::Shop {
         std::vector<Good>  g_goods;
         std::vector<Entry> g_modEntries;
 
+        // An item of another mod is asked each time: a runtime patcher may rename it later.
+        [[nodiscard]] const char* EntryName(const Entry& a_entry) {
+            return a_entry.form ? a_entry.form->GetName() : Loc::Get(a_entry.key, a_entry.name);
+        }
+
         void LoadModGoods() {
             namespace fs = std::filesystem;
             g_goods.clear();
@@ -209,8 +214,8 @@ namespace Isekai::Shop {
                                  good.plugin, good.localID);
                     continue;
                 }
-                // No translation key: the name arrives in the other mod's own language.
-                g_modEntries.push_back({ "", name, "x1", good.cost, good.icon.c_str(),
+                // No translation key: EntryName asks the form, in the other mod's own language.
+                g_modEntries.push_back({ "", good.plugin.c_str(), "x1", good.cost, good.icon.c_str(),
                                          Kind::kModItem, Cat::kSmithing, 1, Shelf::kArmaments, 0,
                                          form });
             }
@@ -351,7 +356,7 @@ namespace Isekai::Shop {
     std::vector<Item> Catalog() {
         std::vector<Item> out;
         for (const auto* e : LiveEntries()) {
-            out.push_back({ Loc::Get(e->key, e->name),
+            out.push_back({ EntryName(*e),
                             Loc::Get(std::string(e->key) + ".qty", e->qty), e->cost, e->icon,
                             ShelfName(kShelfNames[static_cast<std::size_t>(e->shelf)]),
                             DescribeEffects(*e) });
@@ -397,11 +402,11 @@ namespace Isekai::Shop {
         // goods land in a chest that is not open, and the only trace was a log line — so
         // a successful buy was indistinguishable from a click that never registered.
         RE::SendHUDMessage::ShowHUDMessage(LF("shop.delivered", "[ SYSTEM ] {} {} -> Dimensional Storage",
-                                 Loc::Get(entry->key, entry->name),
+                                 EntryName(*entry),
                                  Loc::Get(std::string(entry->key) + ".qty", entry->qty))
                                   .c_str());
 
-        logger::info("Shop: bought '{}' ({}) for {} System Point(s)", entry->name, entry->qty,
+        logger::info("Shop: bought '{}' ({}) for {} System Point(s)", EntryName(*entry), entry->qty,
                      entry->cost);
         return true;
     }

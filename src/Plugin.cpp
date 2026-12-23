@@ -22,6 +22,10 @@ namespace Isekai::Plugin {
         if (!file || file->GetCompileIndex() == 0xFF) {
             return 0;
         }
+        // Cut to 12 bits, an ID a light plugin cannot hold would name some other record.
+        if (file->IsLight() && a_localID > 0xFFF) {
+            return 0;
+        }
         // Same reconstruction DumpForms filters by, in reverse: partial index over the
         // local bits. Light = 12 local bits (0xFExxx already sits in the partial), a
         // regular plugin = 24.
