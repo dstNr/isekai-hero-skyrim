@@ -1469,6 +1469,18 @@ the sword in Part K, so no Daedric perk or recipe applies). Meshes:
 Checked offline: the diff shows eight records added and only the header count changed
 (167 → 175). Not yet seen in game; the steps are in 1.2d of `docs/MANUAL_TESTS.md`.
 
+### 2026-12-23: ambient sound of four effect shaders (not yet heard in game)
+
+`DATA` offset 308 of an EFSH is the ambient sound, not the first colour key; that key is at 16, the
+other two at 312 and 316. Four records held a colour there, which reads as a missing sound.
+
+| Record | Now |
+|---|---|
+| `0xD93` `IsekaiShaderStormchain` | `03F2C6` `MAGCloakShockLPSD`, as before the looks were redone |
+| `0xDF8`, `0xDFA`, `0xDFB` (blades) | `1037D8` `MAGEnchantedUnsheatheOther`, as the vanilla blade shaders they replace |
+
+The first key stays black, so the accepted looks are unchanged.
+
 ## Part R — The Sovereign armour — **done, and not in the Creation Kit**
 
 Five pieces of heavy armour (2026-12-23). Ten new records; no existing record changed,

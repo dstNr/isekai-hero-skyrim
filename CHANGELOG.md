@@ -45,6 +45,10 @@ All notable changes to Isekai Hero are documented here. The format follows
 ### Fixed
 - The sword lies the right way round in the inventory: its marker turned it about the wrong
   axis.
+- Four effect shaders named a sound that does not exist (`0xD93`, `0xDF8`, `0xDFA`, `0xDFB`):
+  a colour had been written into their ambient-sound field. Stormchain crackles on its target
+  again, and drawing a blade with Stormchain, Soul Rend or System Breach makes the vanilla
+  enchantment sound. The looks do not change.
 
 ### Changed
 - **The Flameforged Oathblade is a new sword, the Sovereign Oathblade.** Steel split around
