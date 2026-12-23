@@ -28,6 +28,7 @@ All notable changes to Isekai Hero are documented here. The format follows
   startup and looks the items up in the load order, so there is no new master, and a mod that
   is not installed simply has no card. Name, damage and spell description come from the item.
   Radiant Bow is sold as its tome because the bow exists only while it is conjured.
+  The shelf scrolls now, with the slim bar the other screens have.
 
 ### Fixed
 - The sword lies the right way round in the inventory: its marker turned it about the wrong
