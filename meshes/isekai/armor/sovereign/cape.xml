@@ -8,6 +8,7 @@
 	<bone name="NPC L ForearmTwist2 [LLt2]"/>
 	<bone name="NPC L Hand [LHnd]"/>
 	<bone name="NPC L Thigh [LThg]"/>
+	<bone name="NPC L Toe0 [LToe]"/>
 	<bone name="NPC L UpperArm [LUar]"/>
 	<bone name="NPC L UpperarmTwist1 [LUt1]"/>
 	<bone name="NPC L UpperarmTwist2 [LUt2]"/>
@@ -20,6 +21,7 @@
 	<bone name="NPC R ForearmTwist2 [RLt2]"/>
 	<bone name="NPC R Hand [RHnd]"/>
 	<bone name="NPC R Thigh [RThg]"/>
+	<bone name="NPC R Toe0 [RToe]"/>
 	<bone name="NPC R UpperArm [RUar]"/>
 	<bone name="NPC R UpperarmTwist1 [RUt1]"/>
 	<bone name="NPC R UpperarmTwist2 [RUt2]"/>
@@ -133,8 +135,8 @@
 			<origin x="0" y="0" z="0"/>
 		</frameInA>
 		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
-		<linearLowerLimit x="-1.56" y="-1.56" z="-1.56"/>
-		<linearUpperLimit x="1.56" y="1.56" z="1.56"/>
+		<linearLowerLimit x="-2.56" y="-2.56" z="-2.56"/>
+		<linearUpperLimit x="2.56" y="2.56" z="2.56"/>
 		<angularLowerLimit x="-12" y="-12" z="-12"/>
 		<angularUpperLimit x="12" y="12" z="12"/>
 		<angularStiffness x="0" y="0" z="0"/>
@@ -149,8 +151,8 @@
 			<origin x="0" y="0" z="0"/>
 		</frameInA>
 		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
-		<linearLowerLimit x="-1.94" y="-1.94" z="-1.94"/>
-		<linearUpperLimit x="1.94" y="1.94" z="1.94"/>
+		<linearLowerLimit x="-2.73" y="-2.73" z="-2.73"/>
+		<linearUpperLimit x="2.73" y="2.73" z="2.73"/>
 		<angularLowerLimit x="-12" y="-12" z="-12"/>
 		<angularUpperLimit x="12" y="12" z="12"/>
 		<angularStiffness x="0" y="0" z="0"/>
@@ -165,8 +167,8 @@
 			<origin x="0" y="0" z="0"/>
 		</frameInA>
 		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
-		<linearLowerLimit x="-2.23" y="-2.23" z="-2.23"/>
-		<linearUpperLimit x="2.23" y="2.23" z="2.23"/>
+		<linearLowerLimit x="-2.99" y="-2.99" z="-2.99"/>
+		<linearUpperLimit x="2.99" y="2.99" z="2.99"/>
 		<angularLowerLimit x="-12" y="-12" z="-12"/>
 		<angularUpperLimit x="12" y="12" z="12"/>
 		<angularStiffness x="0" y="0" z="0"/>
@@ -181,8 +183,8 @@
 			<origin x="0" y="0" z="0"/>
 		</frameInA>
 		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
-		<linearLowerLimit x="-2.52" y="-2.52" z="-2.52"/>
-		<linearUpperLimit x="2.52" y="2.52" z="2.52"/>
+		<linearLowerLimit x="-3.35" y="-3.35" z="-3.35"/>
+		<linearUpperLimit x="3.35" y="3.35" z="3.35"/>
 		<angularLowerLimit x="-12" y="-12" z="-12"/>
 		<angularUpperLimit x="12" y="12" z="12"/>
 		<angularStiffness x="0" y="0" z="0"/>
@@ -197,8 +199,8 @@
 			<origin x="0" y="0" z="0"/>
 		</frameInA>
 		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
-		<linearLowerLimit x="-2.74" y="-2.74" z="-2.74"/>
-		<linearUpperLimit x="2.74" y="2.74" z="2.74"/>
+		<linearLowerLimit x="-3.84" y="-3.84" z="-3.84"/>
+		<linearUpperLimit x="3.84" y="3.84" z="3.84"/>
 		<angularLowerLimit x="-12" y="-12" z="-12"/>
 		<angularUpperLimit x="12" y="12" z="12"/>
 		<angularStiffness x="0" y="0" z="0"/>
@@ -213,8 +215,8 @@
 			<origin x="0" y="0" z="0"/>
 		</frameInA>
 		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
-		<linearLowerLimit x="-2.92" y="-2.92" z="-2.92"/>
-		<linearUpperLimit x="2.92" y="2.92" z="2.92"/>
+		<linearLowerLimit x="-4.47" y="-4.47" z="-4.47"/>
+		<linearUpperLimit x="4.47" y="4.47" z="4.47"/>
 		<angularLowerLimit x="-12" y="-12" z="-12"/>
 		<angularUpperLimit x="12" y="12" z="12"/>
 		<angularStiffness x="0" y="0" z="0"/>

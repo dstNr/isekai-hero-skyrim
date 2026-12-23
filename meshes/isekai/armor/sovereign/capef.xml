@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<system xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="description.xsd">
+	<bone name="NPC L Calf [LClf]"/>
+	<bone name="NPC L Clavicle [LClv]"/>
+	<bone name="NPC L Foot [Lft ]"/>
+	<bone name="NPC L Forearm [LLar]"/>
+	<bone name="NPC L ForearmTwist1 [LLt1]"/>
+	<bone name="NPC L ForearmTwist2 [LLt2]"/>
+	<bone name="NPC L Hand [LHnd]"/>
+	<bone name="NPC L Thigh [LThg]"/>
+	<bone name="NPC L UpperArm [LUar]"/>
+	<bone name="NPC L UpperarmTwist1 [LUt1]"/>
+	<bone name="NPC L UpperarmTwist2 [LUt2]"/>
+	<bone name="NPC Pelvis [Pelv]"/>
+	<bone name="NPC R Calf [RClf]"/>
+	<bone name="NPC R Clavicle [RClv]"/>
+	<bone name="NPC R Foot [Rft ]"/>
+	<bone name="NPC R Forearm [RLar]"/>
+	<bone name="NPC R ForearmTwist1 [RLt1]"/>
+	<bone name="NPC R ForearmTwist2 [RLt2]"/>
+	<bone name="NPC R Hand [RHnd]"/>
+	<bone name="NPC R Thigh [RThg]"/>
+	<bone name="NPC R UpperArm [RUar]"/>
+	<bone name="NPC R UpperarmTwist1 [RUt1]"/>
+	<bone name="NPC R UpperarmTwist2 [RUt2]"/>
+	<bone name="NPC Spine [Spn0]"/>
+	<bone name="NPC Spine1 [Spn1]"/>
+	<bone name="NPC Spine2 [Spn2]"/>
+	<bone-default name="Cape">
+		<mass>1</mass>
+		<inertia x="100" y="100" z="100"/>
+		<linearDamping>0.8</linearDamping>
+		<angularDamping>0.9</angularDamping>
+		<friction>0.1</friction>
+	</bone-default>
+	<bone name="Sovereign L Cape2 00" template="Cape"/>
+	<bone name="Sovereign L Cape2 01" template="Cape"/>
+	<bone name="Sovereign L Cape2 02" template="Cape"/>
+	<bone name="Sovereign L Cape2 03" template="Cape"/>
+	<bone name="Sovereign L Cape2 04" template="Cape"/>
+	<bone name="Sovereign L Cape2 05" template="Cape"/>
+	<bone name="Sovereign L Cape2 06" template="Cape"/>
+	<bone name="Sovereign L Cape1 00" template="Cape"/>
+	<bone name="Sovereign L Cape1 01" template="Cape"/>
+	<bone name="Sovereign L Cape1 02" template="Cape"/>
+	<bone name="Sovereign L Cape1 03" template="Cape"/>
+	<bone name="Sovereign L Cape1 04" template="Cape"/>
+	<bone name="Sovereign L Cape1 05" template="Cape"/>
+	<bone name="Sovereign L Cape1 06" template="Cape"/>
+	<bone name="Sovereign Cape0 00" template="Cape"/>
+	<bone name="Sovereign Cape0 01" template="Cape"/>
+	<bone name="Sovereign Cape0 02" template="Cape"/>
+	<bone name="Sovereign Cape0 03" template="Cape"/>
+	<bone name="Sovereign Cape0 04" template="Cape"/>
+	<bone name="Sovereign Cape0 05" template="Cape"/>
+	<bone name="Sovereign Cape0 06" template="Cape"/>
+	<bone name="Sovereign R Cape1 00" template="Cape"/>
+	<bone name="Sovereign R Cape1 01" template="Cape"/>
+	<bone name="Sovereign R Cape1 02" template="Cape"/>
+	<bone name="Sovereign R Cape1 03" template="Cape"/>
+	<bone name="Sovereign R Cape1 04" template="Cape"/>
+	<bone name="Sovereign R Cape1 05" template="Cape"/>
+	<bone name="Sovereign R Cape1 06" template="Cape"/>
+	<bone name="Sovereign R Cape2 00" template="Cape"/>
+	<bone name="Sovereign R Cape2 01" template="Cape"/>
+	<bone name="Sovereign R Cape2 02" template="Cape"/>
+	<bone name="Sovereign R Cape2 03" template="Cape"/>
+	<bone name="Sovereign R Cape2 04" template="Cape"/>
+	<bone name="Sovereign R Cape2 05" template="Cape"/>
+	<bone name="Sovereign R Cape2 06" template="Cape"/>
+	<generic-constraint-default name="CapeTop">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.01" y="-0.01" z="-0.01"/>
+		<linearUpperLimit x="0.01" y="0.01" z="0.01"/>
+		<angularLowerLimit x="-0.55" y="-0.22" z="-0.05"/>
+		<angularUpperLimit x="0.55" y="0.22" z="0.05"/>
+		<angularStiffness x="1" y="1" z="1"/>
+	</generic-constraint-default>
+	<generic-constraint-default name="CapeChain">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.01" y="-0.01" z="-0.01"/>
+		<linearUpperLimit x="0.01" y="0.01" z="0.01"/>
+		<angularLowerLimit x="-0.38" y="-0.2" z="-0.05"/>
+		<angularUpperLimit x="0.38" y="0.2" z="0.05"/>
+		<angularStiffness x="1" y="1" z="1"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Sovereign L Cape2 00" bodyB="NPC Spine2 [Spn2]" template="CapeTop"/>
+	<generic-constraint bodyA="Sovereign L Cape2 01" bodyB="Sovereign L Cape2 00" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign L Cape2 02" bodyB="Sovereign L Cape2 01" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign L Cape2 03" bodyB="Sovereign L Cape2 02" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign L Cape2 04" bodyB="Sovereign L Cape2 03" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign L Cape2 05" bodyB="Sovereign L Cape2 04" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign L Cape2 06" bodyB="Sovereign L Cape2 05" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign L Cape1 00" bodyB="NPC Spine2 [Spn2]" template="CapeTop"/>
+	<generic-constraint bodyA="Sovereign L Cape1 01" bodyB="Sovereign L Cape1 00" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign L Cape1 02" bodyB="Sovereign L Cape1 01" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign L Cape1 03" bodyB="Sovereign L Cape1 02" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign L Cape1 04" bodyB="Sovereign L Cape1 03" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign L Cape1 05" bodyB="Sovereign L Cape1 04" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign L Cape1 06" bodyB="Sovereign L Cape1 05" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign Cape0 00" bodyB="NPC Spine2 [Spn2]" template="CapeTop"/>
+	<generic-constraint bodyA="Sovereign Cape0 01" bodyB="Sovereign Cape0 00" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign Cape0 02" bodyB="Sovereign Cape0 01" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign Cape0 03" bodyB="Sovereign Cape0 02" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign Cape0 04" bodyB="Sovereign Cape0 03" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign Cape0 05" bodyB="Sovereign Cape0 04" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign Cape0 06" bodyB="Sovereign Cape0 05" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign R Cape1 00" bodyB="NPC Spine2 [Spn2]" template="CapeTop"/>
+	<generic-constraint bodyA="Sovereign R Cape1 01" bodyB="Sovereign R Cape1 00" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign R Cape1 02" bodyB="Sovereign R Cape1 01" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign R Cape1 03" bodyB="Sovereign R Cape1 02" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign R Cape1 04" bodyB="Sovereign R Cape1 03" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign R Cape1 05" bodyB="Sovereign R Cape1 04" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign R Cape1 06" bodyB="Sovereign R Cape1 05" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign R Cape2 00" bodyB="NPC Spine2 [Spn2]" template="CapeTop"/>
+	<generic-constraint bodyA="Sovereign R Cape2 01" bodyB="Sovereign R Cape2 00" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign R Cape2 02" bodyB="Sovereign R Cape2 01" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign R Cape2 03" bodyB="Sovereign R Cape2 02" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign R Cape2 04" bodyB="Sovereign R Cape2 03" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign R Cape2 05" bodyB="Sovereign R Cape2 04" template="CapeChain"/>
+	<generic-constraint bodyA="Sovereign R Cape2 06" bodyB="Sovereign R Cape2 05" template="CapeChain"/>
+	<generic-constraint-default name="CapeSide1">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-2.36" y="-2.36" z="-2.36"/>
+		<linearUpperLimit x="2.36" y="2.36" z="2.36"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Sovereign L Cape2 01" bodyB="Sovereign L Cape1 01" template="CapeSide1"/>
+	<generic-constraint bodyA="Sovereign L Cape1 01" bodyB="Sovereign Cape0 01" template="CapeSide1"/>
+	<generic-constraint bodyA="Sovereign Cape0 01" bodyB="Sovereign R Cape1 01" template="CapeSide1"/>
+	<generic-constraint bodyA="Sovereign R Cape1 01" bodyB="Sovereign R Cape2 01" template="CapeSide1"/>
+	<generic-constraint-default name="CapeSide2">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-2.51" y="-2.51" z="-2.51"/>
+		<linearUpperLimit x="2.51" y="2.51" z="2.51"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Sovereign L Cape2 02" bodyB="Sovereign L Cape1 02" template="CapeSide2"/>
+	<generic-constraint bodyA="Sovereign L Cape1 02" bodyB="Sovereign Cape0 02" template="CapeSide2"/>
+	<generic-constraint bodyA="Sovereign Cape0 02" bodyB="Sovereign R Cape1 02" template="CapeSide2"/>
+	<generic-constraint bodyA="Sovereign R Cape1 02" bodyB="Sovereign R Cape2 02" template="CapeSide2"/>
+	<generic-constraint-default name="CapeSide3">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-2.84" y="-2.84" z="-2.84"/>
+		<linearUpperLimit x="2.84" y="2.84" z="2.84"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Sovereign L Cape2 03" bodyB="Sovereign L Cape1 03" template="CapeSide3"/>
+	<generic-constraint bodyA="Sovereign L Cape1 03" bodyB="Sovereign Cape0 03" template="CapeSide3"/>
+	<generic-constraint bodyA="Sovereign Cape0 03" bodyB="Sovereign R Cape1 03" template="CapeSide3"/>
+	<generic-constraint bodyA="Sovereign R Cape1 03" bodyB="Sovereign R Cape2 03" template="CapeSide3"/>
+	<generic-constraint-default name="CapeSide4">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-3.28" y="-3.28" z="-3.28"/>
+		<linearUpperLimit x="3.28" y="3.28" z="3.28"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Sovereign L Cape2 04" bodyB="Sovereign L Cape1 04" template="CapeSide4"/>
+	<generic-constraint bodyA="Sovereign L Cape1 04" bodyB="Sovereign Cape0 04" template="CapeSide4"/>
+	<generic-constraint bodyA="Sovereign Cape0 04" bodyB="Sovereign R Cape1 04" template="CapeSide4"/>
+	<generic-constraint bodyA="Sovereign R Cape1 04" bodyB="Sovereign R Cape2 04" template="CapeSide4"/>
+	<generic-constraint-default name="CapeSide5">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-3.86" y="-3.86" z="-3.86"/>
+		<linearUpperLimit x="3.86" y="3.86" z="3.86"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Sovereign L Cape2 05" bodyB="Sovereign L Cape1 05" template="CapeSide5"/>
+	<generic-constraint bodyA="Sovereign L Cape1 05" bodyB="Sovereign Cape0 05" template="CapeSide5"/>
+	<generic-constraint bodyA="Sovereign Cape0 05" bodyB="Sovereign R Cape1 05" template="CapeSide5"/>
+	<generic-constraint bodyA="Sovereign R Cape1 05" bodyB="Sovereign R Cape2 05" template="CapeSide5"/>
+	<generic-constraint-default name="CapeSide6">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-4.6" y="-4.6" z="-4.6"/>
+		<linearUpperLimit x="4.6" y="4.6" z="4.6"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Sovereign L Cape2 06" bodyB="Sovereign L Cape1 06" template="CapeSide6"/>
+	<generic-constraint bodyA="Sovereign L Cape1 06" bodyB="Sovereign Cape0 06" template="CapeSide6"/>
+	<generic-constraint bodyA="Sovereign Cape0 06" bodyB="Sovereign R Cape1 06" template="CapeSide6"/>
+	<generic-constraint bodyA="Sovereign R Cape1 06" bodyB="Sovereign R Cape2 06" template="CapeSide6"/>
+	<per-triangle-shape name="Guard">
+		<margin>0.25</margin>
+		<penetration>1</penetration>
+		<shared>private</shared>
+		<tag>SovereignBody</tag>
+		<can-collide-with-tag>SovereignCloth</can-collide-with-tag>
+	</per-triangle-shape>
+	<per-vertex-shape name="CapeNet">
+		<margin>0.25</margin>
+		<shared>private</shared>
+		<tag>SovereignCloth</tag>
+		<can-collide-with-tag>SovereignBody</can-collide-with-tag>
+	</per-vertex-shape>
+</system>
