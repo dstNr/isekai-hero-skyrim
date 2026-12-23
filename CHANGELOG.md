@@ -21,6 +21,10 @@ All notable changes to Isekai Hero are documented here. The format follows
   along the limbs. Each has plain and True PBR textures, animated stones and glow, and a
   small Light Placer light without shadows. Records `0xE04`–`0xE0B` (Part Q of
   `docs/CREATION_KIT_ESP.md`). They cannot be improved at a grindstone, like the sword.
+- **The Sovereign armour as one card, "Sovereign Armor Set"** (90 SP): cuirass, gauntlets,
+  boots, diadem and cape, always together. The card lists the pieces with their armour
+  ratings and shows only when the plugin holds all five records; `plugin/IsekaiHero.esp`
+  does not have them yet.
 - **Installer option "Shop goods from other mods".** Eleven more ARMAMENTS cards: the three
   swords of Kingsglaive (45 SP each), the tome of Radiant Bow (40 SP) and the seven tomes of
   Phalanx and Soulmass Magic (15 to 30 SP). It installs one text file,

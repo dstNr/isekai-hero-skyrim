@@ -136,11 +136,13 @@ inventing one — the card is a promise about what the player receives.
 | `shop_dagger.png` | Abyss Fang |
 | `shop_waraxe.png` | Frostbound Reaver |
 | `shop_bow.png` | Ascended Stormbow |
+| `shop_armor_sovereign.png` | Sovereign Armor Set |
 
 These are not generated: they are renders of the shipped mesh with its shipped textures, so
 the promise holds by construction. In the asset pipeline, `tools/blender/weapons/preview.py
 -- <weapon> <out> <mod folder> icon` renders shape and light, `tools/icon-from-preview.py`
-joins them into the transparent 512² icon. Render them again whenever a mesh changes.
+joins them into the transparent 512² icon
+(for the armour `tools/blender/armor/preview.py` with the view `icon`). Render them again whenever a mesh changes.
 
 ## Goods from other mods
 

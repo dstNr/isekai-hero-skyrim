@@ -22,6 +22,7 @@ namespace Isekai::Shop {
             kPack,     // stock every material of a category, `amount` of each
             kGold,     // hand over `amount` septims
             kOurItem,  // hand over `amount` of a form from IsekaiHero.esp
+            kArmorSet, // hand over one of each piece in kSovereignSet
             kModItem,  // the same for `form`, an item of another mod (LoadModGoods)
         };
 
@@ -72,6 +73,12 @@ namespace Isekai::Shop {
         };
 
         using Cat = Storage::MaterialCategory;
+
+        // The Sovereign armour is sold whole, never by the piece: cuirass, gauntlets,
+        // boots, diadem, cape. plugin/IsekaiHero.esp does not carry these records yet; the
+        // card shows only where the installed ESP has all five.
+        constexpr RE::FormID kSovereignSet[] = { 0x000E10, 0x000E11, 0x000E12, 0x000E13,
+                                                 0x000E15 };
 
         // Pricing is calibrated against two things, not guessed:
         //
@@ -165,6 +172,10 @@ namespace Isekai::Shop {
               Kind::kOurItem, Cat::kSmithing, 1, Shelf::kArmaments, 0x000E09 },
             { "shop.systemBow", "Ascended Stormbow", "x1", 45, "shop_bow.png",
               Kind::kOurItem, Cat::kSmithing, 1, Shelf::kArmaments, 0x000E0B },
+            // Five pieces for the price of two weapons. See kSovereignSet.
+            { "shop.sovereignSet", "Sovereign Armor Set", "5 pieces", 90,
+              "shop_armor_sovereign.png",
+              Kind::kArmorSet, Cat::kSmithing, 1, Shelf::kArmaments },
         };
 
         // The optional goods from other mods: the installer's shop\*.txt, read once at
@@ -221,6 +232,20 @@ namespace Isekai::Shop {
             }
         }
 
+        // Every piece of the armour set, or nothing at all while one is missing: half a set
+        // for the full price is not a delivery.
+        [[nodiscard]] std::vector<RE::TESObjectARMO*> SetPieces() {
+            std::vector<RE::TESObjectARMO*> out;
+            for (const auto id : kSovereignSet) {
+                auto* piece = Plugin::LookupOurForm<RE::TESObjectARMO>(id);
+                if (!piece) {
+                    return {};
+                }
+                out.push_back(piece);
+            }
+            return out;
+        }
+
         // The form an entry hands over, or nullptr for the material packs (which are
         // sweeps, not a single form).
         [[nodiscard]] RE::TESBoundObject* EntryForm(const Entry& a_entry) {
@@ -244,6 +269,16 @@ namespace Isekai::Shop {
         // that has drifted before. Empty for the material packs and for gold, which have
         // no magic effects and whose quantity line already says everything.
         [[nodiscard]] std::string DescribeEffects(const Entry& a_entry) {
+            // A set lists what is in the box, each piece with its armour rating.
+            if (a_entry.kind == Kind::kArmorSet) {
+                std::string out;
+                for (auto* piece : SetPieces()) {
+                    out += (out.empty() ? "" : "\n") +
+                           LF("shop.setPiece", "{}: armor {}", piece->GetName(),
+                              static_cast<int>(piece->GetArmorRating()));
+                }
+                return out;
+            }
             auto* form = EntryForm(a_entry);
             if (!form) {
                 return {};
@@ -298,6 +333,9 @@ namespace Isekai::Shop {
         // to each of them. A potion whose ESP record does not exist drops out here, which
         // is what lets the catalog ship ahead of the Creation Kit work.
         [[nodiscard]] bool EntryAvailable(const Entry& a_entry) {
+            if (a_entry.kind == Kind::kArmorSet) {
+                return !SetPieces().empty();
+            }
             return a_entry.kind == Kind::kPack || EntryForm(a_entry) != nullptr;
         }
 
@@ -350,6 +388,9 @@ namespace Isekai::Shop {
                 out.emplace_back(e.name, EntryForm(e));
             }
         }
+        for (auto* piece : SetPieces()) {
+            out.emplace_back(piece->GetName(), piece);
+        }
         return out;
     }
 
@@ -383,6 +424,11 @@ namespace Isekai::Shop {
         bool delivered = false;
         if (entry->kind == Kind::kPack) {
             delivered = Storage::StockCategory(entry->category, entry->amount) > 0;
+        } else if (entry->kind == Kind::kArmorSet) {
+            const auto pieces = SetPieces();
+            delivered = !pieces.empty() && std::ranges::all_of(pieces, [](auto* a_piece) {
+                return Storage::Deliver(a_piece, 1);
+            });
         } else {
             delivered = Storage::Deliver(EntryForm(*entry), entry->amount);
         }

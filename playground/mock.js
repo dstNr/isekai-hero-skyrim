@@ -284,7 +284,9 @@
     { name: "Frostbound Reaver",        qty: "x1", cost: 40, icon: "shop_waraxe.png", shelf: "ARMAMENTS",
       fx: "Damage 16\nCritical 8" },
     { name: "Ascended Stormbow",        qty: "x1", cost: 45, icon: "shop_bow.png", shelf: "ARMAMENTS",
-      fx: "Damage 20\nCritical 10" }
+      fx: "Damage 20\nCritical 10" },
+    { name: "Sovereign Armor Set",      qty: "5 pieces", cost: 90, icon: "shop_armor_sovereign.png", shelf: "ARMAMENTS",
+      fx: "Sovereign Cuirass: armor 54\nSovereign Gauntlets: armor 20\nSovereign Boots: armor 20\nSovereign Diadem: armor 25\nSovereign Cape: armor 10" }
   ];
 
   var SHOP_SHELVES = ["MATERIALS", "WEALTH", "RESTORATIVES", "ELIXIRS", "ARMAMENTS"];
