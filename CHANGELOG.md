@@ -45,6 +45,9 @@ All notable changes to Isekai Hero are documented here. The format follows
   together. Dark leather, black claw-shaped steel and cloth and crystal full of stars, for
   women (heeled boots) and men, with the same textures, lights, moving cloth and BodySlide
   sets as the others. Records `0xE20`–`0xE29` (Part U of `docs/CREATION_KIT_ESP.md`).
+- The chest light of all four armours is tied to the cuirass record instead of its mesh, so it
+  stays when a body converter such as UBE gives the armour meshes of its own. It needs Light
+  Placer 4.0 or newer.
 - **Installer option "Shop goods from other mods".** Eleven more ARMAMENTS cards: the three
   swords of Kingsglaive (45 SP each), the tome of Radiant Bow (40 SP) and the seven tomes of
   Phalanx and Soulmass Magic (15 to 30 SP). It installs one text file,

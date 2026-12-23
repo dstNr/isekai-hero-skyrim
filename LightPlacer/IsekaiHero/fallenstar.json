@@ -1,8 +1,7 @@
 [
   {
-    "models": [
-      "isekai\\armor\\fallenstar\\cuirassf_0.nif",
-      "isekai\\armor\\fallenstar\\cuirassf_1.nif"
+    "formIDs": [
+      "0xE1B~IsekaiHero.esp"
     ],
     "lights": [
       {
@@ -44,17 +43,12 @@
                 "value": 0.35
               }
             ]
-          }
+          },
+          "conditions": [
+            "Self GetIsSex Female == 1"
+          ]
         }
-      }
-    ]
-  },
-  {
-    "models": [
-      "isekai\\armor\\fallenstar\\cuirassm_0.nif",
-      "isekai\\armor\\fallenstar\\cuirassm_1.nif"
-    ],
-    "lights": [
+      },
       {
         "points": [
           [
@@ -94,7 +88,10 @@
                 "value": 0.35
               }
             ]
-          }
+          },
+          "conditions": [
+            "Self GetIsSex Male == 1"
+          ]
         }
       }
     ]

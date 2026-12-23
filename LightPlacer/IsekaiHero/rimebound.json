@@ -1,8 +1,7 @@
 [
   {
-    "models": [
-      "isekai\\armor\\rimebound\\cuirassf_0.nif",
-      "isekai\\armor\\rimebound\\cuirassf_1.nif"
+    "formIDs": [
+      "0xE2F~IsekaiHero.esp"
     ],
     "lights": [
       {
@@ -44,17 +43,12 @@
                 "value": 0.35
               }
             ]
-          }
+          },
+          "conditions": [
+            "Self GetIsSex Female == 1"
+          ]
         }
-      }
-    ]
-  },
-  {
-    "models": [
-      "isekai\\armor\\rimebound\\cuirassm_0.nif",
-      "isekai\\armor\\rimebound\\cuirassm_1.nif"
-    ],
-    "lights": [
+      },
       {
         "points": [
           [
@@ -94,7 +88,10 @@
                 "value": 0.35
               }
             ]
-          }
+          },
+          "conditions": [
+            "Self GetIsSex Male == 1"
+          ]
         }
       }
     ]
