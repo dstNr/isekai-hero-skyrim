@@ -23,8 +23,14 @@ All notable changes to Isekai Hero are documented here. The format follows
   `docs/CREATION_KIT_ESP.md`). They cannot be improved at a grindstone, like the sword.
 - **The Sovereign armour as one card, "Sovereign Armor Set"** (90 SP): cuirass, gauntlets,
   boots, diadem and cape, always together. The card lists the pieces with their armour
-  ratings and shows only when the plugin holds all five records; `plugin/IsekaiHero.esp`
-  does not have them yet.
+  ratings and shows only when the plugin holds all five records.
+- **The armour itself**: Sovereign Cuirass (54, slot 32), Gauntlets (20, slot 33), Boots
+  (20, slot 37), Diadem (25, slot 42) and Cape (10, slot 46), heavy, for women and men, with
+  glowing amber stones, plain and True PBR textures and small Light Placer lights. The cloth
+  at the waist and the cape move with Faster HDT-SMP and hang still without it. BodySlide
+  sets for CBBE 3BA, the vanilla male body and HIMBO are included; the built meshes fit 3BA
+  (zeroed) and the vanilla man. Records `0xE0C`–`0xE15` (Part R of
+  `docs/CREATION_KIT_ESP.md`).
 - **Installer option "Shop goods from other mods".** Eleven more ARMAMENTS cards: the three
   swords of Kingsglaive (45 SP each), the tome of Radiant Bow (40 SP) and the seven tomes of
   Phalanx and Soulmass Magic (15 to 30 SP). It installs one text file,

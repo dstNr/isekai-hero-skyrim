@@ -1468,3 +1468,22 @@ the sword in Part K, so no Daedric perk or recipe applies). Meshes:
 
 Checked offline: the diff shows eight records added and only the header count changed
 (167 → 175). Not yet seen in game; the steps are in 1.2d of `docs/MANUAL_TESTS.md`.
+
+## Part R — The Sovereign armour — **done, and not in the Creation Kit**
+
+Five pieces of heavy armour (2026-12-23). Ten new records; no existing record changed,
+masters still `Skyrim.esm` and `Update.esm`.
+
+| ARMA | ARMO | EditorID | Name | Armour / value / weight | Slot |
+|---|---|---|---|---|---|
+| `0xE0C` | `0xE10` | `IsekaiSovereignCuirass` | Sovereign Cuirass | 54 / 6000 / 30 | 32 |
+| `0xE0D` | `0xE11` | `IsekaiSovereignGauntlets` | Sovereign Gauntlets | 20 / 1500 / 4 | 33 |
+| `0xE0E` | `0xE12` | `IsekaiSovereignBoots` | Sovereign Boots | 20 / 1500 / 6 | 37 |
+| `0xE0F` | `0xE13` | `IsekaiSovereignDiadem` | Sovereign Diadem | 25 / 2500 / 2 | 42 |
+| `0xE14` | `0xE15` | `IsekaiSovereignCape` | Sovereign Cape | 10 / 2500 / 3 | 46 |
+
+Each ARMA is the ARMO's EditorID with `AA` at the end. The cuirass also draws slots 34, 38
+and 46 with priority 0, so gauntlets, boots and anything on slot 46 hide its sleeves, its
+leg cloth and its short back cloth. `ArmorMaterialIron` stands in for the Daedric keyword,
+as for the weapons. Meshes: `meshes\isekai\armor\sovereign\`, built by
+`tools/build-armor.py` of the asset pipeline.

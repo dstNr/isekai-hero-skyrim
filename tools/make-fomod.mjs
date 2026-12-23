@@ -98,6 +98,7 @@ const xml = `<?xml version="1.0" encoding="utf-8"?>
     <folder source="LightPlacer"                       destination="LightPlacer"/>
     <folder source="ParticleLights"                    destination="ParticleLights"/>
     <folder source="PBRNifPatcher"                     destination="PBRNifPatcher"/>
+    <folder source="CalienteTools"                     destination="CalienteTools"/>
   </requiredInstallFiles>
 
   <installSteps order="Explicit">

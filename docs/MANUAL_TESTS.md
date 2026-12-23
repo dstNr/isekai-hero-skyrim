@@ -344,7 +344,7 @@ The rows are written for the sword; run them for each weapon, then the table bel
 | Frostbound Reaver | The edge points forward, on the hip and in the hand. The ice is clear and not milky; the frost mist falls and stays small. |
 | Ascended Stormbow | **Draw it slowly:** limbs and string bend together, no feather or stone stays behind or tears off, the arrow sits on the string. Lightning runs along both limbs. On the back it does not cut through the body more than a vanilla bow. |
 
-**The armour set** (only with a plugin that holds the Sovereign armour):
+**The armour set:**
 
 | Step | Expected |
 |---|---|

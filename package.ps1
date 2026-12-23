@@ -164,6 +164,10 @@ Copy-Item (Join-Path $root "ParticleLights") $stage -Recurse
 # Without PGPatcher the file is never read and the plain textures are used.
 Copy-Item (Join-Path $root "PBRNifPatcher") $stage -Recurse
 
+# --- BodySlide (optional): slider sets of the Sovereign armour for 3BA, the vanilla male body and HIMBO.
+# Without BodySlide the files are never read and the built meshes under meshes\ are used.
+Copy-Item (Join-Path $root "CalienteTools") $stage -Recurse
+
 # --- Enchantment Art Extender (optional): Divine Judgment's flames, one mesh per weapon type.
 # Without EAE the file is never read and the blade keeps only its crack membrane.
 $eae = Join-Path $plugins "EnchantmentArtExtender"

@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SliderGroups>
+    <Group name="Isekai Hero Sovereign">
+        <Member name="Isekai Hero - Sovereign Cuirass" />
+        <Member name="Isekai Hero - Sovereign Cuirass (1st person)" />
+        <Member name="Isekai Hero - Sovereign Gauntlets" />
+        <Member name="Isekai Hero - Sovereign Boots" />
+        <Member name="Isekai Hero - Sovereign Cape" />
+    </Group>
+    <Group name="CBBE">
+        <Member name="Isekai Hero - Sovereign Cuirass" />
+        <Member name="Isekai Hero - Sovereign Cuirass (1st person)" />
+        <Member name="Isekai Hero - Sovereign Gauntlets" />
+        <Member name="Isekai Hero - Sovereign Boots" />
+        <Member name="Isekai Hero - Sovereign Cape" />
+    </Group>
+    <Group name="3BA">
+        <Member name="Isekai Hero - Sovereign Cuirass" />
+        <Member name="Isekai Hero - Sovereign Cuirass (1st person)" />
+        <Member name="Isekai Hero - Sovereign Gauntlets" />
+        <Member name="Isekai Hero - Sovereign Boots" />
+        <Member name="Isekai Hero - Sovereign Cape" />
+    </Group>
+    <Group name="Isekai Hero Sovereign (Male)">
+        <Member name="Isekai Hero - Sovereign Cuirass (Male)" />
+        <Member name="Isekai Hero - Sovereign Cuirass (1st person) (Male)" />
+        <Member name="Isekai Hero - Sovereign Gauntlets (Male)" />
+        <Member name="Isekai Hero - Sovereign Boots (Male)" />
+        <Member name="Isekai Hero - Sovereign Cape (Male)" />
+    </Group>
+    <Group name="Isekai Hero Sovereign (HIMBO)">
+        <Member name="Isekai Hero - Sovereign Cuirass (HIMBO)" />
+        <Member name="Isekai Hero - Sovereign Cuirass (1st person) (HIMBO)" />
+        <Member name="Isekai Hero - Sovereign Gauntlets (HIMBO)" />
+        <Member name="Isekai Hero - Sovereign Boots (HIMBO)" />
+        <Member name="Isekai Hero - Sovereign Cape (HIMBO)" />
+    </Group>
+    <Group name="HIMBO">
+        <Member name="Isekai Hero - Sovereign Cuirass (HIMBO)" />
+        <Member name="Isekai Hero - Sovereign Cuirass (1st person) (HIMBO)" />
+        <Member name="Isekai Hero - Sovereign Gauntlets (HIMBO)" />
+        <Member name="Isekai Hero - Sovereign Boots (HIMBO)" />
+        <Member name="Isekai Hero - Sovereign Cape (HIMBO)" />
+    </Group>
+</SliderGroups>

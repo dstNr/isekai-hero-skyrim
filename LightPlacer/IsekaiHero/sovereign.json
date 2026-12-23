@@ -1,0 +1,200 @@
+[
+  {
+    "models": [
+      "isekai\\armor\\sovereign\\cuirassf_0.nif",
+      "isekai\\armor\\sovereign\\cuirassf_1.nif"
+    ],
+    "lights": [
+      {
+        "points": [
+          [
+            0.0,
+            16.77,
+            100.89
+          ]
+        ],
+        "data": {
+          "flags": "PortalStrict|Linear",
+          "light": "MagicLightWhite01",
+          "color": [
+            1.0,
+            0.62,
+            0.22
+          ],
+          "radius": 80.0,
+          "fadeController": {
+            "interpolation": "Cubic",
+            "keys": [
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 0.0,
+                "value": 0.35
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 2.0,
+                "value": 0.6
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 4.0,
+                "value": 0.35
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "models": [
+      "isekai\\armor\\sovereign\\diademf.nif"
+    ],
+    "lights": [
+      {
+        "points": [
+          [
+            0.0,
+            -14.37,
+            127.9
+          ]
+        ],
+        "data": {
+          "flags": "PortalStrict|Linear",
+          "light": "MagicLightWhite01",
+          "color": [
+            1.0,
+            0.62,
+            0.22
+          ],
+          "radius": 64.0,
+          "fadeController": {
+            "interpolation": "Cubic",
+            "keys": [
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 0.0,
+                "value": 0.3
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 2.0,
+                "value": 0.5
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 4.0,
+                "value": 0.3
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "models": [
+      "isekai\\armor\\sovereign\\cuirassm_0.nif",
+      "isekai\\armor\\sovereign\\cuirassm_1.nif"
+    ],
+    "lights": [
+      {
+        "points": [
+          [
+            0.0,
+            19.73,
+            100.33
+          ]
+        ],
+        "data": {
+          "flags": "PortalStrict|Linear",
+          "light": "MagicLightWhite01",
+          "color": [
+            1.0,
+            0.62,
+            0.22
+          ],
+          "radius": 80.0,
+          "fadeController": {
+            "interpolation": "Cubic",
+            "keys": [
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 0.0,
+                "value": 0.35
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 2.0,
+                "value": 0.6
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 4.0,
+                "value": 0.35
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "models": [
+      "isekai\\armor\\sovereign\\diademm.nif"
+    ],
+    "lights": [
+      {
+        "points": [
+          [
+            0.0,
+            -14.75,
+            128.05
+          ]
+        ],
+        "data": {
+          "flags": "PortalStrict|Linear",
+          "light": "MagicLightWhite01",
+          "color": [
+            1.0,
+            0.62,
+            0.22
+          ],
+          "radius": 64.0,
+          "fadeController": {
+            "interpolation": "Cubic",
+            "keys": [
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 0.0,
+                "value": 0.3
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 2.0,
+                "value": 0.5
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 4.0,
+                "value": 0.3
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+]
