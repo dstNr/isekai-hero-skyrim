@@ -143,6 +143,9 @@ Four knowledge unlocks span *every loaded plugin* via semantic filters:
 - all ingredient effects
 - all spells ("has a spell tome")
 
+With *SotN - Allure* loaded, a Daedra Seducer finds a fifth one: **Allure Omniscience** raises
+that mod's Allure skill to 100 and learns its perks. Nobody else sees the node.
+
 Plus **repeatable** nodes with no lock-out: **Perk Synthesis** (1 System Point → 5 perk
 points, uncapped) and eight **mastery** utility stats in their own scrolling rail —
 **Fleet of Foot** (move speed), **Beast of Burden** (carry weight), **Enduring Vigor**

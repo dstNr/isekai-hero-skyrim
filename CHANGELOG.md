@@ -7,6 +7,12 @@ All notable changes to Isekai Hero are documented here. The format follows
 ## [Unreleased]
 
 ### Added
+- **Allure Omniscience, an optional node** (key 32, 40 SP, HERO, needs Dragon's Voice): raises the
+  Allure skill of SotN - Allure to 100 and learns every perk of its tree. It is in the tree only
+  while that mod is loaded and the player is a Daedra Seducer (`SkillTree::Available`); everyone
+  else sees the tree as before. The mod does the work itself: `src/AllureBridge.cpp` calls
+  `SotN_AllureCore.MasterAll` through the VM, before the points are taken and again on every load,
+  so perks it adds later come too. Not refundable, like the other Omniscience nodes.
 - **An ARMAMENTS shelf in the shop, with five System weapons**, one copy per purchase:
   | Weapon | Kind | Damage | Critical | Price |
   |---|---|---|---|---|

@@ -1,5 +1,6 @@
 #include "SkillTree.h"
 
+#include "AllureBridge.h"
 #include "Config.h"
 #include "Enchantments.h"
 #include "Loc.h"
@@ -73,7 +74,7 @@ namespace Isekai::SkillTree {
         // into something that reads as a detour, so the data has to keep the lanes clear.
         constexpr Node kNodes[] = {
             // --- Hub (Zone::kCore) ---
-            // The hub sits centred above all three bands; its two satellites flank it.
+            // The hub sits centred above the Might, Shadow and Arcana bands; its two satellites flank it.
             { 1, Zone::kCore, "System Core", "The System takes root.\n+25 Health, Magicka and Stamina.",
               "spells_01_frame.png", 615.0f, 96.0f, 5, kN, { 0, 0 }, Effect::kAttributes,
               { { AV::kHealth, 25.0f }, { AV::kMagicka, 25.0f }, { AV::kStamina, 25.0f } },
@@ -83,6 +84,11 @@ namespace Isekai::SkillTree {
             { 14, Zone::kCore, "Perk Synthesis",
               "Condense a System Point into raw potential.\n+5 perk points per purchase. REPEATABLE.",
               "spells_21_frame.png", 350.0f, 96.0f, 1, kN, { 1, 0 }, Effect::kPerkPoint, {} },
+            // Optional (Available): only for a Daedra Seducer with SotN - Allure loaded.
+            { 32, Zone::kCore, "Allure Omniscience",
+              "The System knows every art of desire.\nAllure rises to 100, all of its perks learned.",
+              "spells_07_frame.png", 1145.0f, 96.0f, 40, kH, { 2, 0 }, Effect::kMasterAllure, {},
+              false, 0, 0.0f, 1.2f },
             // (Key 23, "System Analysis", used to sit here at 880,236. It bought a threat
             // readout on a hotkey; that readout is now always on, over the actor itself —
             // see kRetiredNodes and src/UI/ThreatLabels.cpp. The key is retired, never
@@ -602,6 +608,9 @@ namespace Isekai::SkillTree {
                     logger::error("SkillTree: '{}' has no resolved enchantment to teach", a_node.name);
                 }
                 break;
+            case Effect::kMasterAllure:
+                AllureBridge::MasterAll();
+                break;
             case Effect::kDirectStat: {
                 // No fortify ability exists for these actor values, so set each one's
                 // base directly to baseline + step*rank. Absolute and recomputed from
@@ -629,6 +638,10 @@ namespace Isekai::SkillTree {
     const Node* Nodes(std::size_t& a_count) {
         a_count = std::size(kNodes);
         return kNodes;
+    }
+
+    bool Available(const Node& a_node) {
+        return a_node.effect != Effect::kMasterAllure || AllureBridge::Present();
     }
 
     bool IsUnlocked(std::uint32_t a_key) {
@@ -688,7 +701,7 @@ namespace Isekai::SkillTree {
         if (!node->repeatable && IsUnlocked(a_key)) {
             return false;
         }
-        if (!PrereqsMet(a_key) || !TierMet(a_key)) {
+        if (!Available(*node) || !PrereqsMet(a_key) || !TierMet(a_key)) {
             return false;
         }
         // Repeatable nodes may carry a rank cap.
@@ -720,6 +733,12 @@ namespace Isekai::SkillTree {
             return true;
         }
 
+        // Another mod does the work, so ask it before the points are gone.
+        const bool foreign = node->effect == Effect::kMasterAllure;
+        if (foreign && !AllureBridge::MasterAll()) {
+            return false;
+        }
+
         state.systemPoints -= purchaseCost;
 
         std::int32_t rankAfter = 0;
@@ -733,7 +752,9 @@ namespace Isekai::SkillTree {
             }
         }
 
-        ApplyEffect(*node);  // move speed reads the fresh rank; attribute nodes are no-ops
+        if (!foreign) {
+            ApplyEffect(*node);  // move speed reads the fresh rank; attribute nodes are no-ops
+        }
         Passives::Refresh();
         Sounds::Play(Sounds::Sfx::LevelUp);
 
