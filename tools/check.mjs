@@ -2118,6 +2118,27 @@ check("esp: every own ARTO model exists in the repo", () => {
   return `${arts.length} ARTO(s), every model present`;
 });
 
+check("esp: only capes claim the cape slot (46)", () => {
+  // In game a cape vanished as soon as a cuirass whose armour addon also claims slot 46
+  // was worn, although the cape's addon has the higher priority.
+  const CAPE = 1 << (46 - 30);
+  const capes = [], shared = [];
+  for (const r of parseEsp().recs.filter((x) => x.sig === "ARMA")) {
+    let slots = null;
+    for (let i = 0; i + 6 <= r.body.length;) {
+      const sig = r.body.subarray(i, i + 4).toString("ascii");
+      if (sig === "BODT" || sig === "BOD2") slots = r.body.readUInt32LE(i + 6);
+      i += 6 + r.body.readUInt16LE(i + 4);
+    }
+    need(slots !== null, `ARMA ${r.edid} has no readable body slots`);
+    if (slots === CAPE) capes.push(r.edid);
+    else if (slots & CAPE) shared.push(r.edid);
+  }
+  need(capes.length > 0, "no cape ARMA in the ESP — parser stale?");
+  need(shared.length === 0, `slot 46 also claimed by: ${shared.join(", ")}`);
+  return `${capes.length} capes, slot 46 is theirs alone`;
+});
+
 check("nif: every own texture a shipped NIF names exists in the repo", () => {
   // A missing texture renders white or black and logs nothing. NIF strings are plain ASCII;
   // the NIFs here store full textures\... paths. Vanilla paths (not under isekai\) are exempt.

@@ -64,6 +64,8 @@ All notable changes to Isekai Hero are documented here. The format follows
   The shelf scrolls now, with the slim bar the other screens have.
 
 ### Fixed
+- **The cape no longer disappears when the cuirass is worn** (Sovereign, Fallen Star,
+  Rimebound). Their cuirass records also claimed the cape's slot 46; now only capes do.
 - The sword lies the right way round in the inventory: its marker turned it about the wrong
   axis.
 - Four effect shaders named a sound that does not exist (`0xD93`, `0xDF8`, `0xDFA`, `0xDFB`):

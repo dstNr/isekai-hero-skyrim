@@ -1494,9 +1494,11 @@ masters still `Skyrim.esm` and `Update.esm`.
 | `0xE0F` | `0xE13` | `IsekaiSovereignDiadem` | Sovereign Diadem | 25 / 2500 / 2 | 42 |
 | `0xE14` | `0xE15` | `IsekaiSovereignCape` | Sovereign Cape | 10 / 2500 / 3 | 46 |
 
-Each ARMA is the ARMO's EditorID with `AA` at the end. The cuirass also draws slots 34, 38
-and 46 with priority 0, so gauntlets, boots and anything on slot 46 hide its sleeves, its
-leg cloth and its short back cloth. `ArmorMaterialIron` stands in for the Daedric keyword,
+Each ARMA is the ARMO's EditorID with `AA` at the end. The cuirass also draws slots 34
+and 38 with priority 0, so gauntlets and boots hide its sleeves and its leg cloth. No
+cuirass may claim slot 46: until 2026-12-24 three of them did (for a short back cloth), and
+in game the cape then vanished although its ARMA has priority 10. `tools/check.mjs` guards
+this. The back cloth stays in the meshes on partition 46, which the cuirass does not claim. `ArmorMaterialIron` stands in for the Daedric keyword,
 as for the weapons. Meshes: `meshes\isekai\armor\sovereign\`, built by
 `tools/build-armor.py` of the asset pipeline.
 
@@ -1533,10 +1535,9 @@ Meshes: `meshes\isekai\armor\rimebound\`.
 ## Part U — The Abyssal armour — **done, and not in the Creation Kit**
 
 The fourth set (2026-12-23) and the only **light** one. It follows the pattern of Part R with
-three differences: the armour type is Light with the keywords `ArmorLight` and
-`ArmorMaterialLeather`; the gauntlets do not carry `PerkFistsDaedric`, which serves a heavy
-armour perk; and the cuirass ARMA leaves out slot 46, because its skirt stays visible under
-the open cape.
+two differences: the armour type is Light with the keywords `ArmorLight` and
+`ArmorMaterialLeather`; and the gauntlets do not carry `PerkFistsDaedric`, which serves a heavy
+armour perk.
 
 | ARMA | ARMO | EditorID | Name | Armour / value / weight | Slot |
 |---|---|---|---|---|---|
