@@ -84,7 +84,7 @@ namespace Isekai::SkillTree {
             { 14, Zone::kCore, "Perk Synthesis",
               "Condense a System Point into raw potential.\n+5 perk points per purchase. REPEATABLE.",
               "spells_21_frame.png", 350.0f, 96.0f, 1, kN, { 1, 0 }, Effect::kPerkPoint, {} },
-            // Optional (Available): only for a Daedra Seducer with SotN - Allure loaded.
+            // Optional (Available): only with SotN - Allure loaded and its pact made.
             { 32, Zone::kCore, "Allure Omniscience",
               "The System knows every art of desire.\nAllure rises to 100, all of its perks learned.",
               "spells_07_frame.png", 1145.0f, 96.0f, 40, kH, { 2, 0 }, Effect::kMasterAllure, {},

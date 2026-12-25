@@ -6,10 +6,7 @@ namespace Isekai::AllureBridge {
 
     namespace {
         constexpr const char* kPlugin = "SotN-SeducerAllure.esp";
-        constexpr RE::FormID  kQuest = 0x807;
-        // Daedra Seducers Redux, the race mod Allure builds on: the list of its races.
-        constexpr const char* kRacePlugin = "DaedraSeducerRace.esp";
-        constexpr RE::FormID  kRaces = 0xF13;
+        constexpr RE::FormID  kPact = 0x8CC;  // the ability she has from the pact on, in both forms
 
         constexpr const char* kScript = "SotN_AllureCore";
         constexpr const char* kFunction = "MasterAll";
@@ -32,13 +29,12 @@ namespace Isekai::AllureBridge {
     }
 
     bool Present() {
-        const auto* player = RE::PlayerCharacter::GetSingleton();
-        const auto  races = Plugin::ResolveLocalID(kRaces, kRacePlugin);
-        if (!player || !player->GetRace() || !races || !Plugin::ResolveLocalID(kQuest, kPlugin)) {
-            return false;
-        }
-        const auto* list = RE::TESForm::LookupByID<RE::BGSListForm>(races);
-        return list && list->HasForm(player->GetRace());
+        auto*      player = RE::PlayerCharacter::GetSingleton();
+        const auto id = Plugin::ResolveLocalID(kPact, kPlugin);
+        const auto pact = id ? RE::TESForm::LookupByID<RE::SpellItem>(id) : nullptr;
+        // Not as a werewolf or vampire lord: MasterAll does nothing there, and the points would be gone.
+        return player && pact && player->HasSpell(pact) && player->GetRace() &&
+               player->GetRace()->HasKeywordString("ActorTypeNPC");
     }
 
     bool MasterAll() {
