@@ -9,6 +9,7 @@
 	<bone name="NPC R Thigh [RThg]"/>
 	<bone name="NPC Spine [Spn0]"/>
 	<bone name="NPC Spine1 [Spn1]"/>
+	<bone name="NPC Spine2 [Spn2]"/>
 	<bone-default name="Tabard">
 		<mass>1</mass>
 		<inertia x="100" y="100" z="100"/>
@@ -18,8 +19,12 @@
 	</bone-default>
 	<bone name="Sovereign L Tabard1 00" template="Tabard"/>
 	<bone name="Sovereign L Tabard1 01" template="Tabard"/>
+	<bone name="Sovereign L Tabard1 02" template="Tabard"/>
+	<bone name="Sovereign L Tabard1 03" template="Tabard"/>
 	<bone name="Sovereign R Tabard1 00" template="Tabard"/>
 	<bone name="Sovereign R Tabard1 01" template="Tabard"/>
+	<bone name="Sovereign R Tabard1 02" template="Tabard"/>
+	<bone name="Sovereign R Tabard1 03" template="Tabard"/>
 	<generic-constraint-default name="TabardTop">
 		<frameInA>
 			<basis x="0" y="0" z="0" w="1"/>
@@ -46,21 +51,236 @@
 	</generic-constraint-default>
 	<generic-constraint bodyA="Sovereign L Tabard1 00" bodyB="NPC Pelvis [Pelv]" template="TabardTop"/>
 	<generic-constraint bodyA="Sovereign L Tabard1 01" bodyB="Sovereign L Tabard1 00" template="TabardChain"/>
+	<generic-constraint bodyA="Sovereign L Tabard1 02" bodyB="Sovereign L Tabard1 01" template="TabardChain"/>
+	<generic-constraint bodyA="Sovereign L Tabard1 03" bodyB="Sovereign L Tabard1 02" template="TabardChain"/>
 	<generic-constraint bodyA="Sovereign R Tabard1 00" bodyB="NPC Pelvis [Pelv]" template="TabardTop"/>
 	<generic-constraint bodyA="Sovereign R Tabard1 01" bodyB="Sovereign R Tabard1 00" template="TabardChain"/>
+	<generic-constraint bodyA="Sovereign R Tabard1 02" bodyB="Sovereign R Tabard1 01" template="TabardChain"/>
+	<generic-constraint bodyA="Sovereign R Tabard1 03" bodyB="Sovereign R Tabard1 02" template="TabardChain"/>
 	<generic-constraint-default name="TabardSide1">
 		<frameInA>
 			<basis x="0" y="0" z="0" w="1"/>
 			<origin x="0" y="0" z="0"/>
 		</frameInA>
 		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
-		<linearLowerLimit x="-1.11" y="-1.11" z="-1.11"/>
-		<linearUpperLimit x="1.11" y="1.11" z="1.11"/>
+		<linearLowerLimit x="-1.1" y="-1.1" z="-1.1"/>
+		<linearUpperLimit x="1.1" y="1.1" z="1.1"/>
 		<angularLowerLimit x="-12" y="-12" z="-12"/>
 		<angularUpperLimit x="12" y="12" z="12"/>
 		<angularStiffness x="0" y="0" z="0"/>
 	</generic-constraint-default>
 	<generic-constraint bodyA="Sovereign L Tabard1 01" bodyB="Sovereign R Tabard1 01" template="TabardSide1"/>
+	<generic-constraint-default name="TabardSide2">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-1.04" y="-1.04" z="-1.04"/>
+		<linearUpperLimit x="1.04" y="1.04" z="1.04"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Sovereign L Tabard1 02" bodyB="Sovereign R Tabard1 02" template="TabardSide2"/>
+	<generic-constraint-default name="TabardSide3">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.99" y="-0.99" z="-0.99"/>
+		<linearUpperLimit x="0.99" y="0.99" z="0.99"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Sovereign L Tabard1 03" bodyB="Sovereign R Tabard1 03" template="TabardSide3"/>
+	<bone-default name="Train">
+		<mass>1</mass>
+		<inertia x="100" y="100" z="100"/>
+		<linearDamping>0.85</linearDamping>
+		<angularDamping>0.9</angularDamping>
+		<friction>0.1</friction>
+	</bone-default>
+	<bone name="Sovereign L Train3 00" template="Train"/>
+	<bone name="Sovereign L Train3 01" template="Train"/>
+	<bone name="Sovereign L Train3 02" template="Train"/>
+	<bone name="Sovereign L Train3 03" template="Train"/>
+	<bone name="Sovereign L Train3 04" template="Train"/>
+	<bone name="Sovereign L Train2 00" template="Train"/>
+	<bone name="Sovereign L Train2 01" template="Train"/>
+	<bone name="Sovereign L Train2 02" template="Train"/>
+	<bone name="Sovereign L Train2 03" template="Train"/>
+	<bone name="Sovereign L Train2 04" template="Train"/>
+	<bone name="Sovereign L Train1 00" template="Train"/>
+	<bone name="Sovereign L Train1 01" template="Train"/>
+	<bone name="Sovereign L Train1 02" template="Train"/>
+	<bone name="Sovereign L Train1 03" template="Train"/>
+	<bone name="Sovereign L Train1 04" template="Train"/>
+	<bone name="Sovereign R Train1 00" template="Train"/>
+	<bone name="Sovereign R Train1 01" template="Train"/>
+	<bone name="Sovereign R Train1 02" template="Train"/>
+	<bone name="Sovereign R Train1 03" template="Train"/>
+	<bone name="Sovereign R Train1 04" template="Train"/>
+	<bone name="Sovereign R Train2 00" template="Train"/>
+	<bone name="Sovereign R Train2 01" template="Train"/>
+	<bone name="Sovereign R Train2 02" template="Train"/>
+	<bone name="Sovereign R Train2 03" template="Train"/>
+	<bone name="Sovereign R Train2 04" template="Train"/>
+	<bone name="Sovereign R Train3 00" template="Train"/>
+	<bone name="Sovereign R Train3 01" template="Train"/>
+	<bone name="Sovereign R Train3 02" template="Train"/>
+	<bone name="Sovereign R Train3 03" template="Train"/>
+	<bone name="Sovereign R Train3 04" template="Train"/>
+	<generic-constraint-default name="TrainTop">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.01" y="-0.01" z="-0.01"/>
+		<linearUpperLimit x="0.01" y="0.01" z="0.01"/>
+		<angularLowerLimit x="-0.5" y="-0.18" z="-0.05"/>
+		<angularUpperLimit x="0.5" y="0.18" z="0.05"/>
+		<angularStiffness x="1" y="1" z="1"/>
+	</generic-constraint-default>
+	<generic-constraint-default name="TrainChain">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-0.01" y="-0.01" z="-0.01"/>
+		<linearUpperLimit x="0.01" y="0.01" z="0.01"/>
+		<angularLowerLimit x="-0.32" y="-0.16" z="-0.05"/>
+		<angularUpperLimit x="0.32" y="0.16" z="0.05"/>
+		<angularStiffness x="1" y="1" z="1"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Sovereign L Train3 00" bodyB="NPC Pelvis [Pelv]" template="TrainTop"/>
+	<generic-constraint bodyA="Sovereign L Train3 01" bodyB="Sovereign L Train3 00" template="TrainChain"/>
+	<generic-constraint bodyA="Sovereign L Train3 02" bodyB="Sovereign L Train3 01" template="TrainChain"/>
+	<generic-constraint bodyA="Sovereign L Train3 03" bodyB="Sovereign L Train3 02" template="TrainChain"/>
+	<generic-constraint bodyA="Sovereign L Train3 04" bodyB="Sovereign L Train3 03" template="TrainChain"/>
+	<generic-constraint bodyA="Sovereign L Train2 00" bodyB="NPC Pelvis [Pelv]" template="TrainTop"/>
+	<generic-constraint bodyA="Sovereign L Train2 01" bodyB="Sovereign L Train2 00" template="TrainChain"/>
+	<generic-constraint bodyA="Sovereign L Train2 02" bodyB="Sovereign L Train2 01" template="TrainChain"/>
+	<generic-constraint bodyA="Sovereign L Train2 03" bodyB="Sovereign L Train2 02" template="TrainChain"/>
+	<generic-constraint bodyA="Sovereign L Train2 04" bodyB="Sovereign L Train2 03" template="TrainChain"/>
+	<generic-constraint bodyA="Sovereign L Train1 00" bodyB="NPC Pelvis [Pelv]" template="TrainTop"/>
+	<generic-constraint bodyA="Sovereign L Train1 01" bodyB="Sovereign L Train1 00" template="TrainChain"/>
+	<generic-constraint bodyA="Sovereign L Train1 02" bodyB="Sovereign L Train1 01" template="TrainChain"/>
+	<generic-constraint bodyA="Sovereign L Train1 03" bodyB="Sovereign L Train1 02" template="TrainChain"/>
+	<generic-constraint bodyA="Sovereign L Train1 04" bodyB="Sovereign L Train1 03" template="TrainChain"/>
+	<generic-constraint bodyA="Sovereign R Train1 00" bodyB="NPC Pelvis [Pelv]" template="TrainTop"/>
+	<generic-constraint bodyA="Sovereign R Train1 01" bodyB="Sovereign R Train1 00" template="TrainChain"/>
+	<generic-constraint bodyA="Sovereign R Train1 02" bodyB="Sovereign R Train1 01" template="TrainChain"/>
+	<generic-constraint bodyA="Sovereign R Train1 03" bodyB="Sovereign R Train1 02" template="TrainChain"/>
+	<generic-constraint bodyA="Sovereign R Train1 04" bodyB="Sovereign R Train1 03" template="TrainChain"/>
+	<generic-constraint bodyA="Sovereign R Train2 00" bodyB="NPC Pelvis [Pelv]" template="TrainTop"/>
+	<generic-constraint bodyA="Sovereign R Train2 01" bodyB="Sovereign R Train2 00" template="TrainChain"/>
+	<generic-constraint bodyA="Sovereign R Train2 02" bodyB="Sovereign R Train2 01" template="TrainChain"/>
+	<generic-constraint bodyA="Sovereign R Train2 03" bodyB="Sovereign R Train2 02" template="TrainChain"/>
+	<generic-constraint bodyA="Sovereign R Train2 04" bodyB="Sovereign R Train2 03" template="TrainChain"/>
+	<generic-constraint bodyA="Sovereign R Train3 00" bodyB="NPC Pelvis [Pelv]" template="TrainTop"/>
+	<generic-constraint bodyA="Sovereign R Train3 01" bodyB="Sovereign R Train3 00" template="TrainChain"/>
+	<generic-constraint bodyA="Sovereign R Train3 02" bodyB="Sovereign R Train3 01" template="TrainChain"/>
+	<generic-constraint bodyA="Sovereign R Train3 03" bodyB="Sovereign R Train3 02" template="TrainChain"/>
+	<generic-constraint bodyA="Sovereign R Train3 04" bodyB="Sovereign R Train3 03" template="TrainChain"/>
+	<generic-constraint-default name="TrainSide1">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-1.18" y="-1.18" z="-1.18"/>
+		<linearUpperLimit x="1.18" y="1.18" z="1.18"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Sovereign L Train3 01" bodyB="Sovereign L Train2 01" template="TrainSide1"/>
+	<generic-constraint bodyA="Sovereign L Train2 01" bodyB="Sovereign L Train1 01" template="TrainSide1"/>
+	<generic-constraint bodyA="Sovereign L Train1 01" bodyB="Sovereign R Train1 01" template="TrainSide1"/>
+	<generic-constraint bodyA="Sovereign R Train1 01" bodyB="Sovereign R Train2 01" template="TrainSide1"/>
+	<generic-constraint bodyA="Sovereign R Train2 01" bodyB="Sovereign R Train3 01" template="TrainSide1"/>
+	<generic-constraint-default name="TrainSide2">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-1.27" y="-1.27" z="-1.27"/>
+		<linearUpperLimit x="1.27" y="1.27" z="1.27"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Sovereign L Train3 02" bodyB="Sovereign L Train2 02" template="TrainSide2"/>
+	<generic-constraint bodyA="Sovereign L Train2 02" bodyB="Sovereign L Train1 02" template="TrainSide2"/>
+	<generic-constraint bodyA="Sovereign L Train1 02" bodyB="Sovereign R Train1 02" template="TrainSide2"/>
+	<generic-constraint bodyA="Sovereign R Train1 02" bodyB="Sovereign R Train2 02" template="TrainSide2"/>
+	<generic-constraint bodyA="Sovereign R Train2 02" bodyB="Sovereign R Train3 02" template="TrainSide2"/>
+	<generic-constraint-default name="TrainSide3">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-1.39" y="-1.39" z="-1.39"/>
+		<linearUpperLimit x="1.39" y="1.39" z="1.39"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Sovereign L Train3 03" bodyB="Sovereign L Train2 03" template="TrainSide3"/>
+	<generic-constraint bodyA="Sovereign L Train2 03" bodyB="Sovereign L Train1 03" template="TrainSide3"/>
+	<generic-constraint bodyA="Sovereign L Train1 03" bodyB="Sovereign R Train1 03" template="TrainSide3"/>
+	<generic-constraint bodyA="Sovereign R Train1 03" bodyB="Sovereign R Train2 03" template="TrainSide3"/>
+	<generic-constraint bodyA="Sovereign R Train2 03" bodyB="Sovereign R Train3 03" template="TrainSide3"/>
+	<generic-constraint-default name="TrainSide4">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0"/>
+		</frameInA>
+		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
+		<linearLowerLimit x="-1.55" y="-1.55" z="-1.55"/>
+		<linearUpperLimit x="1.55" y="1.55" z="1.55"/>
+		<angularLowerLimit x="-12" y="-12" z="-12"/>
+		<angularUpperLimit x="12" y="12" z="12"/>
+		<angularStiffness x="0" y="0" z="0"/>
+	</generic-constraint-default>
+	<generic-constraint bodyA="Sovereign L Train3 04" bodyB="Sovereign L Train2 04" template="TrainSide4"/>
+	<generic-constraint bodyA="Sovereign L Train2 04" bodyB="Sovereign L Train1 04" template="TrainSide4"/>
+	<generic-constraint bodyA="Sovereign L Train1 04" bodyB="Sovereign R Train1 04" template="TrainSide4"/>
+	<generic-constraint bodyA="Sovereign R Train1 04" bodyB="Sovereign R Train2 04" template="TrainSide4"/>
+	<generic-constraint bodyA="Sovereign R Train2 04" bodyB="Sovereign R Train3 04" template="TrainSide4"/>
+	<bone name="Sovereign Sun">
+		<mass>1</mass>
+		<inertia x="1" y="1" z="1"/>
+		<linearDamping>0</linearDamping>
+		<angularDamping>0</angularDamping>
+		<gravity-factor>0</gravity-factor>
+		<wind-factor>0</wind-factor>
+	</bone>
+	<generic-constraint bodyA="Sovereign Sun" bodyB="NPC Spine2 [Spn2]">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0.008"/>
+		</frameInA>
+		<useLinearReferenceFrameA>true</useLinearReferenceFrameA>
+		<linearLowerLimit x="-6" y="-10" z="-4.5"/>
+		<linearUpperLimit x="6" y="0.3" z="4.5"/>
+		<angularLowerLimit x="-0.1396" y="-0.192" z="-0.3142"/>
+		<angularUpperLimit x="0.1396" y="0.192" z="0.3142"/>
+		<linearEquilibrium x="0" y="-3.5" z="0"/>
+		<linearStiffness x="35.63" y="35.63" z="35.63"/>
+		<angularStiffness x="25.27" y="25.27" z="25.27"/>
+		<linearDamping x="3.82" y="3.82" z="3.82"/>
+		<angularDamping x="3.217" y="3.217" z="3.217"/>
+		<linearStiffnessLimited>false</linearStiffnessLimited>
+		<angularStiffnessLimited>false</angularStiffnessLimited>
+	</generic-constraint>
 	<per-triangle-shape name="Guard">
 		<margin>0.25</margin>
 		<penetration>1</penetration>
@@ -69,6 +289,12 @@
 		<can-collide-with-tag>SovereignCloth</can-collide-with-tag>
 	</per-triangle-shape>
 	<per-vertex-shape name="TabardNet">
+		<margin>0.25</margin>
+		<shared>private</shared>
+		<tag>SovereignCloth</tag>
+		<can-collide-with-tag>SovereignBody</can-collide-with-tag>
+	</per-vertex-shape>
+	<per-vertex-shape name="TrainNet">
 		<margin>0.25</margin>
 		<shared>private</shared>
 		<tag>SovereignCloth</tag>

@@ -58,6 +58,18 @@ All notable changes to Isekai Hero are documented here. The format follows
   the sun disc (Sovereign), rising embers round halo and shoulders (Fallen Star), frost mist
   that falls through the ice arch and over the cape (Rimebound) and star fog that drifts
   through the skirt (Abyssal). They need no other mod and follow body, cloth and BodySlide.
+- **All four armours and the five weapons were gone over once more**: rebuilt shoulders that
+  move with the arm, far fewer places where plates, gloves and capes cut into each other,
+  worn metal, leather and cloth in layers instead of one even shine, cut stones with facets
+  and depth, and main textures at 4096. The shop cards show the new models.
+- **The women's versions of all four armours were shaped anew**: closer to the figure, with a
+  clear edge under the bust, and slimmer heels. The Sovereign armour has bright metal scales
+  on arms, upper chest and legs and knee-high boots; the Fallen Star armour has one sleeve and
+  a short skirt of quilted leather, a shorter corset and longer boots.
+- **The sun disc of the Sovereign armour and the ring of the Fallen Star armour float** behind
+  the wearer, for women and men, far enough away for most weapons on the back. With Faster
+  HDT-SMP they lag a little behind every movement, without it they keep their place. Deep
+  shields on the back still go through them.
 - **Installer option "Shop goods from other mods".** Eleven more ARMAMENTS cards: the three
   swords of Kingsglaive (45 SP each), the tome of Radiant Bow (40 SP) and the seven tomes of
   Phalanx and Soulmass Magic (15 to 30 SP). It installs one text file,

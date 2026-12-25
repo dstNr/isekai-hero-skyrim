@@ -147,8 +147,8 @@
 			<origin x="0" y="0" z="0"/>
 		</frameInA>
 		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
-		<linearLowerLimit x="-2.02" y="-2.02" z="-2.02"/>
-		<linearUpperLimit x="2.02" y="2.02" z="2.02"/>
+		<linearLowerLimit x="-1.99" y="-1.99" z="-1.99"/>
+		<linearUpperLimit x="1.99" y="1.99" z="1.99"/>
 		<angularLowerLimit x="-12" y="-12" z="-12"/>
 		<angularUpperLimit x="12" y="12" z="12"/>
 		<angularStiffness x="0" y="0" z="0"/>
@@ -164,8 +164,8 @@
 			<origin x="0" y="0" z="0"/>
 		</frameInA>
 		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
-		<linearLowerLimit x="-2.56" y="-2.56" z="-2.56"/>
-		<linearUpperLimit x="2.56" y="2.56" z="2.56"/>
+		<linearLowerLimit x="-2.55" y="-2.55" z="-2.55"/>
+		<linearUpperLimit x="2.55" y="2.55" z="2.55"/>
 		<angularLowerLimit x="-12" y="-12" z="-12"/>
 		<angularUpperLimit x="12" y="12" z="12"/>
 		<angularStiffness x="0" y="0" z="0"/>
@@ -181,8 +181,8 @@
 			<origin x="0" y="0" z="0"/>
 		</frameInA>
 		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
-		<linearLowerLimit x="-3.2" y="-3.2" z="-3.2"/>
-		<linearUpperLimit x="3.2" y="3.2" z="3.2"/>
+		<linearLowerLimit x="-3.22" y="-3.22" z="-3.22"/>
+		<linearUpperLimit x="3.22" y="3.22" z="3.22"/>
 		<angularLowerLimit x="-12" y="-12" z="-12"/>
 		<angularUpperLimit x="12" y="12" z="12"/>
 		<angularStiffness x="0" y="0" z="0"/>
@@ -215,8 +215,8 @@
 			<origin x="0" y="0" z="0"/>
 		</frameInA>
 		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
-		<linearLowerLimit x="-4.59" y="-4.59" z="-4.59"/>
-		<linearUpperLimit x="4.59" y="4.59" z="4.59"/>
+		<linearLowerLimit x="-4.58" y="-4.58" z="-4.58"/>
+		<linearUpperLimit x="4.58" y="4.58" z="4.58"/>
 		<angularLowerLimit x="-12" y="-12" z="-12"/>
 		<angularUpperLimit x="12" y="12" z="12"/>
 		<angularStiffness x="0" y="0" z="0"/>
@@ -232,8 +232,8 @@
 			<origin x="0" y="0" z="0"/>
 		</frameInA>
 		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
-		<linearLowerLimit x="-5.33" y="-5.33" z="-5.33"/>
-		<linearUpperLimit x="5.33" y="5.33" z="5.33"/>
+		<linearLowerLimit x="-5.31" y="-5.31" z="-5.31"/>
+		<linearUpperLimit x="5.31" y="5.31" z="5.31"/>
 		<angularLowerLimit x="-12" y="-12" z="-12"/>
 		<angularUpperLimit x="12" y="12" z="12"/>
 		<angularStiffness x="0" y="0" z="0"/>

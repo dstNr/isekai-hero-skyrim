@@ -4,6 +4,7 @@
 	<bone name="NPC L Foot [Lft ]"/>
 	<bone name="NPC L Thigh [LThg]"/>
 	<bone name="NPC L Toe0 [LToe]"/>
+	<bone name="NPC Neck [Neck]"/>
 	<bone name="NPC Pelvis [Pelv]"/>
 	<bone name="NPC R Calf [RClf]"/>
 	<bone name="NPC R Foot [Rft ]"/>
@@ -181,8 +182,8 @@
 			<origin x="0" y="0" z="0"/>
 		</frameInA>
 		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
-		<linearLowerLimit x="-0.93" y="-0.93" z="-0.93"/>
-		<linearUpperLimit x="0.93" y="0.93" z="0.93"/>
+		<linearLowerLimit x="-0.94" y="-0.94" z="-0.94"/>
+		<linearUpperLimit x="0.94" y="0.94" z="0.94"/>
 		<angularLowerLimit x="-12" y="-12" z="-12"/>
 		<angularUpperLimit x="12" y="12" z="12"/>
 		<angularStiffness x="0" y="0" z="0"/>
@@ -231,6 +232,32 @@
 	</generic-constraint-default>
 	<generic-constraint bodyA="FallenStar L Train1 04" bodyB="FallenStar Train0 04" template="TrainSide4"/>
 	<generic-constraint bodyA="FallenStar Train0 04" bodyB="FallenStar R Train1 04" template="TrainSide4"/>
+	<bone name="FallenStar Sun">
+		<mass>1</mass>
+		<inertia x="1" y="1" z="1"/>
+		<linearDamping>0</linearDamping>
+		<angularDamping>0</angularDamping>
+		<gravity-factor>0</gravity-factor>
+		<wind-factor>0</wind-factor>
+	</bone>
+	<generic-constraint bodyA="FallenStar Sun" bodyB="NPC Neck [Neck]">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0.008"/>
+		</frameInA>
+		<useLinearReferenceFrameA>true</useLinearReferenceFrameA>
+		<linearLowerLimit x="-4" y="-7" z="-3.5"/>
+		<linearUpperLimit x="4" y="0.3" z="3.5"/>
+		<angularLowerLimit x="-0.1396" y="-0.1745" z="-0.2793"/>
+		<angularUpperLimit x="0.1396" y="0.1745" z="0.2793"/>
+		<linearEquilibrium x="0" y="-2.5" z="0"/>
+		<linearStiffness x="43.52" y="43.52" z="43.52"/>
+		<angularStiffness x="31.98" y="31.98" z="31.98"/>
+		<linearDamping x="4.486" y="4.486" z="4.486"/>
+		<angularDamping x="3.845" y="3.845" z="3.845"/>
+		<linearStiffnessLimited>false</linearStiffnessLimited>
+		<angularStiffnessLimited>false</angularStiffnessLimited>
+	</generic-constraint>
 	<per-triangle-shape name="Guard">
 		<margin>0.25</margin>
 		<penetration>1</penetration>
