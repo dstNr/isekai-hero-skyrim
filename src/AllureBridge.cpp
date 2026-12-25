@@ -5,10 +5,10 @@
 namespace Isekai::AllureBridge {
 
     namespace {
-        constexpr const char* kPlugin = "SotN-SeducerAllure.esp";
+        constexpr const char* kPlugin = "AllurePact.esp";
         constexpr RE::FormID  kPact = 0x8CC;  // the ability she has from the pact on, in both forms
 
-        constexpr const char* kScript = "SotN_AllureCore";
+        constexpr const char* kScript = "AllurePact_Core";
         constexpr const char* kFunction = "MasterAll";
 
         // Asked before the call: a dispatch to a function that is not there fails inside
@@ -43,7 +43,7 @@ namespace Isekai::AllureBridge {
             return false;
         }
         if (!HasFunction(vm)) {
-            logger::warn("AllureBridge: {} has no {}, SotN - Allure is too old", kScript, kFunction);
+            logger::warn("AllureBridge: {} has no {}, Allure - Pact of the Mazken is too old", kScript, kFunction);
             return false;
         }
         RE::BSTSmartPointer<RE::BSScript::IStackCallbackFunctor> callback;  // fire-and-forget

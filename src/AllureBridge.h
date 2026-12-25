@@ -1,6 +1,6 @@
 #pragma once
 
-// Allure - Pact of the Mazken (SotN - Allure, a mod with its own Custom Skills tree) and the
+// Allure - Pact of the Mazken (a mod with its own Custom Skills tree) and the
 // skill tree node that masters it. Optional: without that mod, or before the pact, the node is
 // not in the tree. Nothing links against it, the call goes through the Papyrus VM.
 

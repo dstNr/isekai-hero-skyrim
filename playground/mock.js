@@ -40,7 +40,7 @@
     { key: 1,  zone: "CORE",   scale: 1.4, name: "System Core",         icon: "spells_01_frame.png", x: 615, y: 96,  cost: 5,  req: TIER.Normal,   prereq: [0, 0],   desc: "The System takes root.\n+25 Health, Magicka and Stamina." },
     { key: 2,  zone: "CORE",   name: "Dragon's Voice",      icon: "spells_10_frame.png", x: 880, y: 96,  cost: 15, req: TIER.Normal,   prereq: [1, 0],   desc: "Your Thu'um recovers faster.\n-20% shout cooldown." },
     { key: 14, zone: "CORE",   name: "Perk Synthesis",      icon: "spells_21_frame.png", x: 350, y: 96,  cost: 1,  req: TIER.Normal,   prereq: [1, 0],   rep: true, maxRank: 0, desc: "Condense a System Point into raw potential.\n+5 perk points per purchase. REPEATABLE." },
-    // optional: the plugin sends it only with SotN - Allure loaded and its pact made
+    // optional: the plugin sends it only with Allure - Pact of the Mazken loaded and its pact made
     { key: 32, zone: "CORE",   scale: 1.2, name: "Allure Omniscience",  icon: "spells_07_frame.png", x: 1145, y: 96, cost: 40, req: TIER.Hero,     prereq: [2, 0],   desc: "The System knows every art of desire.\nAllure rises to 100, all of its perks learned." },
     // might (left band)
     { key: 3,  zone: "MIGHT",  name: "Vital Surge",         icon: "spells_25_frame.png", x: 300, y: 400, cost: 10, req: TIER.Normal,   prereq: [1, 0],   desc: "+100 Health." },

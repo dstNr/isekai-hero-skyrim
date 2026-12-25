@@ -22,7 +22,7 @@ namespace Isekai::SkillTree {
                            // regen rates): idempotent, so re-applying on load or after
                            // another purchase never stacks or drifts.
         kTeachEnchantment, // one System enchantment known (Enchantments::Teach)
-        kMasterAllure,     // SotN - Allure's whole skill tree (AllureBridge) — OPTIONAL, see Available
+        kMasterAllure,     // Allure - Pact of the Mazken: its whole skill tree (AllureBridge) — OPTIONAL, see Available
     };
 
     struct Bonus {
