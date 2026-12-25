@@ -70,6 +70,19 @@ All notable changes to Isekai Hero are documented here. The format follows
   The shelf scrolls now, with the slim bar the other screens have.
 
 ### Fixed
+- **The MCM's Hotkeys page is no longer blank** (Nexus reports). MCM Helper finds a page by its
+  exact spelling, but the game keeps one spelling per string, the first one loaded: with another
+  mod's "hotkeys" in the load order, "Hotkeys" was never found. The three one-word pages are
+  now System Interface, System Hotkeys and System Diagnostics.
+- **The storage opens again after the System was opened with the Storage Codex** (Nexus report).
+  With menus that do not pause the game (Skyrim Souls) the System opened on top of the inventory,
+  and the chest cannot open over an inventory. The System now waits until the inventory is
+  closed, and the hotkey and reward windows treat an unpaused menu as open too
+  (`Readiness::GameMenuOpen`).
+- **Thu'um Omniscience no longer hands out three quest shouts early** (Nexus request). Call Dragon,
+  Summon Durnehviir and Bend Will wait until their quest has taught a word; the next load then
+  unlocks the rest. An early Bend Will could free the stones on Solstheim before their quest.
+  Characters who already have them keep them.
 - **The cape no longer disappears when the cuirass is worn** (Sovereign, Fallen Star,
   Rimebound). Their cuirass records also claimed the cape's slot 46; now only capes do.
 - The sword lies the right way round in the inventory: its marker turned it about the wrong

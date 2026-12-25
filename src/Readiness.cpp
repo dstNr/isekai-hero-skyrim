@@ -10,6 +10,11 @@ namespace Isekai::Readiness {
         ChangeReporter g_reporter;
     }
 
+    bool GameMenuOpen() {
+        auto* ui = RE::UI::GetSingleton();
+        return ui && (ui->GameIsPaused() || ui->IsItemMenuOpen() || ui->IsMenuOpen(RE::TweenMenu::MENU_NAME));
+    }
+
     Blocker Check() {
         // Filled in the order Evaluate() tests it: a missing singleton stops the reads
         // there, and Evaluate() never looks at the fields after it.
@@ -21,7 +26,7 @@ namespace Isekai::Readiness {
             auto* ui = RE::UI::GetSingleton();
             s.hasUI = ui != nullptr;
             if (ui) {
-                s.paused = ui->GameIsPaused();
+                s.paused = GameMenuOpen();
                 s.charGenOpen = ui->IsMenuOpen("RaceSex Menu"sv);
                 s.loadingOpen = ui->IsMenuOpen("Loading Menu"sv);
             }

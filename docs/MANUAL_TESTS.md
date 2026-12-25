@@ -46,7 +46,7 @@ Three reports, three checks. Test from the packaged archive in MO2 — `build.ba
 reach it. The log for all three is the modlist's:
 `Documents\My Games\Skyrim.INI\SKSE\IsekaiHeroSKSE.log`.
 
-**A rebound hotkey takes hold when the MCM closes (#37).** MCM, **Hotkeys** page.
+**A rebound hotkey takes hold when the MCM closes (#37).** MCM, **System Hotkeys** page.
 
 | Step | Expected |
 |---|---|
@@ -427,8 +427,22 @@ The subtlest feature in the mod, and entirely untested by automation.
 
 ### 2.5 The storage codex
 
-Use the **Dimensional Storage** item from your inventory → the chest opens, and the item
-is **still there** afterwards.
+Needs `StorageCodex = 1`. Do it once with a pausing inventory and once with an unpaused one
+(Skyrim Souls).
+
+| Step | Expected |
+|---|---|
+| Use the **Storage Codex** in the inventory. | Nothing opens yet, and the item is **still there**. |
+| Close the inventory. | The System panel opens. |
+| Press **Storage**. | The chest opens; the log has no `another item menu is up` line. |
+
+### 2.6 Quest shouts wait for their quest
+
+| Step | Expected |
+|---|---|
+| Buy Thu'um Omniscience on a character that never met Odahviing, Durnehviir or Miraak's stones. | Log `… 3 held for their quest`; Call Dragon, Summon Durnehviir and Bend Will are not in the magic menu, all other shouts are. |
+| Learn the first word of Bend Will at its wall, save and load. | Log `… 2 held for their quest`; Bend Will has all three words. |
+| Load a save that bought the node before this change. | `0 held for their quest`; the shouts are all still there. |
 
 ---
 

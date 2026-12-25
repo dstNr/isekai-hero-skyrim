@@ -198,8 +198,8 @@ root).
 
 It **starts empty for every blessing** — you stock it from the System Shop's material
 packs, so what it holds is what you chose to spend System Points on. A **storage codex**
-(granted on reincarnation) is a table-free physical shortcut: use it from the inventory and
-the chest opens directly, no System panel needed — and it never runs out.
+(granted on reincarnation) is a table-free physical shortcut: use it from the inventory, close
+the inventory, and the System panel opens with the storage button in it — and it never runs out.
 
 </details>
 

@@ -5,6 +5,7 @@
 #include "Loc.h"
 #include "Plugin.h"
 #include "Progression.h"
+#include "Readiness.h"
 #include "SelfTest.h"
 #include "SelfTestFormat.h"
 #include "Sounds.h"
@@ -426,8 +427,10 @@ namespace Isekai::Storage {
             if (!g_codexPending.load(std::memory_order_acquire)) {
                 return;
             }
-            auto* ui = RE::UI::GetSingleton();
-            if (!ui || ui->GameIsPaused()) {
+            // Asking only for the pause is not enough: with an unpaused inventory (Skyrim
+            // Souls) the System opened on top of it, and the storage button in there did
+            // nothing, because the chest cannot open over an inventory either.
+            if (Readiness::GameMenuOpen()) {
                 return;  // a menu still owns the screen; wait for the next close
             }
             g_codexPending.store(false, std::memory_order_release);
@@ -884,6 +887,10 @@ namespace Isekai::Storage {
                           chest->GetFormID());
         }
 
+        // A container menu cannot open over another item menu, and it fails silently.
+        if (auto* ui = RE::UI::GetSingleton(); ui && ui->IsItemMenuOpen()) {
+            logger::warn("Storage: opened while another item menu is up — the chest may not show");
+        }
         Sounds::Play(Sounds::Sfx::WindowOpen);
         chest->ActivateRef(player, 0, nullptr, 1, false);
         LogChestPosition(chest, "after open");

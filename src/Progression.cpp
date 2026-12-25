@@ -4,6 +4,7 @@
 #include "Loc.h"
 #include "Passives.h"
 #include "Quests.h"
+#include "Readiness.h"
 #include "SkillTree.h"
 #include "Shop.h"
 #include "SkyrimNet.h"
@@ -533,10 +534,9 @@ namespace Isekai::Progression {
 
             // Don't pop up over a game menu. The hotkey's 'S' collides with typing —
             // searching the inventory for "Salmon", entering a console command, naming an
-            // enchantment — and every one of those menus pauses the game, so a paused game
-            // means "a menu already has the keyboard; leave it alone". (Our own open view
-            // pauses too, so this also stops a re-open over it.)
-            if (auto* ui = RE::UI::GetSingleton(); ui && ui->GameIsPaused()) {
+            // enchantment — so an open menu means "it already has the keyboard; leave it
+            // alone". (Our own open view pauses, so this also stops a re-open over it.)
+            if (Readiness::GameMenuOpen()) {
                 return;
             }
 

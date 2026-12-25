@@ -444,6 +444,36 @@ check("config: an unmapped key (-1 from the MCM) reads as 0, not 0xFFFFFFFF", ()
   need(/<\s*0\s*\)\s*\{\s*return 0;/.test(body), "AsScanCode needs a negative branch that returns 0");
 });
 
+check("menus: \"is a menu open\" also counts menus that do not pause the game", () => {
+  // Skyrim Souls clears kPausesGame, so GameIsPaused() reads false over an open inventory:
+  // the codex opened the System on top of it and the storage could not open from there.
+  const body = read("src/Readiness.cpp").split("bool GameMenuOpen()")[1]?.slice(0, 400) ?? "";
+  need(/GameIsPaused\(\)/.test(body) && /IsItemMenuOpen\(\)/.test(body) && /TweenMenu::MENU_NAME/.test(body),
+       "Readiness::GameMenuOpen must test the pause, the item menus and the tween menu");
+  for (const f of ["src/Storage.cpp", "src/Progression.cpp"]) {
+    need(/Readiness::GameMenuOpen\(\)/.test(read(f)), `${f} must ask Readiness::GameMenuOpen()`);
+    need(!/if \([^\n]*GameIsPaused\(\)/.test(read(f)), `${f} decides on GameIsPaused() alone`);
+  }
+});
+
+check("mcm: page names are at least two words", () => {
+  // MCM Helper finds a page by its exact spelling, but Skyrim keeps one spelling per string,
+  // whichever script loaded first. Another mod's "hotkeys" left our "Hotkeys" page blank.
+  const pages = JSON.parse(read("mcm-patch/MCM/Config/IsekaiHero/config.json")).pages;
+  const short = pages.map((p) => p.pageDisplayName).filter((n) => !/\S\s+\S/.test(n));
+  need(short.length === 0, `one-word page name(s): ${short.join(", ")}`);
+});
+
+check("skill tree: the quest shouts are held back until their quest", () => {
+  const src = read("src/SkillTree.cpp");
+  for (const [plugin, id] of [["Skyrim.esm", "046B8C"], ["Dawnguard.esm", "0030D2"], ["Dragonborn.esm", "0179D8"]]) {
+    need(new RegExp(`\\{ "${plugin}", 0x0*${id.replace(/^0+/, "")} \\}`).test(src), `${plugin} ${id} is not in kQuestShouts`);
+  }
+  const fn = src.slice(src.indexOf("void UnlockAllShouts("));
+  const hold = fn.indexOf("kQuestShouts");
+  need(hold > 0 && hold < fn.indexOf("AddShout("), "UnlockAllShouts must drop kQuestShouts before it adds any");
+});
+
 check("storage: the chest watcher is not registered on VR", () => {
   // Its menu-target lookups resolve through 2-argument relocation IDs (docs/VR.md).
   const src = read("src/Storage.cpp");

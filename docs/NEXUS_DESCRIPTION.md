@@ -79,7 +79,7 @@ Hover a card and it lists [b]exactly what that potion does[/b] — the effects a
 Open the System panel ([b]Right Shift + S[/b]) and enter the skill tree: a hub and three branches — might, arcana, shadow — paid with System Points. Besides stat nodes it holds the System's signature unlocks:
 
 [list]
-[*][b]Thu'um Omniscience[/b] — every shout and every word of power
+[*][b]Thu'um Omniscience[/b] — every shout and every word of power; Call Dragon, Summon Durnehviir and Bend Will come once their quest has taught you a word
 [*][b]Arcane Omniscience[/b] — every enchantment known, no disenchanting needed
 [*][b]Alchemical Insight[/b] — every ingredient effect revealed
 [*][b]Spell Omniscience[/b] — every spell that has a spell tome

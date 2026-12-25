@@ -99,7 +99,7 @@ namespace Isekai::SkillTree {
               "spells_25_frame.png", 300.0f, 400.0f, 10, kN, { 1, 0 }, Effect::kAttributes,
               { { AV::kHealth, 100.0f } } },
             { 4, Zone::kMight, "Thu'um Omniscience",
-              "The System pours every dragon's voice into you.\nAll shouts and words of power unlocked.",
+              "The System pours every dragon's voice into you.\nAll shouts and words of power unlocked; quest shouts come with their quest.",
               "spells_39_frame.png", 210.0f, 540.0f, 25, kH, { 3, 0 }, Effect::kAllShouts, {},
               false, 0, 0.0f, 1.2f },
             { 5, Zone::kMight, "Emberguard", "+25% Fire Resist.",
@@ -353,6 +353,15 @@ namespace Isekai::SkillTree {
         // vanilla. This is safe where item-shuttling was not: setting a known-flag or
         // teaching a shout fires no container events into listening quest scripts.
 
+        // Shouts whose quests break or run out of order when the player has them early: one
+        // Bend Will at a stone frees it for good before its quest runs, and Odahviing and
+        // Durnehviir would come before they were met.
+        constexpr std::pair<const char*, RE::FormID> kQuestShouts[] = {
+            { "Skyrim.esm", 0x046B8C },      // Call Dragon
+            { "Dawnguard.esm", 0x0030D2 },   // Summon Durnehviir
+            { "Dragonborn.esm", 0x0179D8 },  // Bend Will
+        };
+
         void UnlockAllShouts(RE::PlayerCharacter* a_player) {
             auto* data = RE::TESDataHandler::GetSingleton();
             if (!data) {
@@ -418,6 +427,18 @@ namespace Isekai::SkillTree {
                 }
             }
 
+            // Leave out a quest shout until its quest has taught a word of it, which puts the
+            // shout on the player; the next load then unlocks the rest. By name, so a mod's
+            // copy waits too. A character who already has it keeps it.
+            std::size_t held = 0;
+            const auto* own = a_player->GetActorBase() ? a_player->GetActorBase()->actorEffects : nullptr;
+            for (const auto& [plugin, id] : kQuestShouts) {
+                const auto* shout = data->LookupForm<RE::TESShout>(id, plugin);
+                if (shout && !(own && own->GetIndex(shout))) {
+                    held += byName.erase(shout->GetName());
+                }
+            }
+
             std::size_t knownShouts = 0;
             std::size_t words = 0;
             for (const auto& [name, shout] : byName) {
@@ -439,8 +460,8 @@ namespace Isekai::SkillTree {
                     ++knownShouts;
                 }
             }
-            logger::info("SkillTree: {} unique shouts unlocked ({} known after AddShout, {} words marked)",
-                         byName.size(), knownShouts, words);
+            logger::info("SkillTree: {} unique shouts unlocked ({} known after AddShout, {} words marked), {} held for their quest",
+                         byName.size(), knownShouts, words, held);
         }
 
         void UnlockAllEnchantments() {

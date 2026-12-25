@@ -12,6 +12,10 @@ namespace Isekai::Readiness {
     // Helgen cart ride or any forced-walk cutscene). A pure query: it logs nothing.
     [[nodiscard]] Blocker Check();
 
+    // True while a game menu holds the screen, paused or not: Skyrim Souls and the like
+    // clear the pause flag, so GameIsPaused() alone misses an open inventory.
+    [[nodiscard]] bool GameMenuOpen();
+
     // Check() == kNone. Logs the blocker once each time it changes, so a player stuck
     // on one condition leaves exactly one line instead of one per menu close.
     [[nodiscard]] bool IsPlayerReady();
