@@ -53,13 +53,13 @@
             <Data name="SkinAreolaPull_v2" target="Skin" local="true">cuirassf.osd\SkinAreolaPull_v2</Data>
             <Data name="GemHeartAreolaPull_v2" target="GemHeart" local="true">cuirassf.osd\GemHeartAreolaPull_v2</Data>
             <Data name="GemFireAreolaPull_v2" target="GemFire" local="true">cuirassf.osd\GemFireAreolaPull_v2</Data>
+            <Data name="GemGlowAreolaPull_v2" target="GemGlow" local="true">cuirassf.osd\GemGlowAreolaPull_v2</Data>
         </Slider>
         <Slider name="Arms" invert="false" small="0" big="0">
             <Data name="CuirassPlatesArms" target="CuirassPlates" local="true">cuirassf.osd\CuirassPlatesArms</Data>
             <Data name="CuirassClothArms" target="CuirassCloth" local="true">cuirassf.osd\CuirassClothArms</Data>
             <Data name="CuirassFurArms" target="CuirassFur" local="true">cuirassf.osd\CuirassFurArms</Data>
             <Data name="SkinArms" target="Skin" local="true">cuirassf.osd\SkinArms</Data>
-            <Data name="GemGlowArms" target="GemGlow" local="true">cuirassf.osd\GemGlowArms</Data>
             <Data name="MistBackArms" target="MistBack" local="true">cuirassf.osd\MistBackArms</Data>
             <Data name="MistFrontArms" target="MistFront" local="true">cuirassf.osd\MistFrontArms</Data>
             <Data name="GlintsArms" target="Glints" local="true">cuirassf.osd\GlintsArms</Data>
@@ -155,6 +155,7 @@
             <Data name="TabardClothBellySideUpFat_v2" target="TabardCloth" local="true">cuirassf.osd\TabardClothBellySideUpFat_v2</Data>
             <Data name="TabardFurBellySideUpFat_v2" target="TabardFur" local="true">cuirassf.osd\TabardFurBellySideUpFat_v2</Data>
             <Data name="SkinBellySideUpFat_v2" target="Skin" local="true">cuirassf.osd\SkinBellySideUpFat_v2</Data>
+            <Data name="GemGlowBellySideUpFat_v2" target="GemGlow" local="true">cuirassf.osd\GemGlowBellySideUpFat_v2</Data>
             <Data name="GuardBellySideUpFat_v2" target="Guard" local="true">cuirassf.osd\GuardBellySideUpFat_v2</Data>
         </Slider>
         <Slider name="BellySideDownFat_v2" invert="false" small="0" big="0">
@@ -177,6 +178,7 @@
             <Data name="TabardFurBellyUnder_v2" target="TabardFur" local="true">cuirassf.osd\TabardFurBellyUnder_v2</Data>
             <Data name="SkinBellyUnder_v2" target="Skin" local="true">cuirassf.osd\SkinBellyUnder_v2</Data>
             <Data name="TabardNetBellyUnder_v2" target="TabardNet" local="true">cuirassf.osd\TabardNetBellyUnder_v2</Data>
+            <Data name="TrainNetBellyUnder_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetBellyUnder_v2</Data>
             <Data name="GuardBellyUnder_v2" target="Guard" local="true">cuirassf.osd\GuardBellyUnder_v2</Data>
         </Slider>
         <Slider name="BigBelly" invert="false" small="0" big="0">
@@ -243,6 +245,7 @@
             <Data name="SkinBreastCenterBig" target="Skin" local="true">cuirassf.osd\SkinBreastCenterBig</Data>
             <Data name="GemHeartBreastCenterBig" target="GemHeart" local="true">cuirassf.osd\GemHeartBreastCenterBig</Data>
             <Data name="GemFireBreastCenterBig" target="GemFire" local="true">cuirassf.osd\GemFireBreastCenterBig</Data>
+            <Data name="GemGlowBreastCenterBig" target="GemGlow" local="true">cuirassf.osd\GemGlowBreastCenterBig</Data>
         </Slider>
         <Slider name="BreastCleavage" invert="false" small="0" big="0">
             <Data name="CuirassPlatesBreastCleavage" target="CuirassPlates" local="true">cuirassf.osd\CuirassPlatesBreastCleavage</Data>
@@ -297,7 +300,6 @@
             <Data name="CuirassTassetsBreastHeight" target="CuirassTassets" local="true">cuirassf.osd\CuirassTassetsBreastHeight</Data>
             <Data name="CuirassClothBreastHeight" target="CuirassCloth" local="true">cuirassf.osd\CuirassClothBreastHeight</Data>
             <Data name="CuirassFurBreastHeight" target="CuirassFur" local="true">cuirassf.osd\CuirassFurBreastHeight</Data>
-            <Data name="TabardFurBreastHeight" target="TabardFur" local="true">cuirassf.osd\TabardFurBreastHeight</Data>
             <Data name="CuirassGemsBreastHeight" target="CuirassGems" local="true">cuirassf.osd\CuirassGemsBreastHeight</Data>
             <Data name="SkinBreastHeight" target="Skin" local="true">cuirassf.osd\SkinBreastHeight</Data>
             <Data name="GemHeartBreastHeight" target="GemHeart" local="true">cuirassf.osd\GemHeartBreastHeight</Data>
@@ -428,7 +430,6 @@
         <Slider name="BreastSideShape" invert="false" small="0" big="0">
             <Data name="CuirassPlatesBreastSideShape" target="CuirassPlates" local="true">cuirassf.osd\CuirassPlatesBreastSideShape</Data>
             <Data name="CuirassTassetsBreastSideShape" target="CuirassTassets" local="true">cuirassf.osd\CuirassTassetsBreastSideShape</Data>
-            <Data name="CuirassClothBreastSideShape" target="CuirassCloth" local="true">cuirassf.osd\CuirassClothBreastSideShape</Data>
             <Data name="CuirassFurBreastSideShape" target="CuirassFur" local="true">cuirassf.osd\CuirassFurBreastSideShape</Data>
             <Data name="SkinBreastSideShape" target="Skin" local="true">cuirassf.osd\SkinBreastSideShape</Data>
             <Data name="GemGlowBreastSideShape" target="GemGlow" local="true">cuirassf.osd\GemGlowBreastSideShape</Data>
@@ -488,6 +489,7 @@
             <Data name="CuirassFurButtClassic" target="CuirassFur" local="true">cuirassf.osd\CuirassFurButtClassic</Data>
             <Data name="TabardFurButtClassic" target="TabardFur" local="true">cuirassf.osd\TabardFurButtClassic</Data>
             <Data name="SkinButtClassic" target="Skin" local="true">cuirassf.osd\SkinButtClassic</Data>
+            <Data name="GemGlowButtClassic" target="GemGlow" local="true">cuirassf.osd\GemGlowButtClassic</Data>
             <Data name="MistBackButtClassic" target="MistBack" local="true">cuirassf.osd\MistBackButtClassic</Data>
             <Data name="GlintsButtClassic" target="Glints" local="true">cuirassf.osd\GlintsButtClassic</Data>
             <Data name="TabardNetButtClassic" target="TabardNet" local="true">cuirassf.osd\TabardNetButtClassic</Data>
@@ -529,6 +531,7 @@
             <Data name="CuirassFurButtSmall" target="CuirassFur" local="true">cuirassf.osd\CuirassFurButtSmall</Data>
             <Data name="TabardFurButtSmall" target="TabardFur" local="true">cuirassf.osd\TabardFurButtSmall</Data>
             <Data name="SkinButtSmall" target="Skin" local="true">cuirassf.osd\SkinButtSmall</Data>
+            <Data name="GemGlowButtSmall" target="GemGlow" local="true">cuirassf.osd\GemGlowButtSmall</Data>
             <Data name="MistBackButtSmall" target="MistBack" local="true">cuirassf.osd\MistBackButtSmall</Data>
             <Data name="GlintsButtSmall" target="Glints" local="true">cuirassf.osd\GlintsButtSmall</Data>
             <Data name="TabardNetButtSmall" target="TabardNet" local="true">cuirassf.osd\TabardNetButtSmall</Data>
@@ -540,7 +543,6 @@
             <Data name="CuirassTassetsButtDimples" target="CuirassTassets" local="true">cuirassf.osd\CuirassTassetsButtDimples</Data>
             <Data name="CuirassClothButtDimples" target="CuirassCloth" local="true">cuirassf.osd\CuirassClothButtDimples</Data>
             <Data name="TabardClothButtDimples" target="TabardCloth" local="true">cuirassf.osd\TabardClothButtDimples</Data>
-            <Data name="TabardFurButtDimples" target="TabardFur" local="true">cuirassf.osd\TabardFurButtDimples</Data>
             <Data name="SkinButtDimples" target="Skin" local="true">cuirassf.osd\SkinButtDimples</Data>
             <Data name="MistBackButtDimples" target="MistBack" local="true">cuirassf.osd\MistBackButtDimples</Data>
             <Data name="TrainNetButtDimples" target="TrainNet" local="true">cuirassf.osd\TrainNetButtDimples</Data>
@@ -645,6 +647,7 @@
             <Data name="CuirassFurChubbyButt" target="CuirassFur" local="true">cuirassf.osd\CuirassFurChubbyButt</Data>
             <Data name="TabardFurChubbyButt" target="TabardFur" local="true">cuirassf.osd\TabardFurChubbyButt</Data>
             <Data name="SkinChubbyButt" target="Skin" local="true">cuirassf.osd\SkinChubbyButt</Data>
+            <Data name="GemGlowChubbyButt" target="GemGlow" local="true">cuirassf.osd\GemGlowChubbyButt</Data>
             <Data name="MistBackChubbyButt" target="MistBack" local="true">cuirassf.osd\MistBackChubbyButt</Data>
             <Data name="GlintsChubbyButt" target="Glints" local="true">cuirassf.osd\GlintsChubbyButt</Data>
             <Data name="TabardNetChubbyButt" target="TabardNet" local="true">cuirassf.osd\TabardNetChubbyButt</Data>
@@ -672,7 +675,10 @@
             <Data name="TabardClothChubbyWaist" target="TabardCloth" local="true">cuirassf.osd\TabardClothChubbyWaist</Data>
             <Data name="CuirassFurChubbyWaist" target="CuirassFur" local="true">cuirassf.osd\CuirassFurChubbyWaist</Data>
             <Data name="TabardFurChubbyWaist" target="TabardFur" local="true">cuirassf.osd\TabardFurChubbyWaist</Data>
+            <Data name="CuirassGemsChubbyWaist" target="CuirassGems" local="true">cuirassf.osd\CuirassGemsChubbyWaist</Data>
             <Data name="SkinChubbyWaist" target="Skin" local="true">cuirassf.osd\SkinChubbyWaist</Data>
+            <Data name="GemHeartChubbyWaist" target="GemHeart" local="true">cuirassf.osd\GemHeartChubbyWaist</Data>
+            <Data name="GemFireChubbyWaist" target="GemFire" local="true">cuirassf.osd\GemFireChubbyWaist</Data>
             <Data name="GemGlowChubbyWaist" target="GemGlow" local="true">cuirassf.osd\GemGlowChubbyWaist</Data>
             <Data name="MistBackChubbyWaist" target="MistBack" local="true">cuirassf.osd\MistBackChubbyWaist</Data>
             <Data name="MistFrontChubbyWaist" target="MistFront" local="true">cuirassf.osd\MistFrontChubbyWaist</Data>
@@ -700,7 +706,6 @@
             <Data name="CuirassClothClavicle_v2" target="CuirassCloth" local="true">cuirassf.osd\CuirassClothClavicle_v2</Data>
             <Data name="CuirassFurClavicle_v2" target="CuirassFur" local="true">cuirassf.osd\CuirassFurClavicle_v2</Data>
             <Data name="SkinClavicle_v2" target="Skin" local="true">cuirassf.osd\SkinClavicle_v2</Data>
-            <Data name="GemGlowClavicle_v2" target="GemGlow" local="true">cuirassf.osd\GemGlowClavicle_v2</Data>
         </Slider>
         <Slider name="DoubleMelon" invert="false" small="0" big="0">
             <Data name="CuirassPlatesDoubleMelon" target="CuirassPlates" local="true">cuirassf.osd\CuirassPlatesDoubleMelon</Data>
@@ -782,6 +787,7 @@
             <Data name="CuirassTassetsHipUpperWidth" target="CuirassTassets" local="true">cuirassf.osd\CuirassTassetsHipUpperWidth</Data>
             <Data name="CuirassClothHipUpperWidth" target="CuirassCloth" local="true">cuirassf.osd\CuirassClothHipUpperWidth</Data>
             <Data name="TabardClothHipUpperWidth" target="TabardCloth" local="true">cuirassf.osd\TabardClothHipUpperWidth</Data>
+            <Data name="CuirassFurHipUpperWidth" target="CuirassFur" local="true">cuirassf.osd\CuirassFurHipUpperWidth</Data>
             <Data name="TabardFurHipUpperWidth" target="TabardFur" local="true">cuirassf.osd\TabardFurHipUpperWidth</Data>
             <Data name="SkinHipUpperWidth" target="Skin" local="true">cuirassf.osd\SkinHipUpperWidth</Data>
             <Data name="GemGlowHipUpperWidth" target="GemGlow" local="true">cuirassf.osd\GemGlowHipUpperWidth</Data>
@@ -813,7 +819,6 @@
             <Data name="SkinHipNarrow_v2" target="Skin" local="true">cuirassf.osd\SkinHipNarrow_v2</Data>
             <Data name="MistBackHipNarrow_v2" target="MistBack" local="true">cuirassf.osd\MistBackHipNarrow_v2</Data>
             <Data name="GlintsHipNarrow_v2" target="Glints" local="true">cuirassf.osd\GlintsHipNarrow_v2</Data>
-            <Data name="TabardNetHipNarrow_v2" target="TabardNet" local="true">cuirassf.osd\TabardNetHipNarrow_v2</Data>
             <Data name="TrainNetHipNarrow_v2" target="TrainNet" local="true">cuirassf.osd\TrainNetHipNarrow_v2</Data>
             <Data name="GuardHipNarrow_v2" target="Guard" local="true">cuirassf.osd\GuardHipNarrow_v2</Data>
         </Slider>
@@ -1025,13 +1030,11 @@
             <Data name="SkinNipplePerkiness" target="Skin" local="true">cuirassf.osd\SkinNipplePerkiness</Data>
             <Data name="GemHeartNipplePerkiness" target="GemHeart" local="true">cuirassf.osd\GemHeartNipplePerkiness</Data>
             <Data name="GemFireNipplePerkiness" target="GemFire" local="true">cuirassf.osd\GemFireNipplePerkiness</Data>
+            <Data name="GemGlowNipplePerkiness" target="GemGlow" local="true">cuirassf.osd\GemGlowNipplePerkiness</Data>
         </Slider>
         <Slider name="NipplePerkManga" invert="false" small="0" big="0">
             <Data name="CuirassPlatesNipplePerkManga" target="CuirassPlates" local="true">cuirassf.osd\CuirassPlatesNipplePerkManga</Data>
-            <Data name="CuirassGemsNipplePerkManga" target="CuirassGems" local="true">cuirassf.osd\CuirassGemsNipplePerkManga</Data>
             <Data name="SkinNipplePerkManga" target="Skin" local="true">cuirassf.osd\SkinNipplePerkManga</Data>
-            <Data name="GemHeartNipplePerkManga" target="GemHeart" local="true">cuirassf.osd\GemHeartNipplePerkManga</Data>
-            <Data name="GemFireNipplePerkManga" target="GemFire" local="true">cuirassf.osd\GemFireNipplePerkManga</Data>
         </Slider>
         <Slider name="NippleSize" invert="false" small="0" big="0">
             <Data name="CuirassPlatesNippleSize" target="CuirassPlates" local="true">cuirassf.osd\CuirassPlatesNippleSize</Data>
@@ -1039,6 +1042,7 @@
             <Data name="SkinNippleSize" target="Skin" local="true">cuirassf.osd\SkinNippleSize</Data>
             <Data name="GemHeartNippleSize" target="GemHeart" local="true">cuirassf.osd\GemHeartNippleSize</Data>
             <Data name="GemFireNippleSize" target="GemFire" local="true">cuirassf.osd\GemFireNippleSize</Data>
+            <Data name="GemGlowNippleSize" target="GemGlow" local="true">cuirassf.osd\GemGlowNippleSize</Data>
         </Slider>
         <Slider name="NippleTip" invert="false" small="0" big="0">
             <Data name="CuirassPlatesNippleTip" target="CuirassPlates" local="true">cuirassf.osd\CuirassPlatesNippleTip</Data>
@@ -1113,14 +1117,18 @@
         <Slider name="RibsMore_v2" invert="false" small="0" big="0">
             <Data name="CuirassPlatesRibsMore_v2" target="CuirassPlates" local="true">cuirassf.osd\CuirassPlatesRibsMore_v2</Data>
             <Data name="CuirassTassetsRibsMore_v2" target="CuirassTassets" local="true">cuirassf.osd\CuirassTassetsRibsMore_v2</Data>
-            <Data name="CuirassClothRibsMore_v2" target="CuirassCloth" local="true">cuirassf.osd\CuirassClothRibsMore_v2</Data>
+            <Data name="CuirassGemsRibsMore_v2" target="CuirassGems" local="true">cuirassf.osd\CuirassGemsRibsMore_v2</Data>
             <Data name="SkinRibsMore_v2" target="Skin" local="true">cuirassf.osd\SkinRibsMore_v2</Data>
+            <Data name="GemHeartRibsMore_v2" target="GemHeart" local="true">cuirassf.osd\GemHeartRibsMore_v2</Data>
+            <Data name="GemFireRibsMore_v2" target="GemFire" local="true">cuirassf.osd\GemFireRibsMore_v2</Data>
             <Data name="GemGlowRibsMore_v2" target="GemGlow" local="true">cuirassf.osd\GemGlowRibsMore_v2</Data>
         </Slider>
         <Slider name="RibsProminance" invert="false" small="0" big="0">
             <Data name="CuirassPlatesRibsProminance" target="CuirassPlates" local="true">cuirassf.osd\CuirassPlatesRibsProminance</Data>
-            <Data name="CuirassClothRibsProminance" target="CuirassCloth" local="true">cuirassf.osd\CuirassClothRibsProminance</Data>
+            <Data name="CuirassGemsRibsProminance" target="CuirassGems" local="true">cuirassf.osd\CuirassGemsRibsProminance</Data>
             <Data name="SkinRibsProminance" target="Skin" local="true">cuirassf.osd\SkinRibsProminance</Data>
+            <Data name="GemHeartRibsProminance" target="GemHeart" local="true">cuirassf.osd\GemHeartRibsProminance</Data>
+            <Data name="GemFireRibsProminance" target="GemFire" local="true">cuirassf.osd\GemFireRibsProminance</Data>
             <Data name="GemGlowRibsProminance" target="GemGlow" local="true">cuirassf.osd\GemGlowRibsProminance</Data>
         </Slider>
         <Slider name="RoundAss" invert="false" small="0" big="0">
@@ -1188,7 +1196,6 @@
         </Slider>
         <Slider name="SternumHeight" invert="false" small="0" big="0">
             <Data name="CuirassPlatesSternumHeight" target="CuirassPlates" local="true">cuirassf.osd\CuirassPlatesSternumHeight</Data>
-            <Data name="CuirassClothSternumHeight" target="CuirassCloth" local="true">cuirassf.osd\CuirassClothSternumHeight</Data>
             <Data name="CuirassGemsSternumHeight" target="CuirassGems" local="true">cuirassf.osd\CuirassGemsSternumHeight</Data>
             <Data name="SkinSternumHeight" target="Skin" local="true">cuirassf.osd\SkinSternumHeight</Data>
             <Data name="GemHeartSternumHeight" target="GemHeart" local="true">cuirassf.osd\GemHeartSternumHeight</Data>
@@ -1324,6 +1331,7 @@
             <Data name="TabardClothWideWaistLine" target="TabardCloth" local="true">cuirassf.osd\TabardClothWideWaistLine</Data>
             <Data name="TabardFurWideWaistLine" target="TabardFur" local="true">cuirassf.osd\TabardFurWideWaistLine</Data>
             <Data name="SkinWideWaistLine" target="Skin" local="true">cuirassf.osd\SkinWideWaistLine</Data>
+            <Data name="GemGlowWideWaistLine" target="GemGlow" local="true">cuirassf.osd\GemGlowWideWaistLine</Data>
             <Data name="TrainNetWideWaistLine" target="TrainNet" local="true">cuirassf.osd\TrainNetWideWaistLine</Data>
             <Data name="GuardWideWaistLine" target="Guard" local="true">cuirassf.osd\GuardWideWaistLine</Data>
         </Slider>
@@ -1496,7 +1504,6 @@
         </Slider>
         <Slider name="FeetFeminine" invert="false" small="0" big="0">
             <Data name="SkinFeetFeminine" target="Skin" local="true">cuirassf.osd\SkinFeetFeminine</Data>
-            <Data name="GuardFeetFeminine" target="Guard" local="true">cuirassf.osd\GuardFeetFeminine</Data>
         </Slider>
     </SliderSet>
     <SliderSet name="Isekai Hero - Rimebound Cuirass (1st person)">
@@ -1555,12 +1562,14 @@
         </Slider>
         <Slider name="BreastsNewSH" invert="false" small="0" big="0">
             <Data name="CuirassPlatesBreastsNewSH" target="CuirassPlates" local="true">1stpersoncuirassf.osd\CuirassPlatesBreastsNewSH</Data>
+            <Data name="CuirassFurBreastsNewSH" target="CuirassFur" local="true">1stpersoncuirassf.osd\CuirassFurBreastsNewSH</Data>
         </Slider>
         <Slider name="BreastsNewSHSymmetry" invert="false" small="0" big="0">
             <Data name="CuirassPlatesBreastsNewSHSymmetry" target="CuirassPlates" local="true">1stpersoncuirassf.osd\CuirassPlatesBreastsNewSHSymmetry</Data>
         </Slider>
         <Slider name="BreastsSmall" invert="false" small="0" big="0">
             <Data name="CuirassPlatesBreastsSmall" target="CuirassPlates" local="true">1stpersoncuirassf.osd\CuirassPlatesBreastsSmall</Data>
+            <Data name="CuirassFurBreastsSmall" target="CuirassFur" local="true">1stpersoncuirassf.osd\CuirassFurBreastsSmall</Data>
         </Slider>
         <Slider name="BreastsSmall2" invert="false" small="0" big="0">
             <Data name="CuirassPlatesBreastsSmall2" target="CuirassPlates" local="true">1stpersoncuirassf.osd\CuirassPlatesBreastsSmall2</Data>
@@ -2112,7 +2121,6 @@
         <Slider name="ArmsSide" invert="false" small="0" big="0">
             <Data name="CuirassPlatesArmsSide" target="CuirassPlates" local="true">cuirassh.osd\CuirassPlatesArmsSide</Data>
             <Data name="CuirassPlates2ArmsSide" target="CuirassPlates2" local="true">cuirassh.osd\CuirassPlates2ArmsSide</Data>
-            <Data name="CuirassTassetsArmsSide" target="CuirassTassets" local="true">cuirassh.osd\CuirassTassetsArmsSide</Data>
             <Data name="CuirassClothArmsSide" target="CuirassCloth" local="true">cuirassh.osd\CuirassClothArmsSide</Data>
             <Data name="CuirassFurArmsSide" target="CuirassFur" local="true">cuirassh.osd\CuirassFurArmsSide</Data>
             <Data name="MistBackArmsSide" target="MistBack" local="true">cuirassh.osd\MistBackArmsSide</Data>
@@ -3524,9 +3532,6 @@
             <Data name="GauntletsClothSOSlike" target="GauntletsCloth" local="true">gauntletsh.osd\GauntletsClothSOSlike</Data>
             <Data name="GauntletsFurSOSlike" target="GauntletsFur" local="true">gauntletsh.osd\GauntletsFurSOSlike</Data>
         </Slider>
-        <Slider name="PecsWidth" invert="false" small="0" big="0">
-            <Data name="GauntletsFurPecsWidth" target="GauntletsFur" local="true">gauntletsh.osd\GauntletsFurPecsWidth</Data>
-        </Slider>
         <Slider name="ArmsShoulders" invert="false" small="0" big="50">
             <Data name="GauntletsPlatesArmsShoulders" target="GauntletsPlates" local="true">gauntletsh.osd\GauntletsPlatesArmsShoulders</Data>
             <Data name="GauntletsClothArmsShoulders" target="GauntletsCloth" local="true">gauntletsh.osd\GauntletsClothArmsShoulders</Data>
@@ -3598,6 +3603,9 @@
         </Slider>
         <Slider name="TorsoRibsDefinition" invert="false" small="0" big="0">
             <Data name="GauntletsFurTorsoRibsDefinition" target="GauntletsFur" local="true">gauntletsh.osd\GauntletsFurTorsoRibsDefinition</Data>
+        </Slider>
+        <Slider name="TorsoBelly" invert="false" small="0" big="0">
+            <Data name="GauntletsFurTorsoBelly" target="GauntletsFur" local="true">gauntletsh.osd\GauntletsFurTorsoBelly</Data>
         </Slider>
         <Slider name="TorsoBellyChub" invert="false" small="0" big="0">
             <Data name="GauntletsFurTorsoBellyChub" target="GauntletsFur" local="true">gauntletsh.osd\GauntletsFurTorsoBellyChub</Data>
@@ -4096,7 +4104,6 @@
             <Data name="GuardBreastCleavage" target="Guard" local="true">capef.osd\GuardBreastCleavage</Data>
         </Slider>
         <Slider name="BreastsConverage_v2" invert="false" small="0" big="0">
-            <Data name="CapeFurBreastsConverage_v2" target="CapeFur" local="true">capef.osd\CapeFurBreastsConverage_v2</Data>
             <Data name="GuardBreastsConverage_v2" target="Guard" local="true">capef.osd\GuardBreastsConverage_v2</Data>
         </Slider>
         <Slider name="BreastFlatness2" invert="false" small="0" big="0">
@@ -4160,7 +4167,6 @@
             <Data name="GuardBreastsSmall2" target="Guard" local="true">capef.osd\GuardBreastsSmall2</Data>
         </Slider>
         <Slider name="BreastsTogether" invert="false" small="0" big="0">
-            <Data name="CapeFurBreastsTogether" target="CapeFur" local="true">capef.osd\CapeFurBreastsTogether</Data>
             <Data name="GuardBreastsTogether" target="Guard" local="true">capef.osd\GuardBreastsTogether</Data>
         </Slider>
         <Slider name="BreastTopSlope" invert="false" small="0" big="0">
@@ -4415,6 +4421,7 @@
             <Data name="GuardMuscleBack_v2" target="Guard" local="true">capef.osd\GuardMuscleBack_v2</Data>
         </Slider>
         <Slider name="MuscleMoreAbs_v2" invert="false" small="0" big="0">
+            <Data name="CapeFurMuscleMoreAbs_v2" target="CapeFur" local="true">capef.osd\CapeFurMuscleMoreAbs_v2</Data>
             <Data name="GuardMuscleMoreAbs_v2" target="Guard" local="true">capef.osd\GuardMuscleMoreAbs_v2</Data>
         </Slider>
         <Slider name="MuscleMoreArms_v2" invert="false" small="0" big="0">
