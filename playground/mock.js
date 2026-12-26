@@ -40,9 +40,11 @@
     { key: 1,  zone: "CORE",   scale: 1.4, name: "System Core",         icon: "spells_01_frame.png", x: 615, y: 96,  cost: 5,  req: TIER.Normal,   prereq: [0, 0],   desc: "The System takes root.\n+25 Health, Magicka and Stamina." },
     { key: 2,  zone: "CORE",   name: "Dragon's Voice",      icon: "spells_10_frame.png", x: 880, y: 96,  cost: 15, req: TIER.Normal,   prereq: [1, 0],   desc: "Your Thu'um recovers faster.\n-20% shout cooldown." },
     { key: 14, zone: "CORE",   name: "Perk Synthesis",      icon: "spells_21_frame.png", x: 350, y: 96,  cost: 1,  req: TIER.Normal,   prereq: [1, 0],   rep: true, maxRank: 0, desc: "Condense a System Point into raw potential.\n+5 perk points per purchase. REPEATABLE." },
+    // optional: the plugin sends it only with Allure - Pact of the Mazken loaded and its pact made
+    { key: 32, zone: "CORE",   scale: 1.2, name: "Allure Omniscience",  icon: "spells_07_frame.png", x: 1145, y: 96, cost: 40, req: TIER.Hero,     prereq: [2, 0],   desc: "The System knows every art of desire.\nAllure rises to 100, all of its perks learned." },
     // might (left band)
     { key: 3,  zone: "MIGHT",  name: "Vital Surge",         icon: "spells_25_frame.png", x: 300, y: 400, cost: 10, req: TIER.Normal,   prereq: [1, 0],   desc: "+100 Health." },
-    { key: 4,  zone: "MIGHT",  scale: 1.2, name: "Thu'um Omniscience",  icon: "spells_39_frame.png", x: 210, y: 540, cost: 25, req: TIER.Hero,     prereq: [3, 0],   desc: "The System pours every dragon's voice into you.\nAll shouts and words of power unlocked." },
+    { key: 4,  zone: "MIGHT",  scale: 1.2, name: "Thu'um Omniscience",  icon: "spells_39_frame.png", x: 210, y: 540, cost: 25, req: TIER.Hero,     prereq: [3, 0],   desc: "The System pours every dragon's voice into you.\nAll shouts and words of power unlocked; quest shouts come with their quest." },
     { key: 5,  zone: "MIGHT",  name: "Emberguard",          icon: "spells_12_frame.png", x: 390, y: 540, cost: 15, req: TIER.Normal,   prereq: [3, 0],   desc: "+25% Fire Resist." },
     // arcana (right band)
     { key: 6,  zone: "ARCANA", name: "Mana Well",           icon: "spells_15_frame.png", x: 930, y: 400, cost: 10, req: TIER.Normal,   prereq: [1, 0],   desc: "+100 Magicka." },
@@ -274,11 +276,28 @@
     { name: "Elixir of Endless Casting", qty: "x10", cost: 6, icon: "shop_elixir_casting.png", shelf: "ELIXIRS",
       fx: "Fortify Magicka Regen 1000  (60 min)\nFortify Magicka 1000  (60 min)" },
     { name: "Titan's Draught",          qty: "x10", cost: 6, icon: "shop_elixir_titan.png", shelf: "ELIXIRS",
-      fx: "Fortify Carry Weight 2000  (60 min)\nFortify Stamina 500  (60 min)\nWaterbreathing  (60 min)" }
-    // The Flameforged Oathblade and its ARMAMENTS shelf are parked; see src/Shop.cpp.
+      fx: "Fortify Carry Weight 2000  (60 min)\nFortify Stamina 500  (60 min)\nWaterbreathing  (60 min)" },
+    { name: "Sovereign Oathblade",      qty: "x1", cost: 40, icon: "shop_blade.png", shelf: "ARMAMENTS",
+      fx: "Damage 15\nCritical 8" },
+    { name: "Fallen Star Greatblade",   qty: "x1", cost: 45, icon: "shop_greatsword.png", shelf: "ARMAMENTS",
+      fx: "Damage 26\nCritical 13" },
+    { name: "Abyss Fang",               qty: "x1", cost: 30, icon: "shop_dagger.png", shelf: "ARMAMENTS",
+      fx: "Damage 12\nCritical 6" },
+    { name: "Frostbound Reaver",        qty: "x1", cost: 40, icon: "shop_waraxe.png", shelf: "ARMAMENTS",
+      fx: "Damage 16\nCritical 8" },
+    { name: "Ascended Stormbow",        qty: "x1", cost: 45, icon: "shop_bow.png", shelf: "ARMAMENTS",
+      fx: "Damage 20\nCritical 10" },
+    { name: "Sovereign Armor Set",      qty: "5 pieces", cost: 90, icon: "shop_armor_sovereign.png", shelf: "ARMAMENTS",
+      fx: "Sovereign Cuirass: armor 54\nSovereign Gauntlets: armor 20\nSovereign Boots: armor 20\nSovereign Diadem: armor 25\nSovereign Cape: armor 10" },
+    { name: "Fallen Star Armor Set",    qty: "5 pieces", cost: 90, icon: "shop_armor_fallenstar.png", shelf: "ARMAMENTS",
+      fx: "Fallen Star Cuirass: armor 54\nFallen Star Gauntlets: armor 20\nFallen Star Boots: armor 20\nFallen Star Crown: armor 25\nFallen Star Cape: armor 10" },
+    { name: "Rimebound Armor Set",      qty: "5 pieces", cost: 90, icon: "shop_armor_rimebound.png", shelf: "ARMAMENTS",
+      fx: "Rimebound Cuirass: armor 54\nRimebound Gauntlets: armor 20\nRimebound Boots: armor 20\nRimebound Crown: armor 25\nRimebound Cape: armor 10" },
+    { name: "Abyssal Armor Set",        qty: "5 pieces", cost: 90, icon: "shop_armor_abyssal.png", shelf: "ARMAMENTS",
+      fx: "Abyssal Cuirass: armor 46\nAbyssal Gauntlets: armor 15\nAbyssal Boots: armor 15\nAbyssal Diadem: armor 19\nAbyssal Cape: armor 8" }
   ];
 
-  var SHOP_SHELVES = ["MATERIALS", "WEALTH", "RESTORATIVES", "ELIXIRS"];
+  var SHOP_SHELVES = ["MATERIALS", "WEALTH", "RESTORATIVES", "ELIXIRS", "ARMAMENTS"];
 
   function buildShop() { return { points: G.points, shelves: SHOP_SHELVES, items: SHOP_ITEMS }; }
 

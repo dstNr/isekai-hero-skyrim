@@ -1,5 +1,6 @@
 #include "SkillTree.h"
 
+#include "AllureBridge.h"
 #include "Config.h"
 #include "Enchantments.h"
 #include "Loc.h"
@@ -73,7 +74,7 @@ namespace Isekai::SkillTree {
         // into something that reads as a detour, so the data has to keep the lanes clear.
         constexpr Node kNodes[] = {
             // --- Hub (Zone::kCore) ---
-            // The hub sits centred above all three bands; its two satellites flank it.
+            // The hub sits centred above the Might, Shadow and Arcana bands; its two satellites flank it.
             { 1, Zone::kCore, "System Core", "The System takes root.\n+25 Health, Magicka and Stamina.",
               "spells_01_frame.png", 615.0f, 96.0f, 5, kN, { 0, 0 }, Effect::kAttributes,
               { { AV::kHealth, 25.0f }, { AV::kMagicka, 25.0f }, { AV::kStamina, 25.0f } },
@@ -83,6 +84,11 @@ namespace Isekai::SkillTree {
             { 14, Zone::kCore, "Perk Synthesis",
               "Condense a System Point into raw potential.\n+5 perk points per purchase. REPEATABLE.",
               "spells_21_frame.png", 350.0f, 96.0f, 1, kN, { 1, 0 }, Effect::kPerkPoint, {} },
+            // Optional (Available): only with Allure - Pact of the Mazken loaded and its pact made.
+            { 32, Zone::kCore, "Allure Omniscience",
+              "The System knows every art of desire.\nAllure rises to 100, all of its perks learned.",
+              "spells_07_frame.png", 1145.0f, 96.0f, 40, kH, { 2, 0 }, Effect::kMasterAllure, {},
+              false, 0, 0.0f, 1.2f },
             // (Key 23, "System Analysis", used to sit here at 880,236. It bought a threat
             // readout on a hotkey; that readout is now always on, over the actor itself —
             // see kRetiredNodes and src/UI/ThreatLabels.cpp. The key is retired, never
@@ -93,7 +99,7 @@ namespace Isekai::SkillTree {
               "spells_25_frame.png", 300.0f, 400.0f, 10, kN, { 1, 0 }, Effect::kAttributes,
               { { AV::kHealth, 100.0f } } },
             { 4, Zone::kMight, "Thu'um Omniscience",
-              "The System pours every dragon's voice into you.\nAll shouts and words of power unlocked.",
+              "The System pours every dragon's voice into you.\nAll shouts and words of power unlocked; quest shouts come with their quest.",
               "spells_39_frame.png", 210.0f, 540.0f, 25, kH, { 3, 0 }, Effect::kAllShouts, {},
               false, 0, 0.0f, 1.2f },
             { 5, Zone::kMight, "Emberguard", "+25% Fire Resist.",
@@ -347,6 +353,15 @@ namespace Isekai::SkillTree {
         // vanilla. This is safe where item-shuttling was not: setting a known-flag or
         // teaching a shout fires no container events into listening quest scripts.
 
+        // Shouts whose quests break or run out of order when the player has them early: one
+        // Bend Will at a stone frees it for good before its quest runs, and Odahviing and
+        // Durnehviir would come before they were met.
+        constexpr std::pair<const char*, RE::FormID> kQuestShouts[] = {
+            { "Skyrim.esm", 0x046B8C },      // Call Dragon
+            { "Dawnguard.esm", 0x0030D2 },   // Summon Durnehviir
+            { "Dragonborn.esm", 0x0179D8 },  // Bend Will
+        };
+
         void UnlockAllShouts(RE::PlayerCharacter* a_player) {
             auto* data = RE::TESDataHandler::GetSingleton();
             if (!data) {
@@ -412,6 +427,18 @@ namespace Isekai::SkillTree {
                 }
             }
 
+            // Leave out a quest shout until its quest has taught a word of it, which puts the
+            // shout on the player; the next load then unlocks the rest. By name, so a mod's
+            // copy waits too. A character who already has it keeps it.
+            std::size_t held = 0;
+            const auto* own = a_player->GetActorBase() ? a_player->GetActorBase()->actorEffects : nullptr;
+            for (const auto& [plugin, id] : kQuestShouts) {
+                const auto* shout = data->LookupForm<RE::TESShout>(id, plugin);
+                if (shout && !(own && own->GetIndex(shout))) {
+                    held += byName.erase(shout->GetName());
+                }
+            }
+
             std::size_t knownShouts = 0;
             std::size_t words = 0;
             for (const auto& [name, shout] : byName) {
@@ -433,8 +460,8 @@ namespace Isekai::SkillTree {
                     ++knownShouts;
                 }
             }
-            logger::info("SkillTree: {} unique shouts unlocked ({} known after AddShout, {} words marked)",
-                         byName.size(), knownShouts, words);
+            logger::info("SkillTree: {} unique shouts unlocked ({} known after AddShout, {} words marked), {} held for their quest",
+                         byName.size(), knownShouts, words, held);
         }
 
         void UnlockAllEnchantments() {
@@ -602,6 +629,9 @@ namespace Isekai::SkillTree {
                     logger::error("SkillTree: '{}' has no resolved enchantment to teach", a_node.name);
                 }
                 break;
+            case Effect::kMasterAllure:
+                AllureBridge::MasterAll();
+                break;
             case Effect::kDirectStat: {
                 // No fortify ability exists for these actor values, so set each one's
                 // base directly to baseline + step*rank. Absolute and recomputed from
@@ -629,6 +659,10 @@ namespace Isekai::SkillTree {
     const Node* Nodes(std::size_t& a_count) {
         a_count = std::size(kNodes);
         return kNodes;
+    }
+
+    bool Available(const Node& a_node) {
+        return a_node.effect != Effect::kMasterAllure || AllureBridge::Present();
     }
 
     bool IsUnlocked(std::uint32_t a_key) {
@@ -688,7 +722,7 @@ namespace Isekai::SkillTree {
         if (!node->repeatable && IsUnlocked(a_key)) {
             return false;
         }
-        if (!PrereqsMet(a_key) || !TierMet(a_key)) {
+        if (!Available(*node) || !PrereqsMet(a_key) || !TierMet(a_key)) {
             return false;
         }
         // Repeatable nodes may carry a rank cap.
@@ -720,6 +754,12 @@ namespace Isekai::SkillTree {
             return true;
         }
 
+        // Another mod does the work, so ask it before the points are gone.
+        const bool foreign = node->effect == Effect::kMasterAllure;
+        if (foreign && !AllureBridge::MasterAll()) {
+            return false;
+        }
+
         state.systemPoints -= purchaseCost;
 
         std::int32_t rankAfter = 0;
@@ -733,7 +773,9 @@ namespace Isekai::SkillTree {
             }
         }
 
-        ApplyEffect(*node);  // move speed reads the fresh rank; attribute nodes are no-ops
+        if (!foreign) {
+            ApplyEffect(*node);  // move speed reads the fresh rank; attribute nodes are no-ops
+        }
         Passives::Refresh();
         Sounds::Play(Sounds::Sfx::LevelUp);
 

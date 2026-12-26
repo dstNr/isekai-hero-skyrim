@@ -12,13 +12,18 @@ namespace Isekai::Plugin {
         return g_loaded.load(std::memory_order_acquire);
     }
 
-    RE::FormID ResolveLocalID(RE::FormID a_localID) {
+    RE::FormID ResolveLocalID(RE::FormID a_localID, const char* a_file) {
         auto* data = RE::TESDataHandler::GetSingleton();
         if (!data) {
             return 0;
         }
-        const auto* file = data->LookupModByName(kFileName);
-        if (!file) {
+        // An unticked plugin is listed too, with index 0xFF: the range of forms made in play.
+        const auto* file = data->LookupModByName(a_file);
+        if (!file || file->GetCompileIndex() == 0xFF) {
+            return 0;
+        }
+        // Cut to 12 bits, an ID a light plugin cannot hold would name some other record.
+        if (file->IsLight() && a_localID > 0xFFF) {
             return 0;
         }
         // Same reconstruction DumpForms filters by, in reverse: partial index over the

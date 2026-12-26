@@ -89,6 +89,11 @@ $lang = Join-Path $plugins "IsekaiHero\lang"
 New-Item -ItemType Directory -Force $lang | Out-Null
 Copy-Item (Join-Path $root "lang\template.txt") $lang
 
+# --- the shop goods from other mods, as an installer option (Shop.cpp reads shop\*.txt) ---
+$shop = Join-Path $plugins "IsekaiHero\shop"
+New-Item -ItemType Directory -Force $shop | Out-Null
+Copy-Item (Join-Path $root "shop\mod-goods.txt") $shop
+
 # --- FOMOD installer, and the ini presets it chooses between ---
 # Regenerated here rather than trusted from the repo: the presets are derived from
 # IsekaiHero.ini, and shipping a stale copy would hand players settings that no longer
@@ -154,6 +159,14 @@ Copy-Item (Join-Path $root "LightPlacer") $stage -Recurse
 
 # --- Particle lights (optional): Phoenix Heart's heart and flames as lights, in Open Shaders only.
 Copy-Item (Join-Path $root "ParticleLights") $stage -Recurse
+
+# --- True PBR (optional): tells PGPatcher which of our textures have a PBR set (textures\pbr\isekai).
+# Without PGPatcher the file is never read and the plain textures are used.
+Copy-Item (Join-Path $root "PBRNifPatcher") $stage -Recurse
+
+# --- BodySlide (optional): slider sets of the armour for 3BA, the vanilla male body and HIMBO.
+# Without BodySlide the files are never read and the built meshes under meshes\ are used.
+Copy-Item (Join-Path $root "CalienteTools") $stage -Recurse
 
 # --- Enchantment Art Extender (optional): Divine Judgment's flames, one mesh per weapon type.
 # Without EAE the file is never read and the blade keeps only its crack membrane.

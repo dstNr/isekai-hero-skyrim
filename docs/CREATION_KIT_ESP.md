@@ -19,6 +19,7 @@ verified in game on 2026-09-11.
 **M is done the same way** — the eight System enchantments; see Part M for the FormIDs.
 **N as well** — the twenty voice descriptors of the System and their sound category; see Part N.
 **O has started** — Divine Judgment's blade art, the spike for the enchantments' own effects; see Part O.
+**Q is done** — the greatsword, dagger, war axe and bow of the shop's weapon shelf; see Part Q.
 The **G fix** is a single `FULL - Name` change — see the warning box in Part G. **J** only
 if you want to go further.
 
@@ -531,7 +532,7 @@ quest IDs. So there is no guessed number in the code.
 Two records, not one. Everything else is inherited by duplicating a vanilla sword.
 
 The asset side is finished: `meshes/isekai/weapons/systemblade.nif` with collision, BSX
-flags and an attachment point, plus two 2048² BC7 textures. How they were built is in
+flags and an attachment point, plus its BC7 textures (remade 2026-12-22, plain and True PBR). How they were built is in
 the [asset pipeline repository](https://github.com/dstNr/isekai-asset-pipeline); none of it matters here.
 
 ### K.0 — Before you start the Creation Kit
@@ -551,7 +552,7 @@ robocopy textures "$env:SKYRIM_DATA\textures" /E
 Then confirm this file exists before going further:
 
 ```
-<Skyrim>\Data\meshes\isekai\weapons\systemblade.nif      432,233 bytes
+<Skyrim>\Data\meshes\isekai\weapons\systemblade.nif      622,483 bytes
 ```
 
 These copies exist only for the Creation Kit's benefit. The mod ships its meshes through
@@ -631,16 +632,16 @@ The path is relative to `Data\meshes\`, so **no leading `meshes\`**. Confirmed a
 
 | Field | Value | Note |
 |---|---|---|
-| **Name** | `Flameforged Oathblade` | Must match the shop card exactly — the code carries the same string. |
-| **Damage** | `20` | Vanilla's ceiling is Daedric 14, Dragonbone 15. |
-| **Critical Damage** | `10` | The iron sword is 3. |
+| **Name** | `Sovereign Oathblade` | Must match the shop card exactly — the code carries the same string. |
+| **Damage** | `15` | Vanilla's ceiling is Daedric 14, Dragonbone 15. Was 20 until 2026-12-22. |
+| **Critical Damage** | `8` | The iron sword is 3. |
 | **Value** | `2500` | The iron sword is 25. |
-| **Weight** | `6.0` | The iron sword is 9.0; ours is a shorter blade. |
+| **Weight** | `6.0` | The iron sword is 9.0; most of our blade is light. |
 
 **These five are balance, not correctness.** Retune them at any time without touching the
 mesh, the code or anything else — nothing reads them.
 
-Optional, if you want the shorter blade to *feel* shorter: **Speed** `1.1` (the iron sword
+Optional, if you want the blade to feel lighter: **Speed** `1.1` (the iron sword
 is `1.0`, a Daedric dagger `1.3`). Leave **Reach** at `1.0`; cutting it makes a weapon feel
 worse far more than it makes it feel small.
 
@@ -1445,3 +1446,105 @@ as `restpoc.py`): 28 bytes in two records, no id, master or count changed.
 | `void_land` | a disc on the ground carries a closed ring (`vfx_groundring`), smaller smoke rides on it | a black disc, or a ring that does not move |
 
 The cracks are fitted to the vanilla steel cuirass: iron and elven ones hide a part, thick armour may hide more, on robes they float.
+
+## Part Q — Four more System weapons — **done, and not in the Creation Kit**
+
+One weapon of each remaining kind for the shop's ARMAMENTS shelf (2026-12-22). Eight new
+records; no existing record changed, masters still `Skyrim.esm` and `Update.esm`.
+
+| STAT (first person) | WEAP | EditorID | Name | Damage / critical / value / weight |
+|---|---|---|---|---|
+| `0xE04` | `0xE05` | `IsekaiSystemGreatsword` | Fallen Star Greatblade | 26 / 13 / 5000 / 9 |
+| `0xE06` | `0xE07` | `IsekaiSystemDagger` | Abyss Fang | 12 / 6 / 1000 / 2 |
+| `0xE08` | `0xE09` | `IsekaiSystemWaraxe` | Frostbound Reaver | 16 / 8 / 3000 / 7 |
+| `0xE0A` | `0xE0B` | `IsekaiSystemBow` | Ascended Stormbow | 20 / 10 / 5000 / 7 |
+
+The STATs are `0xD8D` with another id, name, bounds and mesh (`IsekaiSystem…1st`). The WEAPs
+take animation, equip slot, sounds, impact data, speed, reach and stagger from the vanilla
+Daedric weapon of their kind, with `WeapMaterialIron` in place of `WeapMaterialDaedric` (as
+the sword in Part K, so no Daedric perk or recipe applies). Meshes:
+`meshes\isekai\weapons\system{greatsword,dagger,waraxe,bow}.nif`, built by
+`tools/build-weapons.py` of the asset pipeline.
+
+Checked offline: the diff shows eight records added and only the header count changed
+(167 → 175). Not yet seen in game; the steps are in 1.2d of `docs/MANUAL_TESTS.md`.
+
+### 2026-12-23: ambient sound of four effect shaders (not yet heard in game)
+
+`DATA` offset 308 of an EFSH is the ambient sound, not the first colour key; that key is at 16, the
+other two at 312 and 316. Four records held a colour there, which reads as a missing sound.
+
+| Record | Now |
+|---|---|
+| `0xD93` `IsekaiShaderStormchain` | `03F2C6` `MAGCloakShockLPSD`, as before the looks were redone |
+| `0xDF8`, `0xDFA`, `0xDFB` (blades) | `1037D8` `MAGEnchantedUnsheatheOther`, as the vanilla blade shaders they replace |
+
+The first key stays black, so the accepted looks are unchanged.
+
+## Part R — The Sovereign armour — **done, and not in the Creation Kit**
+
+Five pieces of heavy armour (2026-12-23). Ten new records; no existing record changed,
+masters still `Skyrim.esm` and `Update.esm`.
+
+| ARMA | ARMO | EditorID | Name | Armour / value / weight | Slot |
+|---|---|---|---|---|---|
+| `0xE0C` | `0xE10` | `IsekaiSovereignCuirass` | Sovereign Cuirass | 54 / 6000 / 30 | 32 |
+| `0xE0D` | `0xE11` | `IsekaiSovereignGauntlets` | Sovereign Gauntlets | 20 / 1500 / 4 | 33 |
+| `0xE0E` | `0xE12` | `IsekaiSovereignBoots` | Sovereign Boots | 20 / 1500 / 6 | 37 |
+| `0xE0F` | `0xE13` | `IsekaiSovereignDiadem` | Sovereign Diadem | 25 / 2500 / 2 | 42 |
+| `0xE14` | `0xE15` | `IsekaiSovereignCape` | Sovereign Cape | 10 / 2500 / 3 | 46 |
+
+Each ARMA is the ARMO's EditorID with `AA` at the end. The cuirass also draws slots 34
+and 38 with priority 0, so gauntlets and boots hide its sleeves and its leg cloth. No
+cuirass may claim slot 46: until 2026-12-24 three of them did (for a short back cloth), and
+in game the cape then vanished although its ARMA has priority 10. `tools/check.mjs` guards
+this. The back cloth stays in the meshes on partition 46, which the cuirass does not claim. `ArmorMaterialIron` stands in for the Daedric keyword,
+as for the weapons. Meshes: `meshes\isekai\armor\sovereign\`, built by
+`tools/build-armor.py` of the asset pipeline.
+
+## Part S — The Fallen Star armour — **done, and not in the Creation Kit**
+
+The second set (2026-12-23). Ten new records after the pattern of Part R: same slots, armour
+ratings, weights, values and keywords.
+
+| ARMA | ARMO | EditorID | Name | Armour / value / weight | Slot |
+|---|---|---|---|---|---|
+| `0xE16` | `0xE1B` | `IsekaiFallenStarCuirass` | Fallen Star Cuirass | 54 / 6000 / 30 | 32 |
+| `0xE17` | `0xE1C` | `IsekaiFallenStarGauntlets` | Fallen Star Gauntlets | 20 / 1500 / 4 | 33 |
+| `0xE18` | `0xE1D` | `IsekaiFallenStarBoots` | Fallen Star Boots | 20 / 1500 / 6 | 37 |
+| `0xE19` | `0xE1E` | `IsekaiFallenStarDiadem` | Fallen Star Crown | 25 / 2500 / 2 | 42 |
+| `0xE1A` | `0xE1F` | `IsekaiFallenStarCape` | Fallen Star Cape | 10 / 2500 / 3 | 46 |
+
+Meshes: `meshes\isekai\armor\fallenstar\`.
+
+## Part T — The Rimebound armour — **done, and not in the Creation Kit**
+
+The third set (2026-12-23), again after the pattern of Part R. `0xE20`–`0xE29` belong to
+the Abyssal set (Part U).
+
+| ARMA | ARMO | EditorID | Name | Armour / value / weight | Slot |
+|---|---|---|---|---|---|
+| `0xE2A` | `0xE2F` | `IsekaiRimeboundCuirass` | Rimebound Cuirass | 54 / 6000 / 30 | 32 |
+| `0xE2B` | `0xE30` | `IsekaiRimeboundGauntlets` | Rimebound Gauntlets | 20 / 1500 / 4 | 33 |
+| `0xE2C` | `0xE31` | `IsekaiRimeboundBoots` | Rimebound Boots | 20 / 1500 / 6 | 37 |
+| `0xE2D` | `0xE32` | `IsekaiRimeboundDiadem` | Rimebound Crown | 25 / 2500 / 2 | 42 |
+| `0xE2E` | `0xE33` | `IsekaiRimeboundCape` | Rimebound Cape | 10 / 2500 / 3 | 46 |
+
+Meshes: `meshes\isekai\armor\rimebound\`.
+
+## Part U — The Abyssal armour — **done, and not in the Creation Kit**
+
+The fourth set (2026-12-23) and the only **light** one. It follows the pattern of Part R with
+two differences: the armour type is Light with the keywords `ArmorLight` and
+`ArmorMaterialLeather`; and the gauntlets do not carry `PerkFistsDaedric`, which serves a heavy
+armour perk.
+
+| ARMA | ARMO | EditorID | Name | Armour / value / weight | Slot |
+|---|---|---|---|---|---|
+| `0xE20` | `0xE25` | `IsekaiAbyssalCuirass` | Abyssal Cuirass | 46 / 6000 / 8 | 32 |
+| `0xE21` | `0xE26` | `IsekaiAbyssalGauntlets` | Abyssal Gauntlets | 15 / 1500 / 2 | 33 |
+| `0xE22` | `0xE27` | `IsekaiAbyssalBoots` | Abyssal Boots | 15 / 1500 / 2 | 37 |
+| `0xE23` | `0xE28` | `IsekaiAbyssalDiadem` | Abyssal Diadem | 19 / 2500 / 1 | 42 |
+| `0xE24` | `0xE29` | `IsekaiAbyssalCape` | Abyssal Cape | 8 / 2500 / 1 | 46 |
+
+Meshes: `meshes\isekai\armor\abyssal\`.

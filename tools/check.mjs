@@ -444,6 +444,36 @@ check("config: an unmapped key (-1 from the MCM) reads as 0, not 0xFFFFFFFF", ()
   need(/<\s*0\s*\)\s*\{\s*return 0;/.test(body), "AsScanCode needs a negative branch that returns 0");
 });
 
+check("menus: \"is a menu open\" also counts menus that do not pause the game", () => {
+  // Skyrim Souls clears kPausesGame, so GameIsPaused() reads false over an open inventory:
+  // the codex opened the System on top of it and the storage could not open from there.
+  const body = read("src/Readiness.cpp").split("bool GameMenuOpen()")[1]?.slice(0, 400) ?? "";
+  need(/GameIsPaused\(\)/.test(body) && /IsItemMenuOpen\(\)/.test(body) && /TweenMenu::MENU_NAME/.test(body),
+       "Readiness::GameMenuOpen must test the pause, the item menus and the tween menu");
+  for (const f of ["src/Storage.cpp", "src/Progression.cpp"]) {
+    need(/Readiness::GameMenuOpen\(\)/.test(read(f)), `${f} must ask Readiness::GameMenuOpen()`);
+    need(!/if \([^\n]*GameIsPaused\(\)/.test(read(f)), `${f} decides on GameIsPaused() alone`);
+  }
+});
+
+check("mcm: page names are at least two words", () => {
+  // MCM Helper finds a page by its exact spelling, but Skyrim keeps one spelling per string,
+  // whichever script loaded first. Another mod's "hotkeys" left our "Hotkeys" page blank.
+  const pages = JSON.parse(read("mcm-patch/MCM/Config/IsekaiHero/config.json")).pages;
+  const short = pages.map((p) => p.pageDisplayName).filter((n) => !/\S\s+\S/.test(n));
+  need(short.length === 0, `one-word page name(s): ${short.join(", ")}`);
+});
+
+check("skill tree: the quest shouts are held back until their quest", () => {
+  const src = read("src/SkillTree.cpp");
+  for (const [plugin, id] of [["Skyrim.esm", "046B8C"], ["Dawnguard.esm", "0030D2"], ["Dragonborn.esm", "0179D8"]]) {
+    need(new RegExp(`\\{ "${plugin}", 0x0*${id.replace(/^0+/, "")} \\}`).test(src), `${plugin} ${id} is not in kQuestShouts`);
+  }
+  const fn = src.slice(src.indexOf("void UnlockAllShouts("));
+  const hold = fn.indexOf("kQuestShouts");
+  need(hold > 0 && hold < fn.indexOf("AddShout("), "UnlockAllShouts must drop kQuestShouts before it adds any");
+});
+
 check("storage: the chest watcher is not registered on VR", () => {
   // Its menu-target lookups resolve through 2-argument relocation IDs (docs/VR.md).
   const src = read("src/Storage.cpp");
@@ -949,6 +979,7 @@ check("fomod: the installer offers files that exist, and presets that are curren
     "Magelight\\IsekaiHero": "magelight/IsekaiHero",   // pages; icons and version.js are staged into it
     "SKSE\\Plugins\\IsekaiHero.ini": "IsekaiHero.ini",
     "SKSE\\Plugins\\IsekaiHero\\lang\\template.txt": "lang/template.txt",
+    "SKSE\\Plugins\\IsekaiHero\\shop\\mod-goods.txt": "shop/mod-goods.txt",
     "SKSE\\Plugins\\EnchantmentArtExtender\\IsekaiHero.json": "EnchantmentArtExtender/IsekaiHero.json",
     "LICENSE": "LICENSE",
     "Sound": "sounds",
@@ -1020,6 +1051,22 @@ check("fomod: the installer offers files that exist, and presets that are curren
          "run node tools/make-fomod.mjs and commit the result");
   }
   return `${PRESETS.length} presets, ${sources.length} sources`;
+});
+
+check("shop: the goods from other mods parse and have icons", () => {
+  // The plugin skips a line it cannot read (src/ShopGoods.h), so a typo is a card that never shows.
+  const lines = read("shop/mod-goods.txt").split(/\r?\n/).filter((l) => l.trim() && !/^\s*[;#]/.test(l));
+  const seen = new Set();
+  for (const line of lines) {
+    const m = line.match(/^\s*([^|]+\.es[pml])\s*\|\s*(0x[0-9A-F]{1,6})\s*\|\s*([1-9]\d*)\s*\|\s*([\w.-]+)\s*$/i);
+    need(m, `shop/mod-goods.txt: cannot read "${line}"`);
+    need(existsSync(join(ROOT, "icons", m[4])), `shop/mod-goods.txt names icons/${m[4]}, which does not exist`);
+    const id = `${m[1]}|${parseInt(m[2], 16)}`.toLowerCase();
+    need(!seen.has(id), `shop/mod-goods.txt offers ${m[1]} ${m[2]} twice`);
+    seen.add(id);
+  }
+  need(lines.length > 0, "shop/mod-goods.txt offers nothing");
+  return `${lines.length} goods`;
 });
 
 check("ui: UiScale reaches both pages", () => {
@@ -2099,6 +2146,27 @@ check("esp: every own ARTO model exists in the repo", () => {
   }
   need(missing.length === 0, `ARTO model(s) missing from the repo: ${missing.join("; ")}`);
   return `${arts.length} ARTO(s), every model present`;
+});
+
+check("esp: only capes claim the cape slot (46)", () => {
+  // In game a cape vanished as soon as a cuirass whose armour addon also claims slot 46
+  // was worn, although the cape's addon has the higher priority.
+  const CAPE = 1 << (46 - 30);
+  const capes = [], shared = [];
+  for (const r of parseEsp().recs.filter((x) => x.sig === "ARMA")) {
+    let slots = null;
+    for (let i = 0; i + 6 <= r.body.length;) {
+      const sig = r.body.subarray(i, i + 4).toString("ascii");
+      if (sig === "BODT" || sig === "BOD2") slots = r.body.readUInt32LE(i + 6);
+      i += 6 + r.body.readUInt16LE(i + 4);
+    }
+    need(slots !== null, `ARMA ${r.edid} has no readable body slots`);
+    if (slots === CAPE) capes.push(r.edid);
+    else if (slots & CAPE) shared.push(r.edid);
+  }
+  need(capes.length > 0, "no cape ARMA in the ESP — parser stale?");
+  need(shared.length === 0, `slot 46 also claimed by: ${shared.join(", ")}`);
+  return `${capes.length} capes, slot 46 is theirs alone`;
 });
 
 check("nif: every own texture a shipped NIF names exists in the repo", () => {

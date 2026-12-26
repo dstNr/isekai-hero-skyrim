@@ -1249,7 +1249,7 @@ namespace Isekai {
                 Voice::Install();       // the System's spoken lines
                 Enchantments::Resolve();
                 Storage::Install();
-                Shop::Install();         // resolves the System Shop's soul-gem catalog
+                Shop::Install();         // reads the shop's optional goods from other mods
                 CraftHooks::Install();  // zero-transfer crafting (validation build for now)
                 ModAPI::Install();      // the export other plugins resolve by name
                 FrameTick::Install();   // main-thread clock: quests and the mod API publish

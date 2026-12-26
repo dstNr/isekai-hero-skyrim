@@ -4,7 +4,7 @@
   "cursorFillMode": "topToBottom",
   "pages": [
     {
-      "pageDisplayName": "Interface",
+      "pageDisplayName": "System Interface",
       "content": [
         { "text": "Panels", "type": "header" },
         {
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "pageDisplayName": "Hotkeys",
+      "pageDisplayName": "System Hotkeys",
       "content": [
         { "text": "Keyboard", "type": "header" },
         {
@@ -290,7 +290,7 @@
       ]
     },
     {
-      "pageDisplayName": "Diagnostics",
+      "pageDisplayName": "System Diagnostics",
       "content": [
         { "text": "Testing aids, not features", "type": "header" },
         {

@@ -22,6 +22,7 @@ namespace Isekai::SkillTree {
                            // regen rates): idempotent, so re-applying on load or after
                            // another purchase never stacks or drifts.
         kTeachEnchantment, // one System enchantment known (Enchantments::Teach)
+        kMasterAllure,     // Allure - Pact of the Mazken: its whole skill tree (AllureBridge) — OPTIONAL, see Available
     };
 
     struct Bonus {
@@ -117,6 +118,10 @@ namespace Isekai::SkillTree {
     // The whole tree, for the window to draw.
     [[nodiscard]] const Node* Nodes(std::size_t& a_count);
 
+    // Is the node part of this player's tree? Only an optional node can say no: its mod is
+    // missing, or the player is not someone it works for. Main thread only.
+    [[nodiscard]] bool Available(const Node& a_node);
+
     [[nodiscard]] bool IsUnlocked(std::uint32_t a_key);
     [[nodiscard]] bool PrereqsMet(std::uint32_t a_key);
 
@@ -165,6 +170,7 @@ namespace Isekai::SkillTree {
     //   * the four Omniscience unlocks — they write knowledge the player keeps (known
     //     flags on shouts/enchantments/ingredients, learned spells). Taking that back
     //     would also erase what they learned legitimately.
+    //   * Allure Omniscience — levels and perks of another mod's tree, same reason.
     //   * Perk Synthesis — its points already became perk points, most likely spent.
     [[nodiscard]] std::int32_t RespecRefund();
 

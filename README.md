@@ -143,6 +143,9 @@ Four knowledge unlocks span *every loaded plugin* via semantic filters:
 - all ingredient effects
 - all spells ("has a spell tome")
 
+With *Allure - Pact of the Mazken* loaded, whoever has made its pact finds a fifth one: **Allure
+Omniscience** raises that mod's Allure skill to 100 and learns its perks. Nobody else sees the node.
+
 Plus **repeatable** nodes with no lock-out: **Perk Synthesis** (1 System Point → 5 perk
 points, uncapped) and eight **mastery** utility stats in their own scrolling rail —
 **Fleet of Foot** (move speed), **Beast of Burden** (carry weight), **Enduring Vigor**
@@ -195,8 +198,8 @@ root).
 
 It **starts empty for every blessing** — you stock it from the System Shop's material
 packs, so what it holds is what you chose to spend System Points on. A **storage codex**
-(granted on reincarnation) is a table-free physical shortcut: use it from the inventory and
-the chest opens directly, no System panel needed — and it never runs out.
+(granted on reincarnation) is a table-free physical shortcut: use it from the inventory, close
+the inventory, and the System panel opens with the storage button in it — and it never runs out.
 
 </details>
 
@@ -226,6 +229,12 @@ item cards. Spend System Points on **material packs** (smithing, alchemy, soul g
 in a small and a large size) or on gold, all delivered straight into the Dimensional
 Storage. This is how the storage gets filled at all, and it means points keep mattering
 long after the skill tree is bought out.
+
+The installer can add goods from other mods to the ARMAMENTS shelf: the swords of
+Kingsglaive and the spell tomes of Radiant Bow and Phalanx and Soulmass Magic. Only mods you
+have installed show up. The list is a text file,
+`SKSE\Plugins\IsekaiHero\shop\mod-goods.txt`; every `.txt` in that folder is read when the
+game starts, one `plugin | FormID | price | icon` per line.
 
 ### Custom UI and sound
 
@@ -472,7 +481,8 @@ keep returning V1.
 
 - **UI sounds** by Nathan Gibson (Cyrex Studios) — [UI Sound Pack](https://cyrex-studios.itch.io/ui-sound-pack), used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **The System's voice** generated with [ElevenLabs](https://elevenlabs.io) text-to-speech (model `eleven_v4`, paid plan)
-- **Weapon meshes and textures** generated with [Meshy](https://www.meshy.ai), used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- **Weapon and armour meshes and textures** modelled and baked in [Blender](https://www.blender.org) for this mod
+- **BodySlide sets of the armour** follow the sliders of [CBBE 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/30174) and HIMBO; no mesh or texture of either body is included
 - **Divine Judgment flames**: *Flame03-hollow* and *SmallFlame01* flipbooks by Unity Labs ([Free VFX image sequences & flipbooks](https://unity.com/blog/engine-platform/free-vfx-image-sequences-flipbooks)), [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Crack texture *Cracks 10* from the [Noise Texture Pack](https://opengameart.org/content/noise-texture-pack) by Screaming Brain Studios, [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Both recoloured and re-laid out for the mod.
 - **Soul Rend, Phoenix Heart and Voidstep smoke and fire**: *WispySmoke03*, *FireBall02* and *DiscSmoke01* flipbooks by Unity Labs ([Free VFX image sequences & flipbooks](https://unity.com/blog/engine-platform/free-vfx-image-sequences-flipbooks)), [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Recoloured and re-laid out for the mod.
 - **Stormchain arcs**: frames of [Lightning animation](https://opengameart.org/content/lightning-animation) by Calinou, [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Split, tapered and recoloured for the mod.
@@ -506,5 +516,5 @@ Two carve-outs, both spelled out in that file. The **sound effects** are
 just keep the credit to Nathan Gibson with them. The **40 skill-tree node icons**
 (`icons/spells_*_frame.png`) come from a purchased pack under its own terms, which do not
 allow relicensing them — replace them or licence them yourself if you fork. The other
-**34 icons** (blessings, ranks, shop, UI) are AI-generated artwork made for this mod and come
+**icons** (blessings, ranks, shop, UI) are AI-generated artwork made for this mod and come
 along with the code.

@@ -46,7 +46,7 @@ Three reports, three checks. Test from the packaged archive in MO2 — `build.ba
 reach it. The log for all three is the modlist's:
 `Documents\My Games\Skyrim.INI\SKSE\IsekaiHeroSKSE.log`.
 
-**A rebound hotkey takes hold when the MCM closes (#37).** MCM, **Hotkeys** page.
+**A rebound hotkey takes hold when the MCM closes (#37).** MCM, **System Hotkeys** page.
 
 | Step | Expected |
 |---|---|
@@ -313,26 +313,60 @@ ceiling. Test on the modlist, from the packaged archive — `build.bat` does not
 | REBOOT that character and choose ASCENDED again. | Prices now doubled, self-test reports `x2.00`, and a respec refunds exactly what was paid. |
 | Run the **self-test**. | `level grant retired — the System no longer sets the character level`. |
 
-### 1.2d The Flameforged Oathblade (the first shipped mesh)
+### 1.2d The System weapons (shop shelf ARMAMENTS)
 
-The first thing this mod ships that is a mesh rather than code. Passed once, on 2026-09-11;
-repeat it for any release that touches `meshes\`, `textures\`, the plugin or the shop
+Five weapons: Sovereign Oathblade, Fallen Star Greatblade, Abyss Fang, Frostbound Reaver and
+Ascended Stormbow. Repeat this for any release that touches `meshes\`, `textures\`, the plugin or the shop
 catalog. From the **packaged archive** — `build.bat` does not carry assets.
 
-**Parked.** The blade is out of the shop while its balance is settled, so there is no way
-to buy one in game. The ESP record, the mesh and the icon all still ship, so the mesh half
-of this test can be run with `help oathblade` and `player.additem`; the first row cannot.
-Restore the card in `src/Shop.cpp` to run it as written.
+The rows are written for the sword; run them for each weapon, then the table below them.
 
 | Step | Expected |
 |---|---|
-| ~~Open the Shop.~~ | ~~An **ARMAMENTS** shelf, holding the Oathblade with its icon, **Damage 20** and **Critical 10**.~~ Parked — the shop has no ARMAMENTS shelf. |
-| ~~Buy it (40 SP).~~ | Parked. Use `player.additem` with the ID from `help oathblade` instead. |
-| Equip it. | In the hand at a believable size — visibly shorter than an iron sword. |
+| Open the Shop. | An **ARMAMENTS** shelf after ELIXIRS with five cards and icons. Each card shows the weapon's damage and critical: sword 15/8, greatsword 26/13, dagger 12/6, war axe 16/8, bow 20/10. |
+| Buy each one (40, 45, 30, 40, 45 SP). | The points go down by the price, one weapon lands in the inventory, lying straight in the item view. |
+| Equip it. | In the hand at a believable size — as long as an iron sword, the hand on the leather between pommel and sun. |
 | Draw and sheathe. | One-handed animations; sheathed, it hangs whole at the hip (no scabbard, by design). |
 | Switch to first person. | **This** blade, not an iron sword. |
+| Look at the stones for ten seconds, in the hand and in the inventory. | Their light drifts and pulses, single facets spark, a short star now and then; the strands in the blade run to the tip and pulse along. Nothing flickers, no flat sheet shows from the side. |
+| Enchant it with Divine Judgment, then with another System enchantment. | The effect lies on steel and gold. No lit rectangles or discs around stone and blade (the glow sheets must stay out of it). |
+| Swing it in first person; look at the hand. | The hand clears the sun's rays and the hub. |
+| Turn to the edge and to the back of the blade. | No holes, the same stones on both sides. |
+| Stand in the dark with Light Placer installed. | Stone and blade throw a warm, slowly pulsing light on hand and surroundings. |
+| In a True PBR setup, compare with a PBR weapon. | Steel and gold reflect like metal, neither black nor white; without PBR the plain textures show, never purple. |
 | Drop it, then pick it up. | It lands on the ground, and returns with its name and stats. |
 | Look at the blade under a torch or a raking light. | Carved detail reads as carved. If it reads raised, the normal map's green channel is inverted — see the weapon guide's texture stage in the [asset pipeline](https://github.com/dstNr/isekai-asset-pipeline). |
+
+| Weapon | Also look at |
+|---|---|
+| Fallen Star Greatblade | Two-handed grip and animations, on the back when sheathed. The lava flows between the stone halves; the broken pieces near the tip stay with the blade; embers rise and do not hang in the air behind it. |
+| Abyss Fang | Hangs at the hip like a dagger. The stars drift inside the crystal; the blade is no flat violet shape from the side. |
+| Frostbound Reaver | The edge points forward, on the hip and in the hand. The ice is clear and not milky; the frost mist falls and stays small. |
+| Ascended Stormbow | **Draw it slowly:** limbs and string bend together, no feather or stone stays behind or tears off, the arrow sits on the string. Lightning runs along both limbs. On the back it does not cut through the body more than a vanilla bow. |
+
+**The armour sets:**
+
+| Step | Expected |
+|---|---|
+| Select the card Sovereign Armor Set. | 90 SP, "5 pieces", and five lines: cuirass 54, gauntlets 20, boots 20, diadem 25, cape 10. |
+| Select the card Fallen Star Armor Set. | 90 SP, "5 pieces", the same five values, the fourth line is the crown. |
+| Select the card Rimebound Armor Set. | The same again, with a crown. |
+| Select the card Abyssal Armor Set. | 90 SP, "5 pieces", and five lines: cuirass 46, gauntlets 15, boots 15, diadem 19, cape 8. |
+| Buy each once. | 90 points go, one of each of the five pieces lies in the storage. |
+| Wear the Fallen Star set, as a woman and as a man; draw a weapon, sneak, run and turn. | No skin comes through the gauntlets. The cape and the waist cloth swing and settle; the cape does not hang in the legs. Lava and embers glow, no surface is purple or black. The woman stands on her heels, not in the ground. |
+| Wear the Sovereign set, then the Rimebound set; go through doors, draw a weapon from the back, look round in third person. | The sun disc and the ice arch do not block the view; cape, skirt and front cloth swing and settle, no skin or heel comes through. |
+| Wear the Abyssal set, as a woman and as a man; make a fist, draw a weapon, sneak, run and jump, look at it by day and by night. | The inventory calls every piece light armour. The star cloth of the skirt stays visible under the open cape, both swing and settle. No skin comes through the gauntlets; the horns of the diadem do not block the view. Stones and star cloth glow softly. |
+| Wear each of the four cuirasses, stand still for ten seconds, then walk and turn. | Sovereign: a gleam crosses the sun disc about every eight seconds. Fallen Star: embers rise round halo and shoulders. Rimebound: mist falls through the arch and down the cape. Abyssal: stars drift through the skirt and swing with it. No hard edges, no flicker, no jump when a round ends. |
+| Set a body preset with OBody, then change it. | The armour follows the body. |
+
+**Goods from other mods** (installer option "Shop goods from other mods"):
+
+| Step | Expected |
+|---|---|
+| Install with the option and with Kingsglaive, Radiant Bow, and Phalanx and Soulmass Magic. Open the Shop. | Eleven more cards after the Stormbow: three swords (45 SP) with damage and critical, the Radiant Bow tome (40 SP), seven tomes (15 to 30 SP) with the text of their spell. Every card has an icon. |
+| Buy one sword and one tome, take them out of the storage. | The points go down by the price. The sword can be equipped, reading the tome teaches its spell. |
+| Untick one of the three mods and start again. | Its cards are gone, the others stay. `IsekaiHeroSKSE.log` names each missing item. |
+| Install without the option. | The five System weapons only. |
 
 ### 1.3 Mastery tiers (the cost maths changed, and so did respec)
 
@@ -358,6 +392,7 @@ Restore the card in `src/Shop.cpp` to run it as written.
 | Attribute nodes (Vital Surge, Enduring Vigor, Iron Skin) | The stat rises, and the `System:` ability under **Active Effects** shows the new total. |
 | `kDirectStat` nodes (Fleet of Foot, Storm Ward) | The value changes on the character sheet. These write the actor value directly and do **not** appear as an ability. |
 | Knowledge unlocks (the four Omniscience nodes) | Shouts appear and are usable; enchantments are listed at a table without disenchanting; every ingredient effect is known; spells are in your book. |
+| Allure Omniscience (only with Allure - Pact of the Mazken and its pact made) | After closing the window Allure is 100 and all its perks are learned; before the pact, and as a werewolf or vampire lord, the node is not in the tree. |
 | Perk Synthesis | Perk points go up by 5 per purchase, and it stops paying at 255. |
 
 **Reload after buying** and confirm everything above still holds — knowledge unlocks and
@@ -392,8 +427,22 @@ The subtlest feature in the mod, and entirely untested by automation.
 
 ### 2.5 The storage codex
 
-Use the **Dimensional Storage** item from your inventory → the chest opens, and the item
-is **still there** afterwards.
+Needs `StorageCodex = 1`. Do it once with a pausing inventory and once with an unpaused one
+(Skyrim Souls).
+
+| Step | Expected |
+|---|---|
+| Use the **Storage Codex** in the inventory. | Nothing opens yet, and the item is **still there**. |
+| Close the inventory. | The System panel opens. |
+| Press **Storage**. | The chest opens; the log has no `another item menu is up` line. |
+
+### 2.6 Quest shouts wait for their quest
+
+| Step | Expected |
+|---|---|
+| Buy Thu'um Omniscience on a character that never met Odahviing, Durnehviir or Miraak's stones. | Log `… 3 held for their quest`; Call Dragon, Summon Durnehviir and Bend Will are not in the magic menu, all other shouts are. |
+| Learn the first word of Bend Will at its wall, save and load. | Log `… 2 held for their quest`; Bend Will has all three words. |
+| Load a save that bought the node before this change. | `0 held for their quest`; the shouts are all still there. |
 
 ---
 

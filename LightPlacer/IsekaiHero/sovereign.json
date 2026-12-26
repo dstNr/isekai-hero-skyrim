@@ -1,0 +1,99 @@
+[
+  {
+    "formIDs": [
+      "0xE10~IsekaiHero.esp"
+    ],
+    "lights": [
+      {
+        "points": [
+          [
+            0.0,
+            17.84,
+            93.51
+          ]
+        ],
+        "data": {
+          "flags": "PortalStrict|Linear",
+          "light": "MagicLightWhite01",
+          "color": [
+            1.0,
+            0.62,
+            0.22
+          ],
+          "radius": 80.0,
+          "fadeController": {
+            "interpolation": "Cubic",
+            "keys": [
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 0.0,
+                "value": 0.35
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 2.0,
+                "value": 0.6
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 4.0,
+                "value": 0.35
+              }
+            ]
+          },
+          "conditions": [
+            "Self GetIsSex Female == 1"
+          ]
+        }
+      },
+      {
+        "points": [
+          [
+            0.0,
+            20.34,
+            97.7
+          ]
+        ],
+        "data": {
+          "flags": "PortalStrict|Linear",
+          "light": "MagicLightWhite01",
+          "color": [
+            1.0,
+            0.62,
+            0.22
+          ],
+          "radius": 80.0,
+          "fadeController": {
+            "interpolation": "Cubic",
+            "keys": [
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 0.0,
+                "value": 0.35
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 2.0,
+                "value": 0.6
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 4.0,
+                "value": 0.35
+              }
+            ]
+          },
+          "conditions": [
+            "Self GetIsSex Male == 1"
+          ]
+        }
+      }
+    ]
+  }
+]

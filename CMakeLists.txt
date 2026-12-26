@@ -47,6 +47,8 @@ add_commonlibsse_plugin(
         src/Plugin.cpp
         src/Plugin.h
         src/Professions.cpp
+        src/AllureBridge.cpp
+        src/AllureBridge.h
         src/GuildBridge.cpp
         src/GuildBridge.h
         src/Professions.h
@@ -61,6 +63,7 @@ add_commonlibsse_plugin(
         src/SkillTree.h
         src/Shop.cpp
         src/Shop.h
+        src/ShopGoods.h
         src/SkyrimNet.cpp
         src/SkyrimNet.h
         src/Sounds.cpp

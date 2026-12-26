@@ -126,26 +126,47 @@ cheap spammable ones, and the elixirs should read as the prize.
 ## Weapon icons
 
 Same requirements, same style block. A weapon differs from a potion in one way: the item
-already exists as a 3D model, so the subject line describes **that model** rather than
+already exists as a 3D model, so the icon shows **that model** rather than
 inventing one — the card is a promise about what the player receives.
 
-| File name | Card | Subject line |
+| File name | Card |
+|---|---|
+| `shop_blade.png` | Sovereign Oathblade |
+| `shop_greatsword.png` | Fallen Star Greatblade |
+| `shop_dagger.png` | Abyss Fang |
+| `shop_waraxe.png` | Frostbound Reaver |
+| `shop_bow.png` | Ascended Stormbow |
+| `shop_armor_sovereign.png` | Sovereign Armor Set |
+| `shop_armor_fallenstar.png` | Fallen Star Armor Set |
+| `shop_armor_rimebound.png` | Rimebound Armor Set |
+| `shop_armor_abyssal.png` | Abyssal Armor Set |
+
+These are not generated: they are renders of the shipped mesh with its shipped textures, so
+the promise holds by construction. In the asset pipeline, `tools/blender/weapons/preview.py
+-- <weapon> <out> <mod folder> icon` renders shape and light, `tools/icon-from-preview.py`
+joins them into the transparent 512² icon
+(for the armour `tools/blender/armor/preview.py` with the view `icon`). Render them again whenever a mesh changes.
+
+## Goods from other mods
+
+The cards of `shop/mod-goods.txt`. Generated with Higgsfield (`nano_banana_3`, transparent
+background) from a text description only: no mesh or texture of those mods went into them.
+The three swords share one model in the game and differ in the colour of their magic, so
+the icons are one picture in three colours; the tomes are one book with the spell on its cover.
+
+| File name | Card | What it shows |
 |---|---|---|
-| `shop_blade.png` | Flameforged Oathblade | `an ornate one-handed short sword laid diagonally from lower-left to upper-right, its broad double-edged blade polished silver-white with veins of glowing azure energy running along the fuller, an elaborate scrolled dark-steel crossguard set with a round blue gem, a dark leather-wrapped grip, and a matching blue gem in the pommel.` |
-
-Generated with Higgsfield, model `gpt_image_2`, aspect `1:1`, two variants; the one whose
-crossguard read better at tile size was kept.
-
-> **The output is not transparent, whatever the prompt says.** It arrives as a 1024² RGB
-> image with the transparency checkerboard *painted in*. Cut it out and size it in one step:
->
-> ```
-> python tools/icon-cutout.py <raw>.png icons/shop_blade.png
-> ```
->
-> The script removes only background connected to the frame border, so white highlights
-> inside the subject survive. Then look at the result on a dark background — that is what
-> the shop tile is, and a white fringe that vanishes on white is obvious there.
+| `shop_phantom_sword.png` | Phantom Sword | dark greatsword with a winged guard, blue energy |
+| `shop_phantasma_sword.png` | Phantasma Sword | the same sword, green energy |
+| `shop_lemures_sword.png` | Lemures Sword | the same sword, red energy |
+| `shop_tome_radiantbow.png` | Radiant Bow | burgundy and gold tome, a bow of light |
+| `shop_tome_soulmass.png` | Homing Soulmass | three soul orbs |
+| `shop_tome_glintblade.png` | Glintblade Phalanx | an arc of five crystal blades |
+| `shop_tome_carian.png` | Carian Phalanx | nine blades around a core |
+| `shop_tome_crystal.png` | Homing Crystal Soulmass | a star of crystal spikes |
+| `shop_tome_greatblade.png` | Greatblade Phalanx | three broad blades |
+| `shop_tome_affinity.png` | Affinity | black shades with a pale rim |
+| `shop_tome_orb.png` | Glintblade Orb Phalanx | a rune circle with four spheres and a blade |
 
 ## After generating
 

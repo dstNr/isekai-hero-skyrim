@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SliderGroups>
+    <Group name="Isekai Hero Fallen Star">
+        <Member name="Isekai Hero - Fallen Star Cuirass" />
+        <Member name="Isekai Hero - Fallen Star Cuirass (1st person)" />
+        <Member name="Isekai Hero - Fallen Star Gauntlets" />
+        <Member name="Isekai Hero - Fallen Star Boots" />
+        <Member name="Isekai Hero - Fallen Star Cape" />
+    </Group>
+    <Group name="CBBE">
+        <Member name="Isekai Hero - Fallen Star Cuirass" />
+        <Member name="Isekai Hero - Fallen Star Cuirass (1st person)" />
+        <Member name="Isekai Hero - Fallen Star Gauntlets" />
+        <Member name="Isekai Hero - Fallen Star Boots" />
+        <Member name="Isekai Hero - Fallen Star Cape" />
+    </Group>
+    <Group name="3BA">
+        <Member name="Isekai Hero - Fallen Star Cuirass" />
+        <Member name="Isekai Hero - Fallen Star Cuirass (1st person)" />
+        <Member name="Isekai Hero - Fallen Star Gauntlets" />
+        <Member name="Isekai Hero - Fallen Star Boots" />
+        <Member name="Isekai Hero - Fallen Star Cape" />
+    </Group>
+    <Group name="Isekai Hero Fallen Star (Male)">
+        <Member name="Isekai Hero - Fallen Star Cuirass (Male)" />
+        <Member name="Isekai Hero - Fallen Star Cuirass (1st person) (Male)" />
+        <Member name="Isekai Hero - Fallen Star Gauntlets (Male)" />
+        <Member name="Isekai Hero - Fallen Star Boots (Male)" />
+        <Member name="Isekai Hero - Fallen Star Cape (Male)" />
+    </Group>
+    <Group name="Isekai Hero Fallen Star (HIMBO)">
+        <Member name="Isekai Hero - Fallen Star Cuirass (HIMBO)" />
+        <Member name="Isekai Hero - Fallen Star Cuirass (1st person) (HIMBO)" />
+        <Member name="Isekai Hero - Fallen Star Gauntlets (HIMBO)" />
+        <Member name="Isekai Hero - Fallen Star Boots (HIMBO)" />
+        <Member name="Isekai Hero - Fallen Star Cape (HIMBO)" />
+    </Group>
+    <Group name="HIMBO">
+        <Member name="Isekai Hero - Fallen Star Cuirass (HIMBO)" />
+        <Member name="Isekai Hero - Fallen Star Cuirass (1st person) (HIMBO)" />
+        <Member name="Isekai Hero - Fallen Star Gauntlets (HIMBO)" />
+        <Member name="Isekai Hero - Fallen Star Boots (HIMBO)" />
+        <Member name="Isekai Hero - Fallen Star Cape (HIMBO)" />
+    </Group>
+</SliderGroups>

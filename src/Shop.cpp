@@ -2,10 +2,15 @@
 
 #include "Loc.h"
 #include "Plugin.h"
+#include "ShopGoods.h"
 #include "Sounds.h"
 #include "Storage.h"
 #include "System.h"
 #include "UI/Screens.h"
+
+#include <algorithm>
+#include <filesystem>
+#include <fstream>
 
 namespace Isekai::Shop {
 
@@ -17,6 +22,8 @@ namespace Isekai::Shop {
             kPack,     // stock every material of a category, `amount` of each
             kGold,     // hand over `amount` septims
             kOurItem,  // hand over `amount` of a form from IsekaiHero.esp
+            kArmorSet, // hand over one of each piece of a set in kArmorSets
+            kModItem,  // the same for `form`, an item of another mod (LoadModGoods)
         };
 
         // How the shelves are laid out. Purely a display grouping — Storage's
@@ -28,15 +35,12 @@ namespace Isekai::Shop {
             kWealth,        // septims
             kRestoratives,  // the cheap, spammable potions
             kElixirs,       // the expensive ones
-            // kArmaments is parked: the Oathblade is out of the shop until its balance
-            // is settled. The ESP record and the icon stay; only the shelf and the card
-            // below are commented out, so putting it back is uncommenting three places.
-            // kArmaments,  // weapons the System hands over
+            kArmaments,     // weapons the System hands over
             kCount
         };
 
         constexpr const char* kShelfNames[] = { "MATERIALS", "WEALTH", "RESTORATIVES",
-                                                "ELIXIRS" };
+                                                "ELIXIRS", "ARMAMENTS" };
         static_assert(std::size(kShelfNames) == static_cast<std::size_t>(Shelf::kCount),
                       "every shelf needs a name");
 
@@ -64,10 +68,21 @@ namespace Isekai::Shop {
             Storage::MaterialCategory category;  // kPack only
             std::int32_t              amount;
             Shelf                     shelf;
-            RE::FormID                localID = 0;  // kOurItem only, ESP-local
+            RE::FormID                localID = 0;  // ESP-local: the item (kOurItem), a set's cuirass (kArmorSet)
+            RE::TESBoundObject*       form = nullptr;  // kModItem only
         };
 
         using Cat = Storage::MaterialCategory;
+
+        // Armour is sold whole, never by the piece: cuirass, gauntlets, boots, head piece,
+        // cape. An entry names its set by the cuirass, and its card shows only where the
+        // installed ESP has all five.
+        constexpr RE::FormID kArmorSets[][5] = {
+            { 0x000E10, 0x000E11, 0x000E12, 0x000E13, 0x000E15 },  // Sovereign
+            { 0x000E1B, 0x000E1C, 0x000E1D, 0x000E1E, 0x000E1F },  // Fallen Star
+            { 0x000E2F, 0x000E30, 0x000E31, 0x000E32, 0x000E33 },  // Rimebound
+            { 0x000E25, 0x000E26, 0x000E27, 0x000E28, 0x000E29 },  // Abyssal
+        };
 
         // Pricing is calibrated against two things, not guessed:
         //
@@ -145,9 +160,109 @@ namespace Isekai::Shop {
               Kind::kOurItem, Cat::kSmithing, 10, Shelf::kElixirs, 0x000D89 },
             { "shop.titansDraught", "Titan's Draught", "x10", 6, "shop_elixir_titan.png",
               Kind::kOurItem, Cat::kSmithing, 10, Shelf::kElixirs, 0x000D8A },
-            // { "shop.systemBlade", "Flameforged Oathblade", "x1", 40, "shop_blade.png",
-            //   Kind::kOurItem, Cat::kSmithing, 1, Shelf::kArmaments, 0x000D8F },
+
+            // --- System weapons (docs/CREATION_KIT_ESP.md, Parts K and Q) ---
+            // One of each kind, a little above Daedric. The price is a top skill node's:
+            // a weapon is a goal to save for, not something a starting blessing hands over
+            // on the side.
+            { "shop.systemBlade", "Sovereign Oathblade", "x1", 40, "shop_blade.png",
+              Kind::kOurItem, Cat::kSmithing, 1, Shelf::kArmaments, 0x000D8F },
+            { "shop.systemGreatsword", "Fallen Star Greatblade", "x1", 45,
+              "shop_greatsword.png",
+              Kind::kOurItem, Cat::kSmithing, 1, Shelf::kArmaments, 0x000E05 },
+            { "shop.systemDagger", "Abyss Fang", "x1", 30, "shop_dagger.png",
+              Kind::kOurItem, Cat::kSmithing, 1, Shelf::kArmaments, 0x000E07 },
+            { "shop.systemWaraxe", "Frostbound Reaver", "x1", 40, "shop_waraxe.png",
+              Kind::kOurItem, Cat::kSmithing, 1, Shelf::kArmaments, 0x000E09 },
+            { "shop.systemBow", "Ascended Stormbow", "x1", 45, "shop_bow.png",
+              Kind::kOurItem, Cat::kSmithing, 1, Shelf::kArmaments, 0x000E0B },
+            // Five pieces for the price of two weapons. See kArmorSets.
+            { "shop.sovereignSet", "Sovereign Armor Set", "5 pieces", 90,
+              "shop_armor_sovereign.png",
+              Kind::kArmorSet, Cat::kSmithing, 1, Shelf::kArmaments, 0x000E10 },
+            { "shop.fallenStarSet", "Fallen Star Armor Set", "5 pieces", 90,
+              "shop_armor_fallenstar.png",
+              Kind::kArmorSet, Cat::kSmithing, 1, Shelf::kArmaments, 0x000E1B },
+            { "shop.rimeboundSet", "Rimebound Armor Set", "5 pieces", 90,
+              "shop_armor_rimebound.png",
+              Kind::kArmorSet, Cat::kSmithing, 1, Shelf::kArmaments, 0x000E2F },
+            { "shop.abyssalSet", "Abyssal Armor Set", "5 pieces", 90,
+              "shop_armor_abyssal.png",
+              Kind::kArmorSet, Cat::kSmithing, 1, Shelf::kArmaments, 0x000E25 },
         };
+
+        // The optional goods from other mods: the installer's shop\*.txt, read once at
+        // kDataLoaded. g_goods owns the strings g_modEntries points at.
+        std::vector<Good>  g_goods;
+        std::vector<Entry> g_modEntries;
+
+        // An item of another mod is asked each time: a runtime patcher may rename it later.
+        [[nodiscard]] const char* EntryName(const Entry& a_entry) {
+            return a_entry.form ? a_entry.form->GetName() : Loc::Get(a_entry.key, a_entry.name);
+        }
+
+        void LoadModGoods() {
+            namespace fs = std::filesystem;
+            g_goods.clear();
+            g_modEntries.clear();
+
+            std::vector<fs::path> files;
+            std::error_code       ec;
+            for (fs::directory_iterator it("Data\\SKSE\\Plugins\\IsekaiHero\\shop", ec), end;
+                 !ec && it != end; it.increment(ec)) {
+                if (it->path().extension() == ".txt") {
+                    files.push_back(it->path());
+                }
+            }
+            std::sort(files.begin(), files.end());
+            for (const auto& path : files) {
+                std::ifstream in(path);
+                std::string   line;
+                for (std::size_t n = 1; std::getline(in, line); ++n) {
+                    if (auto good = ParseGood(line)) {
+                        g_goods.push_back(std::move(*good));
+                    } else if (!IsGoodsComment(line)) {
+                        logger::warn("Shop: goods file line {} is not \"plugin | FormID | price | "
+                                     "icon\", skipped",
+                                     n);
+                    }
+                }
+            }
+
+            for (const auto& good : g_goods) {
+                const auto id = Plugin::ResolveLocalID(good.localID, good.plugin.c_str());
+                auto*      form = id ? RE::TESForm::LookupByID<RE::TESBoundObject>(id) : nullptr;
+                const char* name = form ? form->GetName() : nullptr;
+                if (!name || !*name || !form->IsInventoryObject()) {
+                    logger::info("Shop: {} {:#x} is not an item in this load order, no card",
+                                 good.plugin, good.localID);
+                    continue;
+                }
+                // No translation key: EntryName asks the form, in the other mod's own language.
+                g_modEntries.push_back({ "", good.plugin.c_str(), "x1", good.cost, good.icon.c_str(),
+                                         Kind::kModItem, Cat::kSmithing, 1, Shelf::kArmaments, 0,
+                                         form });
+            }
+        }
+
+        // Every piece of the entry's armour set, or nothing at all while one is missing:
+        // half a set for the full price is not a delivery.
+        [[nodiscard]] std::vector<RE::TESObjectARMO*> SetPieces(const Entry& a_entry) {
+            std::vector<RE::TESObjectARMO*> out;
+            for (const auto& set : kArmorSets) {
+                if (set[0] != a_entry.localID) {
+                    continue;
+                }
+                for (const auto id : set) {
+                    auto* piece = Plugin::LookupOurForm<RE::TESObjectARMO>(id);
+                    if (!piece) {
+                        return {};
+                    }
+                    out.push_back(piece);
+                }
+            }
+            return out;
+        }
 
         // The form an entry hands over, or nullptr for the material packs (which are
         // sweeps, not a single form).
@@ -159,6 +274,8 @@ namespace Isekai::Shop {
                 return a_entry.localID == 0
                            ? nullptr  // record not created yet — card stays hidden
                            : Plugin::LookupOurForm<RE::TESBoundObject>(a_entry.localID);
+            case Kind::kModItem:
+                return a_entry.form;
             default:
                 return nullptr;
             }
@@ -170,6 +287,16 @@ namespace Isekai::Shop {
         // that has drifted before. Empty for the material packs and for gold, which have
         // no magic effects and whose quantity line already says everything.
         [[nodiscard]] std::string DescribeEffects(const Entry& a_entry) {
+            // A set lists what is in the box, each piece with its armour rating.
+            if (a_entry.kind == Kind::kArmorSet) {
+                std::string out;
+                for (auto* piece : SetPieces(a_entry)) {
+                    out += (out.empty() ? "" : "\n") +
+                           LF("shop.setPiece", "{}: armor {}", piece->GetName(),
+                              static_cast<int>(piece->GetArmorRating()));
+                }
+                return out;
+            }
             auto* form = EntryForm(a_entry);
             if (!form) {
                 return {};
@@ -180,6 +307,14 @@ namespace Isekai::Shop {
                 return LF("shop.weaponDamage", "Damage {}", weapon->GetAttackDamage()) +
                        '\n' +
                        LF("shop.weaponCritical", "Critical {}", weapon->GetCritDamage());
+            }
+            // A tome says what its spell does; the book itself has no description.
+            if (auto* book = form->As<RE::TESObjectBOOK>(); book && book->TeachesSpell()) {
+                RE::BSString text;
+                if (auto* spell = book->GetSpell()) {
+                    spell->GetDescription(text, spell);
+                }
+                return text.c_str() ? text.c_str() : "";
             }
             auto* potion = form->As<RE::AlchemyItem>();
             if (!potion) {
@@ -216,6 +351,9 @@ namespace Isekai::Shop {
         // to each of them. A potion whose ESP record does not exist drops out here, which
         // is what lets the catalog ship ahead of the Creation Kit work.
         [[nodiscard]] bool EntryAvailable(const Entry& a_entry) {
+            if (a_entry.kind == Kind::kArmorSet) {
+                return !SetPieces(a_entry).empty();
+            }
             return a_entry.kind == Kind::kPack || EntryForm(a_entry) != nullptr;
         }
 
@@ -226,16 +364,19 @@ namespace Isekai::Shop {
                     out.push_back(&e);
                 }
             }
+            for (const auto& e : g_modEntries) {
+                out.push_back(&e);
+            }
             return out;
         }
     }
 
     void Install() {
-        // Nothing to resolve up front any more: the material packs are sweeps run at
-        // purchase time (so a mid-playthrough load-order change is picked up), and gold
-        // is a single well-known form. Kept as an install hook because System.cpp's
-        // kDataLoaded sequence calls it and a future catalog may need it again.
-        logger::info("Shop: catalog ready ({} entries)", std::size(kCatalog));
+        // Our own catalog needs nothing up front: the material packs are sweeps run at
+        // purchase time, and gold is a single well-known form.
+        LoadModGoods();
+        logger::info("Shop: catalog ready ({} entries, {} from other mods)", std::size(kCatalog),
+                     g_modEntries.size());
     }
 
     bool Available() {
@@ -263,6 +404,10 @@ namespace Isekai::Shop {
         for (const auto& e : kCatalog) {
             if (e.kind == Kind::kOurItem && e.localID != 0) {
                 out.emplace_back(e.name, EntryForm(e));
+            } else if (e.kind == Kind::kArmorSet) {
+                for (auto* piece : SetPieces(e)) {
+                    out.emplace_back(piece->GetName(), piece);
+                }
             }
         }
         return out;
@@ -271,7 +416,7 @@ namespace Isekai::Shop {
     std::vector<Item> Catalog() {
         std::vector<Item> out;
         for (const auto* e : LiveEntries()) {
-            out.push_back({ Loc::Get(e->key, e->name),
+            out.push_back({ EntryName(*e),
                             Loc::Get(std::string(e->key) + ".qty", e->qty), e->cost, e->icon,
                             ShelfName(kShelfNames[static_cast<std::size_t>(e->shelf)]),
                             DescribeEffects(*e) });
@@ -298,6 +443,11 @@ namespace Isekai::Shop {
         bool delivered = false;
         if (entry->kind == Kind::kPack) {
             delivered = Storage::StockCategory(entry->category, entry->amount) > 0;
+        } else if (entry->kind == Kind::kArmorSet) {
+            const auto pieces = SetPieces(*entry);
+            delivered = !pieces.empty() && std::ranges::all_of(pieces, [](auto* a_piece) {
+                return Storage::Deliver(a_piece, 1);
+            });
         } else {
             delivered = Storage::Deliver(EntryForm(*entry), entry->amount);
         }
@@ -317,11 +467,11 @@ namespace Isekai::Shop {
         // goods land in a chest that is not open, and the only trace was a log line — so
         // a successful buy was indistinguishable from a click that never registered.
         RE::SendHUDMessage::ShowHUDMessage(LF("shop.delivered", "[ SYSTEM ] {} {} -> Dimensional Storage",
-                                 Loc::Get(entry->key, entry->name),
+                                 EntryName(*entry),
                                  Loc::Get(std::string(entry->key) + ".qty", entry->qty))
                                   .c_str());
 
-        logger::info("Shop: bought '{}' ({}) for {} System Point(s)", entry->name, entry->qty,
+        logger::info("Shop: bought '{}' ({}) for {} System Point(s)", EntryName(*entry), entry->qty,
                      entry->cost);
         return true;
     }

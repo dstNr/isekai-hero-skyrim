@@ -1,0 +1,103 @@
+[
+  {
+    "models": [
+      "isekai\\weapons\\systembow.nif"
+    ],
+    "lights": [
+      {
+        "points": [
+          [
+            1.2,
+            7.5,
+            0.0
+          ],
+          [
+            1.2,
+            -7.2,
+            0.0
+          ]
+        ],
+        "data": {
+          "flags": "PortalStrict|Linear",
+          "light": "MagicLightWhite01",
+          "color": [
+            110,
+            165,
+            255
+          ],
+          "radius": 64,
+          "fadeController": {
+            "interpolation": "Cubic",
+            "keys": [
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 0.0,
+                "value": 0.5
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 2.0,
+                "value": 0.9
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 4.0,
+                "value": 0.5
+              }
+            ]
+          }
+        }
+      },
+      {
+        "points": [
+          [
+            1.0,
+            21.0,
+            0.0
+          ],
+          [
+            1.0,
+            -21.0,
+            0.0
+          ]
+        ],
+        "data": {
+          "flags": "PortalStrict|Linear",
+          "light": "MagicLightWhite01",
+          "color": [
+            120,
+            180,
+            255
+          ],
+          "radius": 72,
+          "fadeController": {
+            "interpolation": "Cubic",
+            "keys": [
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 0.0,
+                "value": 0.35
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 2.0,
+                "value": 0.8
+              },
+              {
+                "backward": 0.0,
+                "forward": 0.0,
+                "time": 4.0,
+                "value": 0.35
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

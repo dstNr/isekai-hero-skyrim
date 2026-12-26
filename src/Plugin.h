@@ -27,8 +27,10 @@ namespace Isekai::Plugin {
     // forms (Passives 0/8, Sounds 0/4, storage container missing), even though the
     // forms are loaded and DumpForms finds them fine with the math below. So resolving
     // our own forms goes through here instead. On SE/AE it yields the identical FormID
-    // LookupForm would, so nothing changes there.
-    [[nodiscard]] RE::FormID ResolveLocalID(RE::FormID a_localID);
+    // LookupForm would, so nothing changes there. The shop resolves other mods' goods
+    // through it too, by naming their file.
+    [[nodiscard]] RE::FormID ResolveLocalID(RE::FormID a_localID,
+                                             const char* a_file = kFileName);
 
     // Typed lookup of one of our forms by local ID, via ResolveLocalID. Returns nullptr
     // if the plugin is absent or the form is the wrong type.

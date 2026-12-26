@@ -53,13 +53,16 @@ namespace Isekai::UI::Payloads {
         j += "\"respec\":" + std::to_string(SkillTree::RespecRefund()) + ",";
         j += "\"nodes\":[";
         for (std::size_t i = 0; i < count; ++i) {
-            const auto&        n = nodes[i];
+            const auto& n = nodes[i];
+            if (!SkillTree::Available(n)) {
+                continue;
+            }
             const std::int32_t rank = SkillTree::Rank(n.key);
             const bool         maxed = n.repeatable && n.maxRank > 0 && rank >= n.maxRank;
             const bool         owned = n.repeatable ? maxed : SkillTree::IsUnlocked(n.key);
             const std::int32_t tier = SkillTree::Tier(n.key);
 
-            if (i != 0) {
+            if (j.back() != '[') {
                 j += ",";
             }
             j += "{";
