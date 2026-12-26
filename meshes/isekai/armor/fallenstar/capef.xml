@@ -8,6 +8,7 @@
 	<bone name="NPC L ForearmTwist2 [LLt2]"/>
 	<bone name="NPC L Hand [LHnd]"/>
 	<bone name="NPC L Thigh [LThg]"/>
+	<bone name="NPC L Toe0 [LToe]"/>
 	<bone name="NPC L UpperArm [LUar]"/>
 	<bone name="NPC L UpperarmTwist1 [LUt1]"/>
 	<bone name="NPC L UpperarmTwist2 [LUt2]"/>
@@ -20,6 +21,7 @@
 	<bone name="NPC R ForearmTwist2 [RLt2]"/>
 	<bone name="NPC R Hand [RHnd]"/>
 	<bone name="NPC R Thigh [RThg]"/>
+	<bone name="NPC R Toe0 [RToe]"/>
 	<bone name="NPC R UpperArm [RUar]"/>
 	<bone name="NPC R UpperarmTwist1 [RUt1]"/>
 	<bone name="NPC R UpperarmTwist2 [RUt2]"/>
@@ -33,34 +35,48 @@
 		<angularDamping>0.9</angularDamping>
 		<friction>0.1</friction>
 	</bone-default>
-	<bone name="FallenStar Cape0 00" template="Cape"/>
-	<bone name="FallenStar Cape0 01" template="Cape"/>
-	<bone name="FallenStar Cape0 02" template="Cape"/>
-	<bone name="FallenStar Cape0 03" template="Cape"/>
-	<bone name="FallenStar Cape0 04" template="Cape"/>
-	<bone name="FallenStar Cape0 05" template="Cape"/>
-	<bone name="FallenStar Cape0 06" template="Cape"/>
-	<bone name="FallenStar Cape1 00" template="Cape"/>
-	<bone name="FallenStar Cape1 01" template="Cape"/>
-	<bone name="FallenStar Cape1 02" template="Cape"/>
-	<bone name="FallenStar Cape1 03" template="Cape"/>
-	<bone name="FallenStar Cape1 04" template="Cape"/>
-	<bone name="FallenStar Cape1 05" template="Cape"/>
-	<bone name="FallenStar Cape1 06" template="Cape"/>
-	<bone name="FallenStar Cape2 00" template="Cape"/>
-	<bone name="FallenStar Cape2 01" template="Cape"/>
-	<bone name="FallenStar Cape2 02" template="Cape"/>
-	<bone name="FallenStar Cape2 03" template="Cape"/>
-	<bone name="FallenStar Cape2 04" template="Cape"/>
-	<bone name="FallenStar Cape2 05" template="Cape"/>
-	<bone name="FallenStar Cape2 06" template="Cape"/>
-	<bone name="FallenStar Cape3 00" template="Cape"/>
-	<bone name="FallenStar Cape3 01" template="Cape"/>
-	<bone name="FallenStar Cape3 02" template="Cape"/>
-	<bone name="FallenStar Cape3 03" template="Cape"/>
-	<bone name="FallenStar Cape3 04" template="Cape"/>
-	<bone name="FallenStar Cape3 05" template="Cape"/>
-	<bone name="FallenStar Cape3 06" template="Cape"/>
+	<bone name="FallenStar L Cape3 00" template="Cape"/>
+	<bone name="FallenStar L Cape3 01" template="Cape"/>
+	<bone name="FallenStar L Cape3 02" template="Cape"/>
+	<bone name="FallenStar L Cape3 03" template="Cape"/>
+	<bone name="FallenStar L Cape3 04" template="Cape"/>
+	<bone name="FallenStar L Cape3 05" template="Cape"/>
+	<bone name="FallenStar L Cape3 06" template="Cape"/>
+	<bone name="FallenStar L Cape2 00" template="Cape"/>
+	<bone name="FallenStar L Cape2 01" template="Cape"/>
+	<bone name="FallenStar L Cape2 02" template="Cape"/>
+	<bone name="FallenStar L Cape2 03" template="Cape"/>
+	<bone name="FallenStar L Cape2 04" template="Cape"/>
+	<bone name="FallenStar L Cape2 05" template="Cape"/>
+	<bone name="FallenStar L Cape2 06" template="Cape"/>
+	<bone name="FallenStar L Cape1 00" template="Cape"/>
+	<bone name="FallenStar L Cape1 01" template="Cape"/>
+	<bone name="FallenStar L Cape1 02" template="Cape"/>
+	<bone name="FallenStar L Cape1 03" template="Cape"/>
+	<bone name="FallenStar L Cape1 04" template="Cape"/>
+	<bone name="FallenStar L Cape1 05" template="Cape"/>
+	<bone name="FallenStar L Cape1 06" template="Cape"/>
+	<bone name="FallenStar R Cape1 00" template="Cape"/>
+	<bone name="FallenStar R Cape1 01" template="Cape"/>
+	<bone name="FallenStar R Cape1 02" template="Cape"/>
+	<bone name="FallenStar R Cape1 03" template="Cape"/>
+	<bone name="FallenStar R Cape1 04" template="Cape"/>
+	<bone name="FallenStar R Cape1 05" template="Cape"/>
+	<bone name="FallenStar R Cape1 06" template="Cape"/>
+	<bone name="FallenStar R Cape2 00" template="Cape"/>
+	<bone name="FallenStar R Cape2 01" template="Cape"/>
+	<bone name="FallenStar R Cape2 02" template="Cape"/>
+	<bone name="FallenStar R Cape2 03" template="Cape"/>
+	<bone name="FallenStar R Cape2 04" template="Cape"/>
+	<bone name="FallenStar R Cape2 05" template="Cape"/>
+	<bone name="FallenStar R Cape2 06" template="Cape"/>
+	<bone name="FallenStar R Cape3 00" template="Cape"/>
+	<bone name="FallenStar R Cape3 01" template="Cape"/>
+	<bone name="FallenStar R Cape3 02" template="Cape"/>
+	<bone name="FallenStar R Cape3 03" template="Cape"/>
+	<bone name="FallenStar R Cape3 04" template="Cape"/>
+	<bone name="FallenStar R Cape3 05" template="Cape"/>
+	<bone name="FallenStar R Cape3 06" template="Cape"/>
 	<generic-constraint-default name="CapeTop">
 		<frameInA>
 			<basis x="0" y="0" z="0" w="1"/>
@@ -85,124 +101,150 @@
 		<angularUpperLimit x="0.38" y="0.2" z="0.05"/>
 		<angularStiffness x="1" y="1" z="1"/>
 	</generic-constraint-default>
-	<generic-constraint bodyA="FallenStar Cape0 00" bodyB="NPC Spine2 [Spn2]" template="CapeTop"/>
-	<generic-constraint bodyA="FallenStar Cape0 01" bodyB="FallenStar Cape0 00" template="CapeChain"/>
-	<generic-constraint bodyA="FallenStar Cape0 02" bodyB="FallenStar Cape0 01" template="CapeChain"/>
-	<generic-constraint bodyA="FallenStar Cape0 03" bodyB="FallenStar Cape0 02" template="CapeChain"/>
-	<generic-constraint bodyA="FallenStar Cape0 04" bodyB="FallenStar Cape0 03" template="CapeChain"/>
-	<generic-constraint bodyA="FallenStar Cape0 05" bodyB="FallenStar Cape0 04" template="CapeChain"/>
-	<generic-constraint bodyA="FallenStar Cape0 06" bodyB="FallenStar Cape0 05" template="CapeChain"/>
-	<generic-constraint bodyA="FallenStar Cape1 00" bodyB="NPC Spine2 [Spn2]" template="CapeTop"/>
-	<generic-constraint bodyA="FallenStar Cape1 01" bodyB="FallenStar Cape1 00" template="CapeChain"/>
-	<generic-constraint bodyA="FallenStar Cape1 02" bodyB="FallenStar Cape1 01" template="CapeChain"/>
-	<generic-constraint bodyA="FallenStar Cape1 03" bodyB="FallenStar Cape1 02" template="CapeChain"/>
-	<generic-constraint bodyA="FallenStar Cape1 04" bodyB="FallenStar Cape1 03" template="CapeChain"/>
-	<generic-constraint bodyA="FallenStar Cape1 05" bodyB="FallenStar Cape1 04" template="CapeChain"/>
-	<generic-constraint bodyA="FallenStar Cape1 06" bodyB="FallenStar Cape1 05" template="CapeChain"/>
-	<generic-constraint bodyA="FallenStar Cape2 00" bodyB="NPC Spine2 [Spn2]" template="CapeTop"/>
-	<generic-constraint bodyA="FallenStar Cape2 01" bodyB="FallenStar Cape2 00" template="CapeChain"/>
-	<generic-constraint bodyA="FallenStar Cape2 02" bodyB="FallenStar Cape2 01" template="CapeChain"/>
-	<generic-constraint bodyA="FallenStar Cape2 03" bodyB="FallenStar Cape2 02" template="CapeChain"/>
-	<generic-constraint bodyA="FallenStar Cape2 04" bodyB="FallenStar Cape2 03" template="CapeChain"/>
-	<generic-constraint bodyA="FallenStar Cape2 05" bodyB="FallenStar Cape2 04" template="CapeChain"/>
-	<generic-constraint bodyA="FallenStar Cape2 06" bodyB="FallenStar Cape2 05" template="CapeChain"/>
-	<generic-constraint bodyA="FallenStar Cape3 00" bodyB="NPC Spine2 [Spn2]" template="CapeTop"/>
-	<generic-constraint bodyA="FallenStar Cape3 01" bodyB="FallenStar Cape3 00" template="CapeChain"/>
-	<generic-constraint bodyA="FallenStar Cape3 02" bodyB="FallenStar Cape3 01" template="CapeChain"/>
-	<generic-constraint bodyA="FallenStar Cape3 03" bodyB="FallenStar Cape3 02" template="CapeChain"/>
-	<generic-constraint bodyA="FallenStar Cape3 04" bodyB="FallenStar Cape3 03" template="CapeChain"/>
-	<generic-constraint bodyA="FallenStar Cape3 05" bodyB="FallenStar Cape3 04" template="CapeChain"/>
-	<generic-constraint bodyA="FallenStar Cape3 06" bodyB="FallenStar Cape3 05" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar L Cape3 00" bodyB="NPC Spine2 [Spn2]" template="CapeTop"/>
+	<generic-constraint bodyA="FallenStar L Cape3 01" bodyB="FallenStar L Cape3 00" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar L Cape3 02" bodyB="FallenStar L Cape3 01" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar L Cape3 03" bodyB="FallenStar L Cape3 02" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar L Cape3 04" bodyB="FallenStar L Cape3 03" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar L Cape3 05" bodyB="FallenStar L Cape3 04" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar L Cape3 06" bodyB="FallenStar L Cape3 05" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar L Cape2 00" bodyB="NPC Spine2 [Spn2]" template="CapeTop"/>
+	<generic-constraint bodyA="FallenStar L Cape2 01" bodyB="FallenStar L Cape2 00" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar L Cape2 02" bodyB="FallenStar L Cape2 01" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar L Cape2 03" bodyB="FallenStar L Cape2 02" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar L Cape2 04" bodyB="FallenStar L Cape2 03" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar L Cape2 05" bodyB="FallenStar L Cape2 04" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar L Cape2 06" bodyB="FallenStar L Cape2 05" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar L Cape1 00" bodyB="NPC Spine2 [Spn2]" template="CapeTop"/>
+	<generic-constraint bodyA="FallenStar L Cape1 01" bodyB="FallenStar L Cape1 00" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar L Cape1 02" bodyB="FallenStar L Cape1 01" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar L Cape1 03" bodyB="FallenStar L Cape1 02" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar L Cape1 04" bodyB="FallenStar L Cape1 03" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar L Cape1 05" bodyB="FallenStar L Cape1 04" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar L Cape1 06" bodyB="FallenStar L Cape1 05" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar R Cape1 00" bodyB="NPC Spine2 [Spn2]" template="CapeTop"/>
+	<generic-constraint bodyA="FallenStar R Cape1 01" bodyB="FallenStar R Cape1 00" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar R Cape1 02" bodyB="FallenStar R Cape1 01" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar R Cape1 03" bodyB="FallenStar R Cape1 02" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar R Cape1 04" bodyB="FallenStar R Cape1 03" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar R Cape1 05" bodyB="FallenStar R Cape1 04" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar R Cape1 06" bodyB="FallenStar R Cape1 05" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar R Cape2 00" bodyB="NPC Spine2 [Spn2]" template="CapeTop"/>
+	<generic-constraint bodyA="FallenStar R Cape2 01" bodyB="FallenStar R Cape2 00" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar R Cape2 02" bodyB="FallenStar R Cape2 01" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar R Cape2 03" bodyB="FallenStar R Cape2 02" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar R Cape2 04" bodyB="FallenStar R Cape2 03" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar R Cape2 05" bodyB="FallenStar R Cape2 04" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar R Cape2 06" bodyB="FallenStar R Cape2 05" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar R Cape3 00" bodyB="NPC Spine2 [Spn2]" template="CapeTop"/>
+	<generic-constraint bodyA="FallenStar R Cape3 01" bodyB="FallenStar R Cape3 00" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar R Cape3 02" bodyB="FallenStar R Cape3 01" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar R Cape3 03" bodyB="FallenStar R Cape3 02" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar R Cape3 04" bodyB="FallenStar R Cape3 03" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar R Cape3 05" bodyB="FallenStar R Cape3 04" template="CapeChain"/>
+	<generic-constraint bodyA="FallenStar R Cape3 06" bodyB="FallenStar R Cape3 05" template="CapeChain"/>
 	<generic-constraint-default name="CapeSide1">
 		<frameInA>
 			<basis x="0" y="0" z="0" w="1"/>
 			<origin x="0" y="0" z="0"/>
 		</frameInA>
 		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
-		<linearLowerLimit x="-1.18" y="-1.18" z="-1.18"/>
-		<linearUpperLimit x="1.18" y="1.18" z="1.18"/>
+		<linearLowerLimit x="-0.64" y="-1.91" z="-1.91"/>
+		<linearUpperLimit x="0.64" y="1.91" z="1.91"/>
 		<angularLowerLimit x="-12" y="-12" z="-12"/>
 		<angularUpperLimit x="12" y="12" z="12"/>
 		<angularStiffness x="0" y="0" z="0"/>
 	</generic-constraint-default>
-	<generic-constraint bodyA="FallenStar Cape0 01" bodyB="FallenStar Cape1 01" template="CapeSide1"/>
-	<generic-constraint bodyA="FallenStar Cape1 01" bodyB="FallenStar Cape2 01" template="CapeSide1"/>
-	<generic-constraint bodyA="FallenStar Cape2 01" bodyB="FallenStar Cape3 01" template="CapeSide1"/>
+	<generic-constraint bodyA="FallenStar L Cape3 01" bodyB="FallenStar L Cape2 01" template="CapeSide1"/>
+	<generic-constraint bodyA="FallenStar L Cape2 01" bodyB="FallenStar L Cape1 01" template="CapeSide1"/>
+	<generic-constraint bodyA="FallenStar L Cape1 01" bodyB="FallenStar R Cape1 01" template="CapeSide1"/>
+	<generic-constraint bodyA="FallenStar R Cape1 01" bodyB="FallenStar R Cape2 01" template="CapeSide1"/>
+	<generic-constraint bodyA="FallenStar R Cape2 01" bodyB="FallenStar R Cape3 01" template="CapeSide1"/>
 	<generic-constraint-default name="CapeSide2">
 		<frameInA>
 			<basis x="0" y="0" z="0" w="1"/>
 			<origin x="0" y="0" z="0"/>
 		</frameInA>
 		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
-		<linearLowerLimit x="-1.4" y="-1.4" z="-1.4"/>
-		<linearUpperLimit x="1.4" y="1.4" z="1.4"/>
+		<linearLowerLimit x="-0.87" y="-2.6" z="-2.6"/>
+		<linearUpperLimit x="0.87" y="2.6" z="2.6"/>
 		<angularLowerLimit x="-12" y="-12" z="-12"/>
 		<angularUpperLimit x="12" y="12" z="12"/>
 		<angularStiffness x="0" y="0" z="0"/>
 	</generic-constraint-default>
-	<generic-constraint bodyA="FallenStar Cape0 02" bodyB="FallenStar Cape1 02" template="CapeSide2"/>
-	<generic-constraint bodyA="FallenStar Cape1 02" bodyB="FallenStar Cape2 02" template="CapeSide2"/>
-	<generic-constraint bodyA="FallenStar Cape2 02" bodyB="FallenStar Cape3 02" template="CapeSide2"/>
+	<generic-constraint bodyA="FallenStar L Cape3 02" bodyB="FallenStar L Cape2 02" template="CapeSide2"/>
+	<generic-constraint bodyA="FallenStar L Cape2 02" bodyB="FallenStar L Cape1 02" template="CapeSide2"/>
+	<generic-constraint bodyA="FallenStar L Cape1 02" bodyB="FallenStar R Cape1 02" template="CapeSide2"/>
+	<generic-constraint bodyA="FallenStar R Cape1 02" bodyB="FallenStar R Cape2 02" template="CapeSide2"/>
+	<generic-constraint bodyA="FallenStar R Cape2 02" bodyB="FallenStar R Cape3 02" template="CapeSide2"/>
 	<generic-constraint-default name="CapeSide3">
 		<frameInA>
 			<basis x="0" y="0" z="0" w="1"/>
 			<origin x="0" y="0" z="0"/>
 		</frameInA>
 		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
-		<linearLowerLimit x="-1.65" y="-1.65" z="-1.65"/>
-		<linearUpperLimit x="1.65" y="1.65" z="1.65"/>
+		<linearLowerLimit x="-1.07" y="-3.21" z="-3.21"/>
+		<linearUpperLimit x="1.07" y="3.21" z="3.21"/>
 		<angularLowerLimit x="-12" y="-12" z="-12"/>
 		<angularUpperLimit x="12" y="12" z="12"/>
 		<angularStiffness x="0" y="0" z="0"/>
 	</generic-constraint-default>
-	<generic-constraint bodyA="FallenStar Cape0 03" bodyB="FallenStar Cape1 03" template="CapeSide3"/>
-	<generic-constraint bodyA="FallenStar Cape1 03" bodyB="FallenStar Cape2 03" template="CapeSide3"/>
-	<generic-constraint bodyA="FallenStar Cape2 03" bodyB="FallenStar Cape3 03" template="CapeSide3"/>
+	<generic-constraint bodyA="FallenStar L Cape3 03" bodyB="FallenStar L Cape2 03" template="CapeSide3"/>
+	<generic-constraint bodyA="FallenStar L Cape2 03" bodyB="FallenStar L Cape1 03" template="CapeSide3"/>
+	<generic-constraint bodyA="FallenStar L Cape1 03" bodyB="FallenStar R Cape1 03" template="CapeSide3"/>
+	<generic-constraint bodyA="FallenStar R Cape1 03" bodyB="FallenStar R Cape2 03" template="CapeSide3"/>
+	<generic-constraint bodyA="FallenStar R Cape2 03" bodyB="FallenStar R Cape3 03" template="CapeSide3"/>
 	<generic-constraint-default name="CapeSide4">
 		<frameInA>
 			<basis x="0" y="0" z="0" w="1"/>
 			<origin x="0" y="0" z="0"/>
 		</frameInA>
 		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
-		<linearLowerLimit x="-1.89" y="-1.89" z="-1.89"/>
-		<linearUpperLimit x="1.89" y="1.89" z="1.89"/>
+		<linearLowerLimit x="-1.24" y="-3.73" z="-3.73"/>
+		<linearUpperLimit x="1.24" y="3.73" z="3.73"/>
 		<angularLowerLimit x="-12" y="-12" z="-12"/>
 		<angularUpperLimit x="12" y="12" z="12"/>
 		<angularStiffness x="0" y="0" z="0"/>
 	</generic-constraint-default>
-	<generic-constraint bodyA="FallenStar Cape0 04" bodyB="FallenStar Cape1 04" template="CapeSide4"/>
-	<generic-constraint bodyA="FallenStar Cape1 04" bodyB="FallenStar Cape2 04" template="CapeSide4"/>
-	<generic-constraint bodyA="FallenStar Cape2 04" bodyB="FallenStar Cape3 04" template="CapeSide4"/>
+	<generic-constraint bodyA="FallenStar L Cape3 04" bodyB="FallenStar L Cape2 04" template="CapeSide4"/>
+	<generic-constraint bodyA="FallenStar L Cape2 04" bodyB="FallenStar L Cape1 04" template="CapeSide4"/>
+	<generic-constraint bodyA="FallenStar L Cape1 04" bodyB="FallenStar R Cape1 04" template="CapeSide4"/>
+	<generic-constraint bodyA="FallenStar R Cape1 04" bodyB="FallenStar R Cape2 04" template="CapeSide4"/>
+	<generic-constraint bodyA="FallenStar R Cape2 04" bodyB="FallenStar R Cape3 04" template="CapeSide4"/>
 	<generic-constraint-default name="CapeSide5">
 		<frameInA>
 			<basis x="0" y="0" z="0" w="1"/>
 			<origin x="0" y="0" z="0"/>
 		</frameInA>
 		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
-		<linearLowerLimit x="-2.09" y="-2.09" z="-2.09"/>
-		<linearUpperLimit x="2.09" y="2.09" z="2.09"/>
+		<linearLowerLimit x="-1.41" y="-4.24" z="-4.24"/>
+		<linearUpperLimit x="1.41" y="4.24" z="4.24"/>
 		<angularLowerLimit x="-12" y="-12" z="-12"/>
 		<angularUpperLimit x="12" y="12" z="12"/>
 		<angularStiffness x="0" y="0" z="0"/>
 	</generic-constraint-default>
-	<generic-constraint bodyA="FallenStar Cape0 05" bodyB="FallenStar Cape1 05" template="CapeSide5"/>
-	<generic-constraint bodyA="FallenStar Cape1 05" bodyB="FallenStar Cape2 05" template="CapeSide5"/>
-	<generic-constraint bodyA="FallenStar Cape2 05" bodyB="FallenStar Cape3 05" template="CapeSide5"/>
+	<generic-constraint bodyA="FallenStar L Cape3 05" bodyB="FallenStar L Cape2 05" template="CapeSide5"/>
+	<generic-constraint bodyA="FallenStar L Cape2 05" bodyB="FallenStar L Cape1 05" template="CapeSide5"/>
+	<generic-constraint bodyA="FallenStar L Cape1 05" bodyB="FallenStar R Cape1 05" template="CapeSide5"/>
+	<generic-constraint bodyA="FallenStar R Cape1 05" bodyB="FallenStar R Cape2 05" template="CapeSide5"/>
+	<generic-constraint bodyA="FallenStar R Cape2 05" bodyB="FallenStar R Cape3 05" template="CapeSide5"/>
 	<generic-constraint-default name="CapeSide6">
 		<frameInA>
 			<basis x="0" y="0" z="0" w="1"/>
 			<origin x="0" y="0" z="0"/>
 		</frameInA>
 		<useLinearReferenceFrameA>false</useLinearReferenceFrameA>
-		<linearLowerLimit x="-2.29" y="-2.29" z="-2.29"/>
-		<linearUpperLimit x="2.29" y="2.29" z="2.29"/>
+		<linearLowerLimit x="-1.56" y="-4.68" z="-4.68"/>
+		<linearUpperLimit x="1.56" y="4.68" z="4.68"/>
 		<angularLowerLimit x="-12" y="-12" z="-12"/>
 		<angularUpperLimit x="12" y="12" z="12"/>
 		<angularStiffness x="0" y="0" z="0"/>
 	</generic-constraint-default>
-	<generic-constraint bodyA="FallenStar Cape0 06" bodyB="FallenStar Cape1 06" template="CapeSide6"/>
-	<generic-constraint bodyA="FallenStar Cape1 06" bodyB="FallenStar Cape2 06" template="CapeSide6"/>
-	<generic-constraint bodyA="FallenStar Cape2 06" bodyB="FallenStar Cape3 06" template="CapeSide6"/>
+	<generic-constraint bodyA="FallenStar L Cape3 06" bodyB="FallenStar L Cape2 06" template="CapeSide6"/>
+	<generic-constraint bodyA="FallenStar L Cape2 06" bodyB="FallenStar L Cape1 06" template="CapeSide6"/>
+	<generic-constraint bodyA="FallenStar L Cape1 06" bodyB="FallenStar R Cape1 06" template="CapeSide6"/>
+	<generic-constraint bodyA="FallenStar R Cape1 06" bodyB="FallenStar R Cape2 06" template="CapeSide6"/>
+	<generic-constraint bodyA="FallenStar R Cape2 06" bodyB="FallenStar R Cape3 06" template="CapeSide6"/>
 	<per-triangle-shape name="Guard">
 		<margin>0.25</margin>
 		<penetration>1</penetration>
