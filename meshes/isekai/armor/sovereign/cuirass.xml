@@ -11,6 +11,7 @@
 	<bone name="NPC R Toe0 [RToe]"/>
 	<bone name="NPC Spine [Spn0]"/>
 	<bone name="NPC Spine1 [Spn1]"/>
+	<bone name="NPC Spine2 [Spn2]"/>
 	<bone-default name="Tabard">
 		<mass>1</mass>
 		<inertia x="100" y="100" z="100"/>
@@ -63,6 +64,32 @@
 		<angularStiffness x="0" y="0" z="0"/>
 	</generic-constraint-default>
 	<generic-constraint bodyA="Sovereign L Tabard1 01" bodyB="Sovereign R Tabard1 01" template="TabardSide1"/>
+	<bone name="Sovereign Sun">
+		<mass>1</mass>
+		<inertia x="1" y="1" z="1"/>
+		<linearDamping>0</linearDamping>
+		<angularDamping>0</angularDamping>
+		<gravity-factor>0</gravity-factor>
+		<wind-factor>0</wind-factor>
+	</bone>
+	<generic-constraint bodyA="Sovereign Sun" bodyB="NPC Spine2 [Spn2]">
+		<frameInA>
+			<basis x="0" y="0" z="0" w="1"/>
+			<origin x="0" y="0" z="0.008"/>
+		</frameInA>
+		<useLinearReferenceFrameA>true</useLinearReferenceFrameA>
+		<linearLowerLimit x="-6" y="-10" z="-4.5"/>
+		<linearUpperLimit x="6" y="0.3" z="4.5"/>
+		<angularLowerLimit x="-0.1047" y="-0.1396" z="-0.2443"/>
+		<angularUpperLimit x="0.1047" y="0.1396" z="0.2443"/>
+		<linearEquilibrium x="0" y="-3" z="0"/>
+		<linearStiffness x="35.63" y="35.63" z="35.63"/>
+		<angularStiffness x="22.21" y="22.21" z="22.21"/>
+		<linearDamping x="4.178" y="4.178" z="4.178"/>
+		<angularDamping x="3.299" y="3.299" z="3.299"/>
+		<linearStiffnessLimited>false</linearStiffnessLimited>
+		<angularStiffnessLimited>false</angularStiffnessLimited>
+	</generic-constraint>
 	<per-triangle-shape name="Guard">
 		<margin>0.25</margin>
 		<penetration>1</penetration>
