@@ -5,7 +5,7 @@
 # -Version overrides the archive name only (nothing inside the mod carries it).
 # Use it for test builds — "0.6.1-soundfix" — so a released archive is never
 # overwritten by a work-in-progress one of the same name.
-param([string]$Version = "1.1.0")
+param([string]$Version = "2.0.0")
 
 $ErrorActionPreference = "Stop"
 $root = $PSScriptRoot
@@ -14,9 +14,15 @@ $version = $Version
 $stage = Join-Path $root "build\package"
 $dist = Join-Path $root "dist"
 $archive = Join-Path $dist "IsekaiHero-v$version.7z"
+# The True PBR set is a download of its own: it is larger than the rest of the mod together
+# and does nothing without PGPatcher and Community Shaders.
+$pbrStage = Join-Path $root "build\package-pbr"
+$pbrArchive = Join-Path $dist "IsekaiHero-TruePBR-v$version.7z"
 
-if (Test-Path $stage) { Remove-Item $stage -Recurse -Force }
-New-Item -ItemType Directory -Force $stage | Out-Null
+foreach ($s in $stage, $pbrStage) {
+    if (Test-Path $s) { Remove-Item $s -Recurse -Force }
+    New-Item -ItemType Directory -Force $s | Out-Null
+}
 New-Item -ItemType Directory -Force $dist | Out-Null
 
 # --- plugin (ESL-flagged .esp) ---
@@ -152,6 +158,8 @@ Copy-Item (Join-Path $root "icons\*.png") $icons
 # missing texture is not an error in Skyrim -- it is a purple sword.
 Copy-Item (Join-Path $root "meshes") $stage -Recurse
 Copy-Item (Join-Path $root "textures") $stage -Recurse
+New-Item -ItemType Directory -Force (Join-Path $pbrStage "textures") | Out-Null
+Move-Item (Join-Path $stage "textures\pbr") (Join-Path $pbrStage "textures")
 
 # --- Light Placer (optional): a warm-white light on Divine Judgment's blade shader (EFSH 0xD92).
 # Without Light Placer the file is simply never read.
@@ -160,9 +168,11 @@ Copy-Item (Join-Path $root "LightPlacer") $stage -Recurse
 # --- Particle lights (optional): Phoenix Heart's heart and flames as lights, in Open Shaders only.
 Copy-Item (Join-Path $root "ParticleLights") $stage -Recurse
 
-# --- True PBR (optional): tells PGPatcher which of our textures have a PBR set (textures\pbr\isekai).
-# Without PGPatcher the file is never read and the plain textures are used.
-Copy-Item (Join-Path $root "PBRNifPatcher") $stage -Recurse
+# --- True PBR (own archive): tells PGPatcher which of our textures have a PBR set
+# (textures\pbr\isekai). It must travel with those textures: alone it would point PGPatcher
+# at files the player does not have.
+Copy-Item (Join-Path $root "PBRNifPatcher") $pbrStage -Recurse
+Copy-Item (Join-Path $root "LICENSE") $pbrStage
 
 # --- BodySlide (optional): slider sets of the armour for 3BA, the vanilla male body and HIMBO.
 # Without BodySlide the files are never read and the built meshes under meshes\ are used.
@@ -190,25 +200,33 @@ Copy-Item (Join-Path $root "sounds\voice\*.wav") $voice
 # name in thousands of records: the scrub ran, reported "clean", and never looked at the
 # file next to it. The check now walks everything that is about to be packed, so it
 # cannot be outgrown by adding a file to the archive.
+# Searched as Latin-1 text (one character per byte), once as ASCII and once as UTF-16: a
+# byte loop in PowerShell takes hours over the armour's gigabytes.
+$latin1 = [System.Text.Encoding]::GetEncoding(28591)
+$wide = $latin1.GetString([System.Text.Encoding]::Unicode.GetBytes($secret))
 $leaks = @()
-foreach ($f in Get-ChildItem $stage -Recurse -File) {
-    $b = [System.IO.File]::ReadAllBytes($f.FullName)
-    for ($i = 0; $i -le $b.Length - $find.Length; $i++) {
-        $match = $true
-        for ($j = 0; $j -lt $find.Length; $j++) {
-            if ($b[$i + $j] -ne $find[$j]) { $match = $false; break }
+$staged = @(Get-ChildItem $stage, $pbrStage -Recurse -File)
+foreach ($f in $staged) {
+    $text = $latin1.GetString([System.IO.File]::ReadAllBytes($f.FullName))
+    foreach ($needle in $secret, $wide) {
+        if ($text.IndexOf($needle, [System.StringComparison]::OrdinalIgnoreCase) -ge 0) {
+            $leaks += $f.FullName
+            break
         }
-        if ($match) { $leaks += $f.FullName; break }
     }
 }
 if ($leaks.Count -gt 0) {
     throw "Privacy gate: '$secret' is still present in:`n  " + ($leaks -join "`n  ")
 }
-Write-Host "Privacy gate: $((Get-ChildItem $stage -Recurse -File).Count) staged file(s) checked, all clean."
+Write-Host "Privacy gate: $($staged.Count) staged file(s) checked, all clean."
 
 # --- pack ---
-if (Test-Path $archive) { Remove-Item $archive -Force }
-& "C:\Program Files\7-Zip\7z.exe" a -t7z -mx=7 $archive (Join-Path $stage "*") | Select-Object -Last 2
+foreach ($p in @($stage, $archive), @($pbrStage, $pbrArchive)) {
+    if (Test-Path $p[1]) { Remove-Item $p[1] -Force }
+    & "C:\Program Files\7-Zip\7z.exe" a -t7z -mx=7 $p[1] (Join-Path $p[0] "*") | Select-Object -Last 2
+    if ($LASTEXITCODE -ne 0) { throw "7-Zip failed on $($p[1])." }
+}
 
 Write-Host ""
 Write-Host "PACKAGE_OK -> $archive"
+Write-Host "PACKAGE_OK -> $pbrArchive"

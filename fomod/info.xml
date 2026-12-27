@@ -9,6 +9,7 @@
     enemies, a pocket-dimension storage and a shop to fill it from.
     REQUIRES Magelight UI 1.7.0 or newer (Nexus mod 193303), which draws every screen of
     the mod, besides SKSE and the Address Library. Install it first.
+    The armor sets in the shop need Faster HDT-SMP (Nexus mod 57339); nothing else does.
   </Description>
   <Groups>
     <element>Gameplay</element>

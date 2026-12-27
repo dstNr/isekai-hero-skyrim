@@ -6,16 +6,18 @@ overview" is separate, below.
 ## Brief overview (short field)
 
 ```
-You died. The System chose you. Begin your new life in Skyrim as a reincarnated hero — blessing choice, quest milestone rewards, kill objectives on the System's own schedule, threat readings over your enemies, a skill tree with game-wide knowledge unlocks, a shop and dimensional storage. Pure SKSE, custom UI, ESL-flagged. Keyboard, controller and VR; translatable.
+You died. The System chose you. Begin your new life in Skyrim as a reincarnated hero — blessing choice, quest rewards, kill objectives, threat readings over your enemies, a skill tree with game-wide unlocks, dimensional storage, and a shop with armor sets and weapons of its own. Pure SKSE, custom UI, ESL-flagged. Keyboard, controller and VR.
 ```
 
 ## Description (BBCode)
 
 ```
-[size=4][b]✨ Version 1.1.0 — the System speaks, and teaches eight enchantments[/b][/size]
-The System now has a voice: 67 English lines at its key moments, with its own [b]System Voice[/b] slider in the audio settings. A new [b]Enchant band[/b] in the skill tree teaches eight System enchantments — Divine Judgment, Stormchain, Soul Rend, System Breach, Bulwark, Thorncrown, Phoenix Heart and Voidstep — each with its own look. Your 1.0.0 saves carry over; once saved with 1.1.0 they do not go back. [i]The enchantment effects and this version's four fixes are built and checked, but not yet played through in game — reports are welcome.[/i]
+[size=4][b]✨ Version 2.0.0 — the System arms you[/b][/size]
+The System Shop now sells [b]four armor sets[/b] and [b]five weapons[/b] made for this mod, each set with a design of its own for women and for men. The eight System enchantments have new looks, and three of your bug reports are fixed.
 
-Since 1.0.0, every screen of the System is now drawn by [url=https://www.nexusmods.com/skyrimspecialedition/mods/193303]Magelight UI[/url] [b]1.7.0 or newer[/b], which is [b]required[/b] from this version on — install it first. PrismaUI and the old overlay are no longer needed, and the installer no longer asks how the System is drawn. Your 0.9.0 saves carry over. Still one download for [b]SE, AE and VR[/b], from 1.6.1170 up to 1.7.104.
+Coming from 1.0.0 you also get everything from 1.1.0: the System [b]speaks[/b] (67 English lines at its key moments, with their own [b]System Voice[/b] slider in the audio settings), and a new [b]Enchant band[/b] in the skill tree teaches eight System enchantments — Divine Judgment, Stormchain, Soul Rend, System Breach, Bulwark, Thorncrown, Phoenix Heart and Voidstep.
+
+Your saves carry over; once saved with 2.0.0 they do not go back to 1.0.0. [url=https://www.nexusmods.com/skyrimspecialedition/mods/193303]Magelight UI[/url] [b]1.7.0 or newer[/b] is still [b]required[/b] — install it first. One download for [b]SE, AE and VR[/b], from 1.6.1170 up to 1.7.104. [i]This version runs in a modlist of about 2900 plugins with every self-test passed, but not everything new has been played through yet — reports are welcome.[/i]
 
 [line]
 
@@ -71,9 +73,35 @@ The signature isekai [b]"Observation"[/b] move, and it costs nothing to unlock. 
 By default it appears on what you are aiming at and on whatever is actually fighting you; the ini offers three other policies, and a key switches the whole display off. It reads what you can [b]see[/b] — a bandit behind a wall or a hillside stays unread — and aiming anywhere on an enemy is enough, not just at their head.
 
 [size=4][b]The System Shop[/b][/size]
-System Points buy more than skill nodes. A shop screen with item cards on four shelves: [b]material packs[/b] (smithing, alchemy, soul gems), [b]gold[/b], and the ten [b]System potions[/b] — four instant restoratives and six one-hour elixirs. Everything is delivered straight into your Dimensional Storage.
+System Points buy more than skill nodes. A shop screen with item cards on five shelves: [b]material packs[/b] (smithing, alchemy, soul gems), [b]gold[/b], the ten [b]System potions[/b] — four instant restoratives and six one-hour elixirs — and the [b]armaments[/b] below. Everything is delivered straight into your Dimensional Storage.
 
 Hover a card and it lists [b]exactly what that potion does[/b] — the effects are read off the potion itself, so the card cannot promise something the bottle does not deliver.
+
+[size=4][b]System armor and weapons[/b][/size]
+Every set is sold whole — cuirass, gauntlets, boots, headpiece and cape — for 90 System Points:
+
+[list]
+[*][b]Sovereign[/b] (heavy) — polished silver and engraved gold round a burning core, with a sun disc floating behind your back
+[*][b]Fallen Star[/b] (heavy) — meteor iron and bronze over glowing lava, with a ring floating behind your head
+[*][b]Rimebound[/b] (heavy) — chased silver, clear glacier ice, fur and midnight cloth
+[*][b]Abyssal[/b] (light) — dark leather, black claw-shaped steel and cloth full of stars
+[/list]
+
+And one weapon of five kinds:
+
+[list]
+[*][b]Sovereign Oathblade[/b] — sword, 15 damage, 40 System Points
+[*][b]Fallen Star Greatblade[/b] — greatsword, 26 damage, 45 System Points
+[*][b]Abyss Fang[/b] — dagger, 12 damage, 30 System Points
+[*][b]Frostbound Reaver[/b] — war axe, 16 damage, 40 System Points
+[*][b]Ascended Stormbow[/b] — bow, 20 damage, 45 System Points
+[/list]
+
+The stones glow, and each armor has a moving light of its own. [b]The armor needs [url=https://www.nexusmods.com/skyrimspecialedition/mods/57339]Faster HDT-SMP[/url][/b]: cloth, capes, disc and ring hang on physics bones, and without it they do not follow you. The rest of the mod works without it. The armor fits the vanilla male body and CBBE 3BA as installed; [b]BodySlide files[/b] for [url=https://www.nexusmods.com/skyrimspecialedition/mods/30174]3BA[/url], the vanilla male body and [url=https://www.nexusmods.com/skyrimspecialedition/mods/46311]HIMBO[/url] are included, so you can build it for your own preset. The women's boots have heels: with [url=https://www.nexusmods.com/skyrimspecialedition/mods/19080]RaceMenu[/url] you stand at the right height.
+
+[b]Known:[/b] where the women's armor shows skin it uses the CBBE texture layout, so it wants a CBBE-based body; deep shields worn on the back go through the floating disc and ring, and System gear cannot be improved at a grindstone or workbench.
+
+Do you play with [url=https://www.nexusmods.com/skyrimspecialedition/mods/96186]Kingsglaive - Moveset for ADXP I MCO[/url], [url=https://www.nexusmods.com/skyrimspecialedition/mods/198744]Radiant Bow[/url] or [url=https://www.nexusmods.com/skyrimspecialedition/mods/198976]Phalanx and Soulmass Magic[/url], all by korosukenari? The installer can put their swords and spell tomes on the shelf too. Nothing from those mods is included; only what you have installed shows up.
 
 [size=4][b]The Skill Tree[/b][/size]
 Open the System panel ([b]Right Shift + S[/b]) and enter the skill tree: a hub and three branches — might, arcana, shadow — paid with System Points. Besides stat nodes it holds the System's signature unlocks:
@@ -84,6 +112,7 @@ Open the System panel ([b]Right Shift + S[/b]) and enter the skill tree: a hub a
 [*][b]Alchemical Insight[/b] — every ingredient effect revealed
 [*][b]Spell Omniscience[/b] — every spell that has a spell tome
 [*][b]Perk Synthesis[/b] — repeatable: convert System Points into perk points
+[*][b]The Enchant band[/b] — eight enchantments of the System's own for the enchanting table, four for weapons and four for armor, each with its own look
 [/list]
 
 The knowledge unlocks are [b]mod-aware[/b]: they cover everything your load order contains, filtered semantically (a mod spell with a tome qualifies exactly like a vanilla one).
@@ -142,13 +171,17 @@ An optional ini at [i]Data/SKSE/Plugins/IsekaiHero.ini[/i] — ships with sane d
 [*][url=https://skse.silverlock.org/]SKSE64[/url]
 [*][url=https://www.nexusmods.com/skyrimspecialedition/mods/32444]Address Library for SKSE Plugins[/url] — on 1.7.x this has to be a current build; in VR, the VR Address Library for SKSEVR
 [*][url=https://www.nexusmods.com/skyrimspecialedition/mods/193303]Magelight UI[/url] [b]1.7.0 or newer[/b] — draws every screen of the mod
-[*][i]Optional:[/i] [url=https://www.nexusmods.com/skyrimspecialedition/mods/105492]Enchantment Art Extender[/url] for the weapon looks of the System enchantments, [url=https://www.nexusmods.com/skyrimspecialedition/mods/127557]Light Placer[/url] for their light flashes
+[*][i]Optional:[/i] [url=https://www.nexusmods.com/skyrimspecialedition/mods/105492]Enchantment Art Extender[/url] for the weapon looks of the System enchantments, [url=https://www.nexusmods.com/skyrimspecialedition/mods/127557]Light Placer[/url] [b]4.0 or newer[/b] so enchantments, weapons and armor light what is around them
+[*][b]Only if you want to wear the armor sets:[/b] [url=https://www.nexusmods.com/skyrimspecialedition/mods/57339]Faster HDT-SMP[/url]. Optional for them: [url=https://www.nexusmods.com/skyrimspecialedition/mods/19080]RaceMenu[/url] for the heels, BodySlide with 3BA or HIMBO to fit your own body
+[*][i]Optional, for the True PBR file:[/i] [url=https://www.nexusmods.com/skyrimspecialedition/mods/120946]PGPatcher[/url] and [url=https://www.nexusmods.com/skyrimspecialedition/mods/86492]Community Shaders[/url]
 [/list]
 
 [size=4][b]Installation & Compatibility[/b][/size]
 Install with your mod manager. The archive is a [b]FOMOD[/b] and asks two things — whether the System boots itself or waits for your hotkey, and whether you want the threat readings. Everything it sets is one line in the ini and can be changed afterwards. Install [url=https://www.nexusmods.com/skyrimspecialedition/mods/193303]Magelight UI[/url] first; the mod needs it.
 
 The first page also offers the optional [b]Mod Configuration Menu[/b]: 38 of the mod's settings in SkyUI, each with the explanation the ini gives it. It needs [url=https://www.nexusmods.com/skyrimspecialedition/mods/12604]SkyUI[/url] and [url=https://www.nexusmods.com/skyrimspecialedition/mods/53000]MCM Helper[/url], which is why it is optional — leave it unticked and nothing is lost, the settings simply stay in the ini file.
+
+[b]True PBR textures[/b] for the armor and weapons are a separate optional file. They only do something with PGPatcher and Community Shaders: install the file, then run PGPatcher. Without it the normal textures are used.
 
 The plugin is [b]ESL-flagged[/b] (no load order slot), adds only new records and [b]overrides nothing[/b] — load order position does not matter. No patches needed.
 
@@ -181,9 +214,11 @@ Early release. Feedback is very welcome, especially from heavily modded setups. 
 [*][b]UI sounds[/b] by Nathan Gibson (Cyrex Studios) — [url=https://cyrex-studios.itch.io/ui-sound-pack]UI Sound Pack[/url], used under [url=https://creativecommons.org/licenses/by/4.0/]CC BY 4.0[/url]
 [*][b]Skill-tree node icons[/b] by The Higalina Vault — [url=https://higalina.itch.io/40-spell-icons-fantasy-style-png-512x512]40 Spell Icons (Fantasy Style)[/url]. Every other icon is AI-generated artwork made for this mod.
 [*][b]Crafting integration[/b]: the Dimensional Storage reads and consumes the chest at a workbench without moving items, adapting the zero-transfer hooking technique from [url=https://github.com/ohfor/scie]SCIE — Skyrim Crafting Inventory Extender[/url] by ohfor (MIT License). SCIE itself is [b]not required[/b] — its approach is reimplemented here, not depended upon.
+[*][b]BodySlide files[/b] follow the sliders of [url=https://www.nexusmods.com/skyrimspecialedition/mods/30174]CBBE 3BA[/url] by Acro and [url=https://www.nexusmods.com/skyrimspecialedition/mods/46311]HIMBO[/url] by Kreiste and Novelyst; no mesh or texture of either body is included
+[*][b]Enchantment effects[/b] built from CC0 flipbooks and textures by Unity Labs, Screaming Brain Studios, Calinou, System G6 and rubberduck; the full list is in the [url=https://github.com/dstNr/isekai-hero-skyrim#credits]README[/url]
 [*][b]Interface[/b]: drawn by [url=https://www.nexusmods.com/skyrimspecialedition/mods/193303]Magelight UI[/url] by Severause (MIT). Only its public API headers are used at build time; the mod itself is a separate, required install.
 [/list]
 
 [size=4][b]AI Disclaimer[/b][/size]
-This mod was developed with AI assistance: the C++ code was written together with an AI coding assistant (Claude), and the skill/UI icons are AI-generated artwork. All content was reviewed, integrated and tested by hand in real playthroughs. The sound effects are licensed third-party assets, not AI-generated.
+This mod was developed with AI assistance: the C++ code was written together with an AI coding assistant (Claude), and the interface and shop icons are AI-generated artwork (the skill-tree icons are a licensed pack). The armor and weapons were modelled in Blender with scripts written the same way, after AI-generated concept images. The System's voice is generated with ElevenLabs. The interface sound effects are licensed third-party assets, not AI-generated.
 ```

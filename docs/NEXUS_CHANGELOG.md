@@ -7,6 +7,26 @@ are still in the older, longer style — that is how they already sit on Nexus.)
 
 ---
 
+## 2.0.0
+
+Added: **four armor sets in the System Shop** — Sovereign, Fallen Star, Rimebound (heavy) and Abyssal (light), five pieces each for women and men, with moving cloth, glowing stones and BodySlide files for 3BA and HIMBO; wearing them needs Faster HDT-SMP.
+
+Added: **five System weapons in the shop** — Sovereign Oathblade, Fallen Star Greatblade, Abyss Fang, Frostbound Reaver and Ascended Stormbow.
+
+Added: **shop goods from other mods** — an installer option that sells the swords of Kingsglaive and the tomes of Radiant Bow and Phalanx and Soulmass Magic, if you have those mods.
+
+Added: **True PBR textures** for armor and weapons as a separate optional file.
+
+Added: **Allure Omniscience** — an extra skill-tree node for players of Allure - Pact of the Mazken.
+
+Changed: **all eight System enchantments have new looks**; what they do is the same.
+
+Fixed: **the MCM's Hotkeys page is no longer blank** — it is now called System Hotkeys.
+
+Fixed: **the storage opens again after using the Storage Codex** with menus that do not pause the game; the System now opens once you close the inventory.
+
+Fixed: **Thu'um Omniscience no longer teaches Call Dragon, Summon Durnehviir and Bend Will early** — they wait for their quests.
+
 ## 1.1.0
 
 Added: **eight System enchantments** — a new Enchant band in the skill tree teaches Divine Judgment, Stormchain, Soul Rend, System Breach, Bulwark, Thorncrown, Phoenix Heart and Voidstep.
