@@ -6,6 +6,12 @@ All notable changes to Isekai Hero are documented here. The format follows
 
 ## [Unreleased]
 
+## [2.0.0] — 2026-12-27
+
+Saves carry over from 1.1.0 and 1.0.0; the co-save format is still v17. In game so far: loaded in a
+modlist of about 2900 plugins on 1.6.1170, self-test 40 of 40. Not played through: the reworked
+enchantment looks, the three fixes from Nexus reports and Allure Omniscience.
+
 ### Added
 - **Allure Omniscience, an optional node** (key 32, 40 SP, HERO, needs Dragon's Voice): raises the
   Allure skill of Allure - Pact of the Mazken to 100 and learns every perk of its tree. It is in the tree only
@@ -34,7 +40,8 @@ All notable changes to Isekai Hero are documented here. The format follows
   (20, slot 37), Diadem (25, slot 42) and Cape (10, slot 46), heavy, for women (heeled boots)
   and men: polished silver and engraved gold round a burning core, a sun disc at the back,
   glowing amber stones, plain and True PBR textures and small Light Placer lights. The cloth
-  at the waist and the cape move with Faster HDT-SMP and hang still without it. BodySlide
+  at the waist and the cape hang on bones of their own that Faster HDT-SMP moves; the armour
+  needs it, because without it these parts do not follow the wearer. BodySlide
   sets for CBBE 3BA, the vanilla male body and HIMBO are included; the built meshes fit 3BA
   (zeroed) and the vanilla man. Records `0xE0C`–`0xE15` (Part R of
   `docs/CREATION_KIT_ESP.md`).
@@ -51,6 +58,8 @@ All notable changes to Isekai Hero are documented here. The format follows
   together. Dark leather, black claw-shaped steel and cloth and crystal full of stars, for
   women (heeled boots) and men, with the same textures, lights, moving cloth and BodySlide
   sets as the others. Records `0xE20`–`0xE29` (Part U of `docs/CREATION_KIT_ESP.md`).
+- The women's boots of all four sets have heels and carry RaceMenu's `HH_OFFSET`, so with RaceMenu
+  the wearer stands at the right height; without it the heels sink into the ground.
 - The chest light of all four armours is tied to the cuirass record instead of its mesh, so it
   stays when a body converter such as UBE gives the armour meshes of its own. It needs Light
   Placer 4.0 or newer.
@@ -67,8 +76,8 @@ All notable changes to Isekai Hero are documented here. The format follows
   on arms, upper chest and legs and knee-high boots; the Fallen Star armour has one sleeve and
   a short skirt of quilted leather, a shorter corset and longer boots.
 - **The sun disc of the Sovereign armour and the ring of the Fallen Star armour float** behind
-  the wearer, for women and men, far enough away for most weapons on the back. With Faster
-  HDT-SMP they lag a little behind every movement, without it they keep their place. Deep
+  the wearer, for women and men, far enough away for most weapons on the back. Faster
+  HDT-SMP moves them, a little behind every movement. Deep
   shields on the back still go through them.
 - **Installer option "Shop goods from other mods".** Eleven more ARMAMENTS cards: the three
   swords of Kingsglaive (45 SP each), the tome of Radiant Bow (40 SP) and the seven tomes of
@@ -105,6 +114,22 @@ All notable changes to Isekai Hero are documented here. The format follows
   enchantment sound. The looks do not change.
 
 ### Changed
+- **The looks of the eight System enchantments were redone**; what they do is unchanged. Divine
+  Judgment: white-gold flames that stand on the steel, golden heat drifting through it, and a shaft
+  of sunlight on undead. Stormchain: thin blue-white arcs snapping along bare steel, and jagged
+  bolts from target to target. Soul Rend: dark blood mist. System Breach: pale fracture lines on
+  the weapon and splinters that bend the view on a hit; it has weapon art through Enchantment Art
+  Extender now, matched by the new keyword `IsekaiMagicSystemBreach` (`0xDFC`). Bulwark: clear
+  glass that bends the view, no outline. Thorncrown: ember-lit briars. Phoenix Heart: glowing
+  cracks on the chest that swell with the heartbeat. Voidstep: black smoke, and a closed ring on
+  landing. The cyan sparks on every trigger are gone. Smoke takes the light around it, and with
+  Open Shaders' particle lights Phoenix Heart lights its surroundings (`ParticleLights`).
+  War axe and warhammer effects sit on the head. Records `0xDF6`–`0xE03`
+  (`docs/CREATION_KIT_ESP.md`, the 2026-12-22 sections).
+- **The True PBR textures are a second archive**, `IsekaiHero-TruePBR-vX.Y.Z.7z`, with the
+  `PBRNifPatcher` rules that belong to them. They are most of the size and do nothing without
+  PGPatcher and Community Shaders. `package.ps1` builds both archives; its privacy gate walks both
+  and now also finds the name in UTF-16 and in any letter case.
 - **The Flameforged Oathblade is a new sword, the Sovereign Oathblade.** Steel split around
   running strands of light, a layered pale-gold sun for a guard, and cut stones that glow from inside:
   their light drifts through the facets on an eight-second round, single facets spark, and

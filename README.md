@@ -7,7 +7,7 @@
 ![Skyrim](https://img.shields.io/badge/Skyrim-SE%20%2F%20AE%20%2F%20VR%20up%20to%201.7.104-0b2942?style=flat-square)
 ![SKSE64](https://img.shields.io/badge/requires-SKSE64-1f4e79?style=flat-square)
 ![CommonLibSSE-NG](https://img.shields.io/badge/built%20with-CommonLibSSE--NG-2d82c8?style=flat-square)
-![Version](https://img.shields.io/badge/version-1.1.0-59ccff?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.0.0-59ccff?style=flat-square)
 ![Licence](https://img.shields.io/badge/licence-MIT-3fb950?style=flat-square)
 
 **An Isekai / "reincarnated hero" system for Skyrim Special Edition** — a native
@@ -22,12 +22,12 @@ whose interface is a set of HTML/CSS pages drawn by
 
 </div>
 
-> ### ✨ 1.1.0: the System speaks, and teaches eight enchantments of its own.
+> ### ✨ 2.0.0: the System arms you.
 >
-> 67 voiced lines at the System's key moments, with their own volume slider, and a new
-> Enchant band in the skill tree with eight System enchantments, each with its own look.
-> Saves from 1.0.0 carry over; once saved with 1.1.0 they do not go back to 1.0.0
-> (co-save v17).
+> Four armour sets and five weapons in the System Shop, made for this mod, and new looks for
+> all eight System enchantments. With 1.1.0 came the System's voice (67 lines with their own
+> volume slider) and the Enchant band of the skill tree. Saves from 1.0.0 and 1.1.0 carry
+> over; once saved with 2.0.0 they do not go back to 1.0.0 (co-save v17).
 >
 > **Since 1.0.0:** the whole System (skill tree, panels, toasts, level-up flourish, threat labels) is a set
 > of HTML/CSS pages drawn by **[Magelight UI](https://www.nexusmods.com/skyrimspecialedition/mods/193303)
@@ -230,6 +230,35 @@ in a small and a large size) or on gold, all delivered straight into the Dimensi
 Storage. This is how the storage gets filled at all, and it means points keep mattering
 long after the skill tree is bought out.
 
+### System armour and weapons
+
+The **ARMAMENTS** shelf sells gear made for this mod.
+
+| Set (90 System Points) | Kind | Look |
+|---|---|---|
+| **Sovereign** | heavy | polished silver and engraved gold round a burning core, a sun disc floating behind the back |
+| **Fallen Star** | heavy | meteor iron and bronze over glowing lava, a ring floating behind the head |
+| **Rimebound** | heavy | chased silver, glacier ice, fur and midnight cloth |
+| **Abyssal** | light | dark leather, black claw-shaped steel and cloth full of stars |
+
+Each set is sold whole: cuirass, gauntlets, boots, headpiece and cape, with a design of its own
+for women and for men. The three heavy sets have 129 armour together, the light one 103.
+BodySlide sets for CBBE 3BA, the vanilla male body and HIMBO are included; the meshes as
+installed fit 3BA (zeroed) and the vanilla man. Cloth, capes, the disc and the ring hang on
+bones that [Faster HDT-SMP](https://www.nexusmods.com/skyrimspecialedition/mods/57339) moves:
+**the armour needs it**, without it they do not follow the wearer. Where the women's armour
+shows skin it uses the texture layout of CBBE.
+
+| Weapon | Kind | Damage | Price |
+|---|---|---|---|
+| **Sovereign Oathblade** | sword | 15 | 40 SP |
+| **Fallen Star Greatblade** | greatsword | 26 | 45 SP |
+| **Abyss Fang** | dagger | 12 | 30 SP |
+| **Frostbound Reaver** | war axe | 16 | 40 SP |
+| **Ascended Stormbow** | bow | 20 | 45 SP |
+
+The System's own gear cannot be improved at a grindstone or workbench.
+
 The installer can add goods from other mods to the ARMAMENTS shelf: the swords of
 Kingsglaive and the spell tomes of Radiant Bow and Phalanx and Soulmass Magic. Only mods you
 have installed show up. The list is a text file,
@@ -285,18 +314,17 @@ they were made.
 ### How the System enchantments look
 
 Each of the eight ENCHANT-band enchantments has its own effect: subtle while it is worn,
-loud for a moment when it triggers, every trigger marked by a short burst of small cyan
-System sparks. **Stormchain** crackles with small violet arcs along the blade; a hit throws a
-violet spark shower, and a bolt jumps from the struck target to each enemy the chain reaches.
-**Soul Rend** trails dark-red smoke off the blade; a hit pulls red soul wisps out of the
-target and back to the attacker. **Bulwark** is a barely visible blue honeycomb veil; a hit
-on the wearer lights the cells and runs out as a blue ring on the ground. **Thorncrown**
-shows fine red thorn tendrils at shoulders and back that pulse slowly; a hit sends red
-sparks and thorns back at the attacker with a red flash. **Phoenix Heart** lets a few embers
-rise from the chest; its rescue is a fire burst with a fire ring, falling embers and a
-gold-white flash. **Voidstep** keeps a violet mist at the feet and leaves dark sparks behind
-while moving; a landing raises a void ring and a whirl of mist. Divine Judgment's golden
-flames and System Breach's cyan glitch shards are as before. Built from CC0 simulated and
+loud for a moment when it triggers. **Divine Judgment** sets small white-gold flames on the
+steel and golden heat drifting through it; undead are struck by a shaft of sunlight.
+**Stormchain** snaps with thin blue-white arcs along the bare blade, and a jagged bolt jumps
+from the struck target to each enemy the chain reaches. **Soul Rend** trails dark blood mist;
+a hit pulls it out of the target and back to the attacker. **System Breach** draws pale
+fracture lines on the weapon, and a hit bursts into splinters that bend the view.
+**Bulwark** is clear glass: nothing but a slight bend of the view until a hit on the wearer
+runs out in rings. **Thorncrown** winds ember-lit briars round shoulders and back; a hit
+sends embers and thorns back at the attacker. **Phoenix Heart** glows through cracks on the
+chest that swell with the heartbeat; its rescue is a burst of fire. **Voidstep** keeps black
+smoke at the feet, and a landing throws a low ring of it. Built from CC0 simulated and
 rendered flipbooks and noise textures (Credits), no stylised sprites; at most 40 particles
 idle and 200 per trigger, gone within 2 s, nothing left on a corpse or after unequipping.
 
@@ -323,8 +351,12 @@ without SkyrimNet, and can be switched off in `IsekaiHero.ini`.
 | **Required** | [Magelight UI](https://www.nexusmods.com/skyrimspecialedition/mods/193303) **1.7.0 or newer** — draws every screen of the mod |
 | **Optional** | [SkyUI](https://www.nexusmods.com/skyrimspecialedition/mods/12604) + [MCM Helper](https://www.nexusmods.com/skyrimspecialedition/mods/53000) — for the MCM component |
 | **Optional** | [SkyrimNet](https://github.com/MinLL/SkyrimNet-GamePlugin) — for AI NPC awareness |
-| **Optional** | [Enchantment Art Extender](https://www.nexusmods.com/skyrimspecialedition/mods/105492) — the weapon idle looks of Divine Judgment, Stormchain and Soul Rend (without it the blade keeps only its membrane; hits and the rest still show) |
-| **Optional** | [Light Placer](https://www.nexusmods.com/skyrimspecialedition/mods/127557) — the light flashes of Divine Judgment, the Phoenix Heart rescue and Thorncrown's recoil (without it they play unlit) |
+| **Optional** | [Enchantment Art Extender](https://www.nexusmods.com/skyrimspecialedition/mods/105492) — the weapon idle looks of Divine Judgment, Stormchain, Soul Rend and System Breach (without it the blade keeps only its membrane; hits and the rest still show) |
+| **Optional** | [Light Placer](https://www.nexusmods.com/skyrimspecialedition/mods/127557) **4.0 or newer** — the lights of the enchantments, weapons and armour (without it they glow but light nothing) |
+| **For the armour** | [Faster HDT-SMP](https://www.nexusmods.com/skyrimspecialedition/mods/57339) — moves the cloth, the capes, the sun disc and the ring; without it they do not follow the wearer. The rest of the mod does not need it |
+| **Optional** | [RaceMenu](https://www.nexusmods.com/skyrimspecialedition/mods/19080) — the right height for the heels of the women's boots |
+| **Optional** | [CBBE 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/30174) or [HIMBO](https://www.nexusmods.com/skyrimspecialedition/mods/46311) with BodySlide — to build the armour for your body |
+| **Optional** | [PGPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/120946) and [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) — for the True PBR textures (their own download) |
 
 <details>
 <summary><b>Skyrim VR (experimental)</b></summary>
@@ -354,9 +386,11 @@ see [docs/VR.md](docs/VR.md) for status, requirements and the test checklist.
 ## Installation
 
 Install `dist/IsekaiHero-v*.7z` with your mod manager and activate `IsekaiHero.esp`. The
-archive is a **FOMOD**: it asks which interface you want (with the MCM offered beside it),
+archive is a **FOMOD**: it offers the MCM and the shop goods from other mods, and asks
 whether the System boots itself or waits for your hotkey, and whether you want the threat
-readings. Everything it sets is one line in `IsekaiHero.ini` and can be changed afterwards. The plugin is **ESL-flagged** — it takes no load order slot, overrides no
+readings. Everything it sets is one line in `IsekaiHero.ini` and can be changed afterwards. The True PBR
+textures are a second archive, `IsekaiHero-TruePBR-v*.7z`: install it as well, then run
+PGPatcher. The plugin is **ESL-flagged** — it takes no load order slot, overrides no
 vanilla records, and its position in the load order does not matter.
 
 > **Safe to install mid-playthrough.** On an existing save the System boots on the next
@@ -499,9 +533,9 @@ keep returning V1.
 
 ## Status
 
-**v1.1.0**. The enchantments' effects and the four fixes since 1.0.0 (the Greybeards'
-call window, Iron Skin, the menu modifier held after the menu, the rank announcement in the
-skill tree) were built and checked, not yet played through end to end. The balance values are
+**v2.0.0**. Loaded in a modlist of about 2900 plugins on 1.6.1170, with every self-test
+passed. The enchantments' looks and the fixes since 1.0.0 were built and checked, but not yet
+played through end to end. The balance values are
 all ini settings, so disagreeing with them is a number, not a fork. Skyrim VR is supported
 in code but still untested in a headset ([docs/VR.md](docs/VR.md)). Version history in
 [CHANGELOG.md](CHANGELOG.md), player-facing in
