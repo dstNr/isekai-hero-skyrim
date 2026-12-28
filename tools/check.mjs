@@ -2011,6 +2011,31 @@ check("ESP: the ability and sound tables have their expected sizes", () => {
   return `${abilities} abilities, ${sounds} sounds`;
 });
 
+check("ESP: the effect shaders cut no bodies, hum no loops and keep their alpha", () => {
+  // All three were seen in game on 2026-12-28. Holes (NAM7) cut the wearer's own mesh, not just the fill;
+  // an armor shader's ambient sound plays for as long as the piece is worn; and with both palette flags
+  // the palette's alpha replaces fill and edge, so a palette with alpha 1 lights the whole blade.
+  const paletteWithAlpha = "isekai\\effects\\vfx_djheatpal.dds";
+  const armor = new Set([0xd95, 0xd96, 0xd97, 0xd98]);
+  const shaders = parseEsp().recs.filter((r) => r.sig === "EFSH");
+  need(shaders.length > 0, "no EFSH parsed — parser stale?");
+  for (const r of shaders) {
+    const subs = new Map();
+    for (let i = 0; i + 6 <= r.body.length; i += 6 + r.body.readUInt16LE(i + 4)) {
+      subs.set(r.body.toString("ascii", i, i + 4), r.body.subarray(i + 6, i + 6 + r.body.readUInt16LE(i + 4)));
+    }
+    const text = (sig) => (subs.get(sig) ?? Buffer.alloc(0)).toString("latin1").replace(/\0.*$/, "");
+    const data = subs.get("DATA");
+    need(data && data.length === 400, `${r.edid}: DATA is not 400 bytes`);
+    need(!text("NAM7"), `${r.edid} has a holes texture: it cuts the body away`);
+    need(!armor.has(r.local) || data.readUInt32LE(308) === 0, `${r.edid} is worn all the time but has an ambient sound`);
+    const palette = text("NAM8").toLowerCase();
+    need((data.readUInt32LE(384) & 6) !== 6 || !palette.startsWith("isekai\\") || palette === paletteWithAlpha,
+         `${r.edid}: both palette flags with ${palette}, whose alpha is 1 everywhere`);
+  }
+  return `${shaders.length} effect shaders`;
+});
+
 check("ESP: the voice table names 20 SNDRs whose files all ship", () => {
   // Voice.cpp resolves these by local FormID; the self-test reports N/20. A row pointing at
   // something other than a sound descriptor, or a descriptor naming a WAV that is not in

@@ -6,6 +6,13 @@ All notable changes to Isekai Hero are documented here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+- **Phoenix Heart** no longer crackles for as long as the armor is worn.
+- **Voidstep** no longer makes two thirds of the wearer's body disappear, and **Soul Rend** no
+  longer cuts holes into the target.
+- **System Breach** no longer turns the whole weapon white. Stormchain (weapon and target) and Soul
+  Rend (weapon) had the same fault: a glow over the whole surface instead of a thin rim.
+
 ## [2.0.0] — 2026-12-27
 
 Saves carry over from 1.1.0 and 1.0.0; the co-save format is still v17. In game so far: loaded in a

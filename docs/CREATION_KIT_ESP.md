@@ -1447,6 +1447,16 @@ as `restpoc.py`): 28 bytes in two records, no id, master or count changed.
 
 The cracks are fitted to the vanilla steel cuirass: iron and elven ones hide a part, thick armour may hide more, on robes they float.
 
+### 2026-12-28: findings of the first play test (fix not yet seen in game)
+
+Seven EFSH records changed, no id or count; built by `ingame.py`, read back by `verify_ingame.py`. `tools/check.mjs` guards all three.
+
+| Record | Fault in game | Now |
+|---|---|---|
+| `0xD97` Phoenix Heart | ambient sound `03E764` `FXFireBodyLPSD` looped while the armour was worn | no ambient sound |
+| `0xD98` Voidstep, `0xD94` Soul Rend (target) | the holes texture (`NAM7`) cuts the actor's own mesh, not the fill: 65 % of the wearer gone, for good | no holes texture, times back to 0/10 s, 255 → 0 |
+| `0xDFB` System Breach, `0xDF8` Stormchain, `0xDFA` Soul Rend (blades), `0xD93` Stormchain (target) | with both palette flags (`DATA` 384, `0x2` and `0x4`) the palette's alpha replaces that of fill and edge; ours is 1 everywhere, so the whole surface was lit, the Breach blade white | both flags off: fill and edge as the tables above give them |
+
 ## Part Q — Four more System weapons — **done, and not in the Creation Kit**
 
 One weapon of each remaining kind for the shop's ARMAMENTS shelf (2026-12-22). Eight new
